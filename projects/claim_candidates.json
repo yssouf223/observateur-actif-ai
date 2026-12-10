@@ -1,27 +1,35 @@
 {
   "sources": [
     {
-      "id": "src-635a9d36ea94764f",
-      "title": "News - Possible Ocher Processing Site Found in Azerbaijan - Archaeology Magazine",
-      "url": "https://archaeology.org/news/2026/12/02/possible-ocher-processing-site-found-in-azerbaijan/",
+      "id": "src-35d2870bddd75cea",
+      "title": "News - Elaborate Greek Tomb Investigated in Romania - Archaeology Magazine",
+      "url": "https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/",
       "publisher": "Archaeology Magazine",
-      "accessed_at": "2026-12-03T16:24:38.476033+00:00",
+      "accessed_at": "2026-12-10T04:57:54.027743+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-5601d9f0e86c911c",
-      "title": "News - Roman-Era Statue Unearthed in Southwestern Turkey - Archaeology Magazine",
-      "url": "https://archaeology.org/news/2026/12/02/roman-era-statue-unearthed-in-southwestern-turkey/",
+      "id": "src-15968fe9db960695",
+      "title": "News - Gold Objects Made by Colombia’s Muisca People Analyzed - Archaeology Magazine",
+      "url": "https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/",
       "publisher": "Archaeology Magazine",
-      "accessed_at": "2026-12-03T16:24:38.661134+00:00",
+      "accessed_at": "2026-12-10T04:57:54.301998+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-fd6199cd97fa11c4",
-      "title": "News - Family Returns Ancient Coffin Lid to Egypt - Archaeology Magazine",
-      "url": "https://archaeology.org/news/2026/12/02/family-returns-ancient-coffin-lid-to-egypt/",
+      "id": "src-8a6de15820776d81",
+      "title": "News - Germany Repatriates Paleolithic Artifacts to Greece - Archaeology Magazine",
+      "url": "https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/",
       "publisher": "Archaeology Magazine",
-      "accessed_at": "2026-12-03T16:24:38.851878+00:00",
+      "accessed_at": "2026-12-10T04:57:54.527750+00:00",
+      "supports_claim": false
+    },
+    {
+      "id": "src-e50efdd18e431305",
+      "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
+      "url": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
+      "publisher": "Smithsonian Magazine — History",
+      "accessed_at": "2026-12-10T04:57:54.905444+00:00",
       "supports_claim": false
     },
     {
@@ -29,7 +37,7 @@
       "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
       "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
       "publisher": "Smithsonian Magazine — History",
-      "accessed_at": "2026-12-03T16:24:39.226161+00:00",
+      "accessed_at": "2026-12-10T04:57:54.963832+00:00",
       "supports_claim": false
     },
     {
@@ -37,39 +45,47 @@
       "title": "How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II",
       "url": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
       "publisher": "Smithsonian Magazine — History",
-      "accessed_at": "2026-12-03T16:24:39.310287+00:00",
+      "accessed_at": "2026-12-10T04:57:55.116899+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-5e8dd5896b9651ac",
-      "title": "The Ten Best History Books of 2026",
-      "url": "https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/",
-      "publisher": "Smithsonian Magazine — History",
-      "accessed_at": "2026-12-03T16:24:39.476043+00:00",
-      "supports_claim": false
-    },
-    {
-      "id": "src-d4cf4ac09786d2b2",
-      "title": "Galileo may have built a remarkable telescope that history forgot | ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+      "id": "src-ead0aba9bf99968f",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
       "publisher": "ScienceDaily — Archaeology",
-      "accessed_at": "2026-12-03T16:24:39.628850+00:00",
+      "accessed_at": "2026-12-10T04:57:55.308823+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-0d8ae52d968ee722",
-      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "id": "src-f3dfb9390ce33cf4",
+      "title": "An extinct human species survived where scientists thought it couldnât | ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
       "publisher": "ScienceDaily — Archaeology",
-      "accessed_at": "2026-12-03T16:24:39.761506+00:00",
+      "accessed_at": "2026-12-10T04:57:55.606328+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-3774591d4c1a4162",
-      "title": "This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
+      "id": "src-3b0d6efe556e22df",
+      "title": "Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
       "publisher": "ScienceDaily — Archaeology",
-      "accessed_at": "2026-12-03T16:24:39.849854+00:00",
+      "accessed_at": "2026-12-10T04:57:55.881650+00:00",
+      "supports_claim": false
+    },
+    {
+      "id": "src-71d7279ac4f356b3",
+      "title": "Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland",
+      "url": "https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds",
+      "publisher": "Science in Poland — History and Culture",
+      "accessed_at": "2026-12-10T04:57:57.089742+00:00",
+      "supports_claim": false
+    },
+    {
+      "id": "src-2fbea68ce00d53d4",
+      "title": "Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland",
+      "url": "https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study",
+      "publisher": "Science in Poland — History and Culture",
+      "accessed_at": "2026-12-10T04:57:58.793444+00:00",
       "supports_claim": false
     },
     {
@@ -77,143 +93,317 @@
       "title": "Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland",
       "url": "https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert",
       "publisher": "Science in Poland — History and Culture",
-      "accessed_at": "2026-12-03T16:24:42.214641+00:00",
+      "accessed_at": "2026-12-10T04:58:00.052988+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-9cbb201ad402d363",
-      "title": "Millet was eaten in Poland more than a century earlier than thought | Science in Poland",
-      "url": "https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html",
-      "publisher": "Science in Poland — History and Culture",
-      "accessed_at": "2026-12-03T16:24:43.631062+00:00",
-      "supports_claim": false
-    },
-    {
-      "id": "src-263b3e8a88da82f3",
-      "title": "Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland",
-      "url": "https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html",
-      "publisher": "Science in Poland — History and Culture",
-      "accessed_at": "2026-12-03T16:24:44.622633+00:00",
-      "supports_claim": false
-    },
-    {
-      "id": "src-446fb92ead0fd49c",
-      "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
-      "url": "https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719",
+      "id": "src-a76cbc13db48406b",
+      "title": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
+      "url": "https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798",
       "publisher": "The Conversation Africa",
-      "accessed_at": "2026-12-03T16:24:44.864083+00:00",
+      "accessed_at": "2026-12-10T04:58:00.222650+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-a2b5f146915f6763",
-      "title": "Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud",
-      "url": "https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685",
+      "id": "src-528c6e15ec4bfd24",
+      "title": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
+      "url": "https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656",
       "publisher": "The Conversation Africa",
-      "accessed_at": "2026-12-03T16:24:44.991647+00:00",
+      "accessed_at": "2026-12-10T04:58:00.539409+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-965bccbaf31572f0",
-      "title": "Nigeria and Kenya have a money laundering problem – what reforms have missed",
-      "url": "https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407",
+      "id": "src-ba7e6df5f7b4f1e0",
+      "title": "Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible",
+      "url": "https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116",
       "publisher": "The Conversation Africa",
-      "accessed_at": "2026-12-03T16:24:45.224707+00:00",
+      "accessed_at": "2026-12-10T04:58:00.658689+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-eacdaa599f63c3d4",
-      "title": "Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments",
-      "url": "https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term",
+      "id": "src-b27e881d788e9682",
+      "title": "Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments",
+      "url": "https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism",
       "publisher": "African Arguments",
-      "accessed_at": "2026-12-03T16:24:45.463344+00:00",
+      "accessed_at": "2026-12-10T04:58:00.914601+00:00",
       "supports_claim": false
     },
     {
-      "id": "src-35b60ffba6a6860a",
-      "title": "Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments",
-      "url": "https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture",
+      "id": "src-0508281cfac5fc43",
+      "title": "The Silent Laureate: Navi Pillay's Nobel and the Erasure of Eastern Congo | African Arguments",
+      "url": "https://africanarguments.org/2026/12/the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo/?utm_source=rss&utm_medium=rss&utm_campaign=the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo",
       "publisher": "African Arguments",
-      "accessed_at": "2026-12-03T16:24:45.708544+00:00",
+      "accessed_at": "2026-12-10T04:58:01.136036+00:00",
       "supports_claim": false
     }
   ],
   "claims": [
     {
-      "id": "claim-c3e0a5be2a1e5393",
-      "statement": "JOIN TODAY JOIN TODAY Skip to content SHARE: Share to Facebook Share to X Share via Email Copy permalink to clipboard https://archaeology.org/news/2026/12/02/possible-ocher-processing-site-found-in-azerbaijan/ Copied to clipboard AGHDARA, AZERBAIJAN—According to Azernews , a Neolithic camp discovered in western Azerbaijan may have been a center for ocher processing and trade.",
+      "id": "claim-38e188580134e252",
+      "statement": "The tomb was one of many near Callatis, a trading center settled by Greek colonists.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-635a9d36ea94764f"
+        "src-35d2870bddd75cea"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-1d974243fa29bb4a",
-      "statement": "Ocher pieces, stone tools, pottery, and bones have been uncovered at the Janyatag site, which is situated on the sunny slope of a hill between the Gülyatag River and the Janyatag River.",
+      "id": "claim-3607bd6940af4981",
+      "statement": "Two sarcophagi, which contained the remains of a child between the ages of eight and 11 and a youth between 16 and 18, were discovered in the chamber.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-635a9d36ea94764f"
+        "src-35d2870bddd75cea"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-5ab5055f883b4a54",
-      "statement": "Researchers from the Azerbaijan National Academy of Sciences suggest ocher was mined from nearby sources, and carried to the Janyatag camp, where it was processed into smaller pieces for distribution to settlements in the plains.",
+      "id": "claim-6e37acf30a74c8b9",
+      "statement": "Although robbed in antiquity, the tomb had been repaired, and new offerings were deposited, perhaps by surviving relatives.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-635a9d36ea94764f"
+        "src-35d2870bddd75cea"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-d4c16e5b1fdd4497",
-      "statement": "JOIN TODAY JOIN TODAY Skip to content SHARE: Share to Facebook Share to X Share via Email Copy permalink to clipboard https://archaeology.org/news/2026/12/02/roman-era-statue-unearthed-in-southwestern-turkey/ Copied to clipboard Marble statue of a woman ANTALYA, TURKEY— Yeni Şafak reports that an 1,800-year-old marble statue has been unearthed in southwestern Turkey at the site of the ancient city of Perge.",
+      "id": "claim-24c59dc8c249c0a9",
+      "statement": "Four ceremonial hearths were found outside the tomb entrance. Ştefan said that mourners may have burned grapevine wood, in honor of Dionysus, the Greek god of wine who was also associated with death and rebirth.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5601d9f0e86c911c"
+        "src-35d2870bddd75cea"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-e5ebc4a57de9f967",
-      "statement": "Culture and Tourism Minister Mehmet Nuri Ersoy said that the statue was discovered under about 10 feet of earth in the exercise courtyard of the city’s Northern Baths.",
+      "id": "claim-10bfa5c716ae679d",
+      "statement": "CAMBRIDGE, ENGLAND— Phys.org reports that a team of researchers led by Agnese Benzonelli of the University of Cambridge has analyzed gold figurines discovered in three ceramic vessels at the Muisca site of Divino Niño in the Andes Mountains of Colombia.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5601d9f0e86c911c"
+        "src-15968fe9db960695"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-e8d4ea32b162413d",
-      "statement": "JOIN TODAY JOIN TODAY Skip to content SHARE: Share to Facebook Share to X Share via Email Copy permalink to clipboard https://archaeology.org/news/2026/12/02/family-returns-ancient-coffin-lid-to-egypt/ Copied to clipboard Egyptian coffin lid LONDON, ENGLAND— Ahram Online reports that a coffin lid estimated to be 2,350 years old has been handed over to the Egyptian Embassy in London.",
+      "id": "claim-3cce1910758bed58",
+      "statement": "Emeralds, small gold ingots, and a seashell were also recovered near the vessels.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-fd6199cd97fa11c4"
+        "src-15968fe9db960695"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-2a6f9a442d170d39",
-      "statement": "The object is thought to have been brought to England by a British officer and war correspondent who traveled in Africa.",
+      "id": "claim-f6cd82294dc46f46",
+      "statement": "Variations in the shapes of the figurines’ eyes, ears, and mouths were recorded.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-fd6199cd97fa11c4"
+        "src-15968fe9db960695"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-72c95e09d61223d5",
-      "statement": "It was then purchased at auction by a British woman in 2014.",
+      "id": "claim-63309b24f550b20d",
+      "statement": "The researchers noted that one figure had unevenly positioned eyes, and the coils on another were not uniform, suggesting that the objects had been crafted by several artisans with different skill levels.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-fd6199cd97fa11c4"
+        "src-15968fe9db960695"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-254fcbb6656fab57",
+      "statement": "Benzonelli thinks that the artifacts in each vessel were crafted by several individuals.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-15968fe9db960695"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-ad2e52f7c6b21218",
+      "statement": "It is not clear if the objects were all deposited in each vessel at the same time, however. “What defines a bundle is not the uniformity of its parts but the intentional act of bringing them together,” the researchers noted. “The many hands identified through our analysis were therefore not incidental to the offerings: they were part of their significance.” Read the original scholarly article about this research in the journal Archaeological and Anthropological Sciences .",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-15968fe9db960695"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-4361ab1c6d8ddbfd",
+      "statement": "JOIN TODAY JOIN TODAY Skip to content SHARE: Share to Facebook Share to X Share via Email Copy permalink to clipboard https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/ Copied to clipboard Bone tool BERLIN, GERMANY— The Guardian reports that more than 8,000 artifacts excavated in Greece by a Nazi archaeologist were handed over to the Greek ambassador in Berlin.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-8a6de15820776d81"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-371f8eed15d24cd8",
+      "statement": "Lina Mendoni, Greece’s Minister of Culture, said that the cave was repeatedly occupied between 42,000 and 24,000 years ago. “The protection of our cultural heritage and the claim of the goods that were removed from the country during the German occupation, as well as any monument that has been trafficked illegally, are a political priority of the ministry of culture,” she explained.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-8a6de15820776d81"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-3e8116aa1d245c2c",
+      "statement": "Long thought to have been lost, the objects were recently found during an inventory at the Saxony-Anhalt State Museum of Prehistory, and will be reunited with other artifacts discovered in Seidi Cave that now reside in the collection at the Archaeological Museum of Thebes.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-8a6de15820776d81"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-53e62f8b44d8c32d",
+      "statement": "A Thousand Notable Things , by the English writer Thomas Lupton , was first published in 1579.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-8c8d43309bc4bf99",
+      "statement": "But how-to books like A Thousand Notable Things suggest that our ancestors’ preoccupations were not entirely different.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-fa435845140c9511",
+      "statement": "In a revealing preface , he argued that imbibing many passages of “strangeness and variety” was preferable to being “fed too long with one food” by reading entire books.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-5f97c6982a7b103e",
+      "statement": "A Thousand Notable Things enjoyed no fewer than 33 editions, remaining in print from the time Sir Francis Drake circumnavigated the globe in the late 16th century until at least 1827, the year the first known photograph was taken.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-f8be17fba222caa6",
+      "statement": "Originating in Italy and published throughout the 16th, 17th and 18th centuries, the most popular of these works were continually translated and reprinted across Europe.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-d5bc5541afbeac27",
+      "statement": "Need to know: The philosopher’s stone For centuries, alchemists sought the elusive philosopher’s stone , a mythical substance that was alleged to transform base metals such as lead into precious ones like silver and gold.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-2ed203dd031cd760",
+      "statement": "Of course, there was no guarantee that everything Lupton suggested would work: whether sleeping on your right side during pregnancy really meant the baby would be male, or that dreaming of eagles flying overhead was necessarily a sign of imminent good fortune.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-178cd6772ed85e0a",
+      "statement": "If some passages sound absurd or downright dangerous to modern ears (henbane and mercury are highly poisonous), consider that much of Lupton’s material was cutting-edge in its day.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-4c037bf9b447e2c3",
+      "statement": "His most-cited source was Antoine Mizauld , a Parisian astronomer, physician and adviser to the French queen Marguerite de Valois .",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-14f8e715abfaa74d",
+      "statement": "Personal copies We know that contemporary readers found Lupton’s eclectic material engaging because of their annotations in personal copies, precious few of which remain today.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-db077c1109da77de",
+      "statement": "We might speculate that its owner was managing symptoms of dietary issues or gout.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-1bbf320fa1376897",
+      "statement": "A page from a 1776 edition of A Thousand Notable Things Internet Archive Others were more selective.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-4794543c8a36f202",
+      "statement": "One copy in London’s Wellcome Collection is marked only occasionally, with an annotation next to an anecdote about a German farmer who died with terrible pain in his side.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-6ba91b207fc95f58",
+      "statement": "In the story, a surgeon cuts the man open to find large pieces of wood and four steel knives—afflictions that were blamed on the devil.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-e50efdd18e431305"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
@@ -501,6 +691,16 @@
     {
       "id": "claim-7610c788dfd4a5cb",
       "statement": "Subjects were shown reminders from the time period they had forgotten—the “amnesic window ”—as well as time periods they remembered and stimuli they had never encountered before.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-7df37ea1bb4b9034"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-96978fa7896b118e",
+      "statement": "But I do.” You Might Also Like How Agatha Christie's Love of Archaeology Influenced 'Death on the Nile' February 10, 2022 Twelve Writers Bring Back Agatha Christie's Miss Marple September 19, 2022 The Life of Agatha Christie, the World’s Best-Selling Novelist, Goes Under the Microscope at the British Library September 10, 2026 Agatha Christie's 'The Mousetrap' Is Coming to Broadway November 29, 2022 What Was the Inspiration for 'Murder on the Orient Express'?",
       "status": "unconfirmed",
       "source_ids": [
         "src-7df37ea1bb4b9034"
@@ -809,701 +1009,781 @@
       "review_decision": "pending"
     },
     {
-      "id": "claim-10481ad1e5c33596",
-      "statement": "Buy Now Sleuth-Hound: The Case of the Real Sherlock Holmes by Lindsey Fitzharris Who was the real-life inspiration for Sherlock Holmes, the iconic detective created by Scottish writer Arthur Conan Doyle ?",
+      "id": "claim-856e5601e6e2fe65",
+      "statement": "Andrews Summary: Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-08b141a5960164b7",
-      "statement": "When the patient contradicted this assessment, Bell had his clothes stripped off, exposing a telltale brand on his chest: “D” for deserter. “For Bell, every patient was a text to be studied,” Fitzharris writes. “Symptoms could divulge secrets, gestures could disclose clues and the most minute detail could help him decipher a medical riddle.” Sleuth-Hound showcases Fitzharris’ characteristic wit and her gift for detailing the macabre without veering into unsavory territory.",
+      "id": "claim-fbb84ea7e7d4800b",
+      "statement": "These primates live under extraordinary conditions, but scientists have discovered that the circumstances surrounding their deaths may be even more remarkable.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-2627fabbc0f7df0e",
-      "statement": "Exhaustively researched and beautifully told, How Bright the Path Grows demonstrates that Black women were just as responsible for the march’s success as their male peers.",
+      "id": "claim-59dd3f2b069aa3ad",
+      "statement": "Researchers believed that larger primates, including many of our ancestors, were simply too heavy for even the enormous eagles of prehistoric times to carry away.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-5af44f287103a373",
-      "statement": "Yet they were sidelined both at the time and in the decades since.",
+      "id": "claim-8dc67b8bfecb1d92",
+      "statement": "During their investigation, researchers discovered the skulls and skeletal remains of adult male baboons bearing distinctive evidence of eagle attacks.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-f135dfd62998237d",
-      "statement": "Chatelain suggests that this lineup sent a clear message to Anna Arnold Hedgeman , the only woman on the march’s administrative committee: “Women were fit to entertain, but not to lead.” Hedgeman balked at the arrangement, telling her male colleagues that “it is incredible that no woman should appear as a speaker at the historic March on Washington.” Ultimately, the few women who appeared onstage at the event, including Josephine Baker , Gloria Richardson and Lena Horne , barely had a chance to speak.",
+      "id": "claim-ef03ce382a39831a",
+      "statement": "Even more surprising was the size of the victims.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-d6e40519cca82119",
-      "statement": "The first was New Yorker correspondent Janet Flanner , a “representative of American self-invention, American wit and American love for democracy, who discovered that she did her best work outside of America,” Mark Braude , a historian at Stanford University, writes in the book’s introduction.",
+      "id": "claim-8fb8092ef543948f",
+      "statement": "Baboon Skulls Reveal an Unexpected Predator Lead author Professor Catherine Hobaiter, from the School of Psychology and Neuroscience at the University of St Andrews, said: \"This was such an extraordinary expedition, any primatologist's dream!",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-ba323cf44597e909",
-      "statement": "The second was Eugen Weidmann , a “German confidence man and killer, a man so misshapen that when the Nazis occupied Paris , they tried to destroy all record of his crimes to avoid being tainted by association.” His death by guillotine in 1939 marked France’s last public execution—an event that Flanner chronicled for the New Yorker .",
+      "id": "claim-fed50f5156c2b17a",
+      "statement": "Some of the baboons there are so remote they rarely, if ever, see people, and so after a couple of days they ended up following us around -- we were probably the most interesting thing they'd seen for a while!\" She added: \"We saw the eagles while we were searching for the baboons, but we never imagined that they might be a threat to them.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-f3df81898a16c877",
-      "statement": "In a three - part profile of the Nazi leader, she cannily described Hitler as a “natural and masterly advertiser, a phenomenal propagandist within his limits, the greatest mob orator in German annals and one of the most inventive organizers in European history.” Flannery was one of the first American journalists to take Hitler’s rise to power seriously, yet she is little remembered by the general public today.",
+      "id": "claim-701e33ed920c8f4d",
+      "statement": "Then we found the first skull with a puncture mark, and then another, and another.\" The discovery initially seemed so improbable that even members of the research team were skeptical.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-359c7600e8db47ec",
-      "statement": "It’s their stories I want to tell here, giving you a flavor, if I can, of what it was like to learn them from within palace walls.” Worsley writes with candor, describing the Field of Cloth of Gold , a 1520 peace summit between England and France, as “completely useless” and admitting that “personally, I’m not such a fan” of Victoria’s husband, Prince Albert .",
+      "id": "claim-f4ff102b4cf276cd",
+      "statement": "However, as the physical evidence accumulated, the researchers became increasingly convinced that eagles were responsible for the deaths of these unusually large prey animals.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-70adee12f11ea83a",
-      "statement": "Instead, the New Yorker staff writer explains in They Stole a City , she found that “November 10, 1898, is a centuries-long day that isn’t over yet.” To examine this legacy, Collins traced the stories of four Wilmington families—relatives of both white perpetrators and Black survivors—across 125 years. “In collaboration with these living descendants, I have sought to create a more complete account of 1898 than that which can be understood solely from the archive,” the author writes.",
+      "id": "claim-5f9f80ca5b40fad7",
+      "statement": "The evidence was convincing.\" Baboons Recognize the Danger From Verreaux's Eagles The skeletal evidence was not the only indication that eagles posed a genuine threat.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-719eebabfe5d6629",
-      "statement": "Timely, necessary and unflinchingly direct, They Stole a City argues that “white supremacy was not a regression or a blip,” Collins told NPR earlier this year. “It’s a through line of American history, and the one that has persisted for a very long time into the present day.",
+      "id": "claim-c1d9295e86d8c0d9",
+      "statement": "Professor Hobaiter explained: \"One of the most exciting observations was seeing the baboons respond when a pair of Verreaux's eagles swept overhead -- primates are very specific about only responding to eagles that are a genuine threat.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-84d55d9bd69bc9ff",
-      "statement": "Although Margaret’s husband, an Apache medicine man named Silas John Edwards , was found guilty of his wife’s murder, the evidence that led to this conviction was slim, limited largely to the fact that his initials were inscribed on several of the rocks used to bludgeon her to death.",
+      "id": "claim-67150c83163ded98",
+      "statement": "Out of the Frying Pan: Coyotes, Bobcats Move Into Human-Inhabited Areas to Avoid Apex Predators -- Only to Be Killed by People May 18, 2023 Â Conservationists have argued that the presence of wolves and other apex predators, so named because they have no known predators aside from people, can help keep smaller predator species in check. ...",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-fcee61c52b48f75e",
-      "statement": "After spending 17 years behind bars, Silas John found an unlikely ally in lawyer Erle Stanley Gardner , author of the Perry Mason detective novels.",
+      "id": "claim-98767b51a03e1911",
+      "statement": "7, 2022 Â The fear predators inspire can itself reduce prey population growth rates, according to a new study.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-44515c573390088a",
-      "statement": "Thanks in large part to these efforts, Silas John was paroled; he returned home and resumed his leadership of the Holy Ground religious movement, which enabled Apache people to “free themselves from the restraints of reservation existence and determine the content of their own lives,” according to The Case of the Autographed Corpse .",
+      "id": "claim-a5bb1ee60e8cd5c0",
+      "statement": "Scientists May Finally Know Why FOSSILS & RUINS Scientists Finally Crack the Secret Code of a 400-Year-Old Shipwreck Lock Ancient Skulls Challenge Decades of Thinking About Human Evolution These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-ead0aba9bf99968f"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-be49893fed3c53b5",
-      "statement": "Buy Now Neptune’s Fortune: The Billion-Dollar Shipwreck and the Ghosts of the Spanish Empire by Julian Sancton A Spanish ship called the San José sank in 1708 with a cargo of roughly 7 million to 12 million pesos; it would later be referred to as “the world’s richest shipwreck .” Tasked with transporting treasure from the Americas to Spain, the San José “was the last of the great galleons , the last representative of this trans-Atlantic system, a major vector of globalization, of the transformation of the Western Hemisphere,” journalist Julian Sancton told Smithsonian earlier this year.",
+      "id": "claim-cfe145508cf5a7a9",
+      "statement": "The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-4365b57657ad26e4",
-      "statement": "Dooley, whose contributions were essential to the search, “was not so preoccupied by mundane questions of borders and sovereignty,” Sancton writes.",
+      "id": "claim-1028adac5e75571b",
+      "statement": "Such environments were previously considered too demanding for earlier human species, with rainforest adaptation largely regarded as an achievement of modern humans.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-2415ab191b9b9a9d",
-      "statement": "But the foreign powers that laid claim to the wreck—including Colombia , Spain , Peru and several Indigenous Bolivian communities—very much were. “Everything that followed the discovery would be a fight,” Sancton adds, and Dooley soon found himself pushed out of the narrative surrounding the historic find.",
+      "id": "claim-53b9e9804a9468d8",
+      "statement": "The results establish that Homo erectus occupied southern China well after scientists had believed the species disappeared from the region.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-5e8dd5896b9651ac"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-bd109b72a9fabfb0",
-      "statement": "A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist.",
+      "id": "claim-5f99cc15ada8cda5",
+      "statement": "This is a fascinating discovery because it confirms the presence of Homo erectus in a location we were not expecting, and at a time we hadn't considered,\" said geochronologist and co-lead author Professor Kira Westaway of Macquarie University, Sydney, Australia.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-5cee7c1327157e51",
-      "statement": "Galileo May Have Been Years Ahead of His Time Until now, historical evidence has placed the emergence of four-lens telescopes between approximately 1643 and 1645.",
+      "id": "claim-919277f146e19e1c",
+      "statement": "By examining the chemical composition of both human and animal teeth, researchers were able to reconstruct the environment that existed hundreds of thousands of years ago.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-6674d0a07e03272f",
-      "statement": "However, Moreno Madrid's research, published in the journal Annals of Science , suggests that experiments with this optical design may have begun considerably earlier and that Galileo himself may have been responsible.",
+      "id": "claim-1489e0d3622d27b2",
+      "statement": "In this case, the animal teeth and the Homo erectus teeth are telling the same story - these individuals were part of a rainforest ecosystem.\" Ancient Humans Traveled Surprisingly Long Distances The chemistry of the human teeth also provided an unexpected glimpse into how these prehistoric populations moved through their surroundings.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-12288f38efc6f7d9",
-      "statement": "If, as the text claims, the telescope analyzed was indeed manufactured by Galileo, then the earliest known experimentation with four-lens telescopes would have to be pushed back to 1630 at the latest and credited to him.",
+      "id": "claim-3f382f59f7182b04",
+      "statement": "The findings suggest that some of the individuals discovered in the Chinese caves may have moved across extensive areas of forested karst terrain during childhood, rather than spending their early lives within a small geographic area.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-79587ce0dfbbadcc",
-      "statement": "The instrument was given to him for analysis by Antonio Sebastián de Toledo Molina y Salazar, the viceroy of New Spain and Marquis of Mancera, who wanted to assess the friar's scientific abilities.",
+      "id": "claim-4912858f0e7f5df8",
+      "statement": "This suggests these humans were far more mobile than previously recognized, moving across surprisingly large distances through a complex rainforest landscape.\" Rethinking the Extinction of Homo erectus The expansion of tropical rainforests across Southeast Asia has previously been associated with the disappearance of certain ancient human groups other than Homo sapiens .",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-a2fec22446e82145",
-      "statement": "Its convex lenses were separated by a distance equal to twice their focal lengths.",
+      "id": "claim-bdbc536043e9c09a",
+      "statement": "However, the discoveries in southern China suggest that the relationship between changing forest environments and human extinction was considerably more complicated.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-048308d482955a2a",
-      "statement": "Only eight telescopes known to have been manufactured during the first half of the seventeenth century survive today, and none can be attributed to Galileo with absolute certainty (two telescopes residing in the Museum of Florence have been credited to him, but the attribution isn't universally accepted).",
+      "id": "claim-3e8733359a9d59fd",
+      "statement": "Successfully inhabiting these environments was long considered an important distinction between modern humans and our earlier relatives.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-a6a59984b95c151d",
-      "statement": "According to historical accounts, Galileo gave King Philip IV and his wife three telescopes, one large and two smaller instruments.",
+      "id": "claim-d880a62bf023e59b",
+      "statement": "While there has been growing recognition that our own species, Homo sapiens , adapted to rainforests around the world between 100,000 and 13,000 years ago, this is the first clear, direct evidence we have for another hominin living within these habitats,\" said Professor Patrick Roberts of the Max Planck Institute of Geoanthropology, Germany.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-b7b49eae4c7ccefa",
-      "statement": "These gifts were intended to win favor with the Spanish royal court and strengthen Galileo's chances of receiving a substantial financial reward offered for solving the so-called 'problem of longitude'.",
+      "id": "claim-6089760545c16662",
+      "statement": "Southern China May Have Been a Refuge for Ancient Humans Taken together, the fossil discoveries, multiple dating methods, and chemical evidence preserved in the teeth point to southern China as a potentially important refuge for some of the later populations of Homo erectus .",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-da72c2db2b7cfc78",
-      "statement": "Determining longitude accurately at sea was one of the greatest navigational challenges of the era.",
+      "id": "claim-569a449359df9a70",
+      "statement": "Although these humans are often associated with open landscapes, at least some populations were capable of inhabiting dense tropical forests and traveling across extensive territories beyond the limestone hills where their remains were discovered.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-0090a15fc1715023",
-      "statement": "A reliable solution would have been enormously valuable to maritime powers such as Spain, whose fleets traveled vast distances across the world's oceans.",
+      "id": "claim-8b58189d4aeb226d",
+      "statement": "Scientists Found Homo Erectus 200,000 Years Earlier Than Expected Oct.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-d4cf4ac09786d2b2"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-7c862c9156803732",
-      "statement": "Moreno Madrid proposes that if the telescope examined by Muñoz was indeed one of Galileo's creations, the Spanish royal family may have subsequently presented it to the Marquis of Mancera in recognition of his political and diplomatic achievements on behalf of the court in Madrid.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-d4cf4ac09786d2b2"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-41fe58c2e4c87ec7",
-      "statement": "However, no additional references to the instrument have been identified in correspondence between the Marquis and the Spanish court.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-d4cf4ac09786d2b2"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-4bc334e2266bae5b",
-      "statement": "Moreno Madrid said: \"I believe that the unambiguous attribution of the telescope in the manuscript, together with the documentary evidence that three telescopes made by Galileo - whose optical configuration remain unspecified - may have been accessible to Mancera through his connections at the Spanish court, at the very least invites consideration of this possibility.\" A Discovery That Could Rewrite Telescope History Moreno Madrid also highlighted Muñoz's credibility as a scholar with expertise in mathematics and astronomy.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-d4cf4ac09786d2b2"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-4e31cb7f1f20b81a",
-      "statement": "Was Galileo experimenting with four-lens terrestrial telescopes by 1630?",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-d4cf4ac09786d2b2"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-9c9406c5585d593f",
-      "statement": "10, 2026 Â A breakthrough in telescope imaging could reveal countless alien worlds that have been hiding in plain sight.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-d4cf4ac09786d2b2"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-99991cfd68a69fa4",
-      "statement": "Lost 1,200-Year-Old Manuscript Contains the First English Poem May 17, 2026 Â A long-lost manuscript discovered in Rome has revealed one of the oldest surviving versions of the very first known poem written in English.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-d4cf4ac09786d2b2"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-61f49e4ea31f8bb4",
-      "statement": "Now, researchers in Australia think they may have found evidence of this behaviour being described in ...",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-d4cf4ac09786d2b2"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-924742e10c4d6082",
-      "statement": "New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-2390759b0769e50f",
-      "statement": "Their findings were published in the journal Evolutionary Anthropology .",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-ac101e620c6e2c07",
-      "statement": "In some instances, the tools were shaped in ways that left these unusual features intact at their center, allowing them to remain visible and accessible to touch.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-ee2c47e1915aa7a0",
-      "statement": "Archaeologists also found much older flint tools at Revadim, Jaljulia, and Qesem Cave that prehistoric humans had retrieved after their surfaces had already been altered by age.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-1d805085928ee7d0",
-      "statement": "The researchers propose that these signs of age may have been part of what made the objects valuable to their collectors.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-bbe8be0eef18f613",
-      "statement": "Objects taken from these places may have helped them maintain a personal connection with the places that would henceforth provide their livelihood.\" Under this hypothesis, objects gathered from important hunting locations may have helped early humans preserve memories of places that were increasingly essential to their survival.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-a5f5bb7e6058b022",
-      "statement": "The archaeological discoveries do not establish that every unusual pebble, fossil, or ancient tool was deliberately kept as a souvenir.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-44dd59820b9702c4",
-      "statement": "However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-864285eadcf96f64",
-      "statement": "Given the persistence of this behavior, the researchers argue that collecting meaningful objects may have been more than a simple pastime.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-14bea1d81fc5b403",
-      "statement": "Ram concludes: \"When early humans brought a colorful stone or an old tool they had found in the landscape back to their cave, that object may have helped them remember a significant event or encounter for the rest of their lives.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-328557623eb7192d",
-      "statement": "9, 2026 Â Britainâs towering Devilâs Arrows were built from 25-tonne stones hauled at least 18 kilometers from Brimham Rocks around 4,000 years ago.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-a3bd89202b5a68d8",
-      "statement": "31, 2026 Â Archaeologists in central China have uncovered evidence that early humans were far more inventive than long assumed.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-0d8ae52d968ee722"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-d9e08b4b1555d3ea",
+      "id": "claim-720f193d411cbe12",
       "statement": "Who Were the Mystery Humans Behind Indonesiaâs Million-Year-Old Tools?",
       "status": "unconfirmed",
       "source_ids": [
-        "src-0d8ae52d968ee722"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-c0687fd486cc7757",
-      "statement": "Famous Sterkfontein Caves Deposit 1 Million Years Older Than Previously Thought June 27, 2022 Â Fossils found at the Sterkfontein Caves in South Africa reveal nearly four million years of hominin and environmental evolution.",
+      "id": "claim-b8515d6bc25da5e1",
+      "statement": "9, 2022 Â The partially fossilized remains of a giant extinct crocodilian that could have been ritualistically beheaded explain how modern crocodilian species may have evolved.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-0d8ae52d968ee722"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-8482e60bf493916e",
-      "statement": "Scientists May Finally Know Why FOSSILS & RUINS These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years This 345-Million-Year-Old Fossil Had Scientists Fooled for Decades Who Was Buried in Westminster Abbey's Roman Coffin?",
+      "id": "claim-c058862491458da1",
+      "statement": "Scientists May Finally Know Why FOSSILS & RUINS Scientists Finally Crack the Secret Code of a 400-Year-Old Shipwreck Lock Ancient Skulls Challenge Decades of Thinking About Human Evolution These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years",
       "status": "unconfirmed",
       "source_ids": [
-        "src-0d8ae52d968ee722"
+        "src-f3dfb9390ce33cf4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-692b8131f723ba2d",
-      "statement": "Credit: Â© AMNH A small fossil discovered in Scotland and regarded for nearly three decades as one of the earliest known reptiles has turned out to be a very different kind of prehistoric animal.",
+      "id": "claim-6c6834484e38d2af",
+      "statement": "Science News from research organizations Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ Date: December 5, 2026 Source: University of TÃ¼bingen Summary: Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-6d466931b6aabfac",
-      "statement": "The study was led by scientists at the American Museum of Natural History and the University of Oxford, working in collaboration with the European Synchrotron Radiation Facility.",
+      "id": "claim-f52bb392d52ce9d5",
+      "statement": "Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Two bird figurines carved from ivory found at the site of Hohle Fels Cave, approximately 40,000 years old.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-c0e8fca660184d9b",
-      "statement": "The 345-million-year-old fossil, discovered in 1984, belongs to a species called Westlothiana lizziae .",
+      "id": "claim-e5c4aa3321ca4221",
+      "statement": "They are the smallest figurines discovered to date from this period, highlighting the exceptional artistic abilities of some of Europe's earliest modern humans.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-6b341122d41134c3",
-      "statement": "Lizzie has been an icon for the early evolution of amniotes for decades,\" said Xavier Jenkins, a postdoctoral fellow in the Museum's Division of Paleontology and co-lead author of the study.",
+      "id": "claim-ef5eae4f84ff927d",
+      "statement": "In 2025, archaeologists from the University of Tübingen in Germany discovered both sculptures within the same archaeological layer, approximately 1.5 meters apart.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-183856e167ba46f1",
-      "statement": "But when we were finally able to see inside the fossil, we found an animal that looked very different from what we expected.\" Advanced X-Ray Scans Reveal Lizzie's True Identity Using powerful X-ray imaging technology at the European Synchrotron Radiation Facility in Grenoble, France, the scientists peered beneath the surface of the rock and reconstructed previously inaccessible parts of the animal's anatomy.",
+      "id": "claim-86ebaf2ab7f85c8f",
+      "statement": "The figurines demonstrate that the earliest artists were skilled ivory-carvers, who could depict delicate motifs in miniature form.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-04eccbe3faecfe20",
-      "statement": "What they discovered was strikingly different from the anatomy expected in an early reptile.",
+      "id": "claim-70d029a4a53961af",
+      "statement": "Extraordinary Detail in Miniature Ice Age Art Each of the newly discovered birds measures approximately 2 x 1 x 0.5 cm, making them considerably smaller than most other figurines from the same period, which typically measure between 3 and 9 cm.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-b8273b8bd824ec26",
-      "statement": "Instead of living primarily on land, Westlothiana appears to have been an aquatic or amphibious animal.",
+      "id": "claim-1d77fa94159e42bc",
+      "statement": "The newly discovered birds, however, appear to capture specific behaviors.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-93896a07a7c53264",
-      "statement": "The surprisingly primitive features of the skull show us that Lizzie was not only not a reptile but belonged to a much more ancient lineage.",
+      "id": "claim-83b2788063329136",
+      "statement": "Their small size suggests they may have been carried as personal talismans or used to express the identity of their creators or owners.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-0913c50f76ae7e13",
-      "statement": "Researchers now believe that characteristics such as claws and the arrangement of five digits on each hand and foot, a pattern familiar in reptiles and mammals, had already emerged in earlier animals that were still closely associated with water.",
+      "id": "claim-f42775915bbc2261",
+      "statement": "Explore More from ScienceDaily RELATED STORIES 40,000-Year-Old Signs Show Humans Were Recording Information Long Before Writing Feb.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-584f8837b0214e14",
-      "statement": "It shows that, although we think of amphibians as being more 'primitive' than reptiles today, some of the traits of reptiles were already there in the ancestor of both amphibians and reptiles.\" Ancient Footprints May Tell a Different Story The findings could also have important implications for the interpretation of prehistoric fossil tracks.",
+      "id": "claim-a1f2e3e452d2a44b",
+      "statement": "25, 2026 Â More than 40,000 years ago, Ice Age humans were carving repeated patterns of dots, lines, and crosses into tools and small ivory figurines.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-714082cd7a22d139",
-      "statement": "Recently discovered trackways have been used as evidence that amniotes first appeared during the Devonian Period, more than 359 million years ago.",
+      "id": "claim-926c2974b918c140",
+      "statement": "First Ever 3D Reconstruction of 52,000-Year-Old Woolly Mammoth Chromosomes Thanks to Serendipitously Freeze-Dried Skin July 11, 2024 Â An international research team has assembled the genome and 3D chromosomal structures of a 52,000-year-old woolly mammoth -- the first time such a feat has been achieved for any ancient DNA sample. ...",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-937984952f413f14",
-      "statement": "Some trackways previously attributed to early amniotes may instead have been left by more ancient, amphibious creatures belonging to the evolutionary lineage of tetrapods.",
+      "id": "claim-8714615bbdc414d8",
+      "statement": "17, 2022 Â A new study uses carbon isotope science to show that marked tusks in a seized ivory shipment were more than 30 years old and likely had found their way from a guarded government stockpile into the ...",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-fbedecf943192097",
-      "statement": "The broader lesson is that terrestrial-looking traits, such as a reptile-like foot, a weight-bearing forelimb, and claw-like phalanges were not unique features of tetrapods, but rather accumulated piecemeal in their close relatives, in animals that were still living in and out of the water,\" Jenkins said.",
+      "id": "claim-e2550b0e4091cf7a",
+      "statement": "Scientists May Finally Know Why FOSSILS & RUINS Scientists Finally Crack the Secret Code of a 400-Year-Old Shipwreck Lock Ancient Skulls Challenge Decades of Thinking About Human Evolution These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-3b0d6efe556e22df"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-04c5431e3e4f0f88",
-      "statement": "The Worldâs âoldest Octopusâ Was Never an Octopus Apr.",
+      "id": "claim-3d4afb6df965f2d5",
+      "statement": "Traces of cocaine, alcohol and other psychoactive substances have been found in the hair and fingernails of eight children sacrificed by the Incas.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-71d7279ac4f356b3"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-a8514c7782ff6219",
-      "statement": "7, 2026 Â A famous âoldest octopusâ fossil has been exposed as a case of mistaken identity.",
+      "id": "claim-8168ef7b6d487d39",
+      "statement": "According to Dagmara Socha, PhD, at the University of Warsaw, the substances may have been used to alleviate the physical hardships of travelling to high altitudes, or they may have served a ritual purpose.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-71d7279ac4f356b3"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-5173c03d6d3cd561",
-      "statement": "Advanced imaging revealed hidden teeth showing it was actually related to a nautilus, not an octopus.",
+      "id": "claim-76b9dc896c0810ec",
+      "statement": "It was performed during times of drought, famine or social unrest, or in connection with significant events in the ruler's life.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-71d7279ac4f356b3"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-8221822e9b22ac95",
-      "statement": "This Ancient Animal Was One of the First to Eat Plants on Land Feb.",
+      "id": "claim-ce31e2fa20c28e9f",
+      "statement": "Sacrifices on mountain peaks, volcanoes and other important sites and sanctuaries were intended to secure the favour of the gods.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-71d7279ac4f356b3"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-498e159a177e20b4",
-      "statement": "11, 2026 Â Hundreds of millions of years ago, the first animals to crawl onto land were strict meat-eaters, even as plants had already taken over the landscape.",
+      "id": "claim-8fa35da71e2fab92",
+      "statement": "An international team including Socha, from the Centre for Andean Studies at the University of Warsaw, examined the remains of eight children who died during capacocha rituals and were preserved as mummies in the cold.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-71d7279ac4f356b3"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-ccd29b81dcb3bfbd",
-      "statement": "Mystery of 'Very Odd' Elasmosaur Finally Solved: Fiercely Predatory Marine Reptile Is New Species May 23, 2025 Â A mysterious sea monster fossil discovered decades ago in British Columbia has finally revealed its true identity â and itâs unlike anything scientists have seen before.",
+      "id": "claim-f0676def4dc76801",
+      "statement": "Their remains were discovered between the 1920s and 1990s at archaeological sites in Peru, Argentina and Chile.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-71d7279ac4f356b3"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-fe970f83957b5ad5",
-      "statement": "Scientists May Finally Know Why FOSSILS & RUINS These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years This 345-Million-Year-Old Fossil Had Scientists Fooled for Decades Who Was Buried in Westminster Abbey's Roman Coffin?",
+      "id": "claim-83a9809d4812378e",
+      "statement": "The children were estimated to have been between six and 14 years old when they died.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-3774591d4c1a4162"
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-d17f93b823ebfc83",
+      "statement": "Some were probably killed by blows to the head, while others were buried alive.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-f7e4fc7bdea2077b",
+      "statement": "Their findings were published in the journal Antiquity .",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-64f20206b0537807",
+      "statement": "The finding is not surprising, as chewing coca was common in Andean culture, both in everyday life and during religious ceremonies.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-a14f238ab76da6b4",
+      "statement": "Rolled-up portions of leaves have been discovered in the mouths of some mummies, and pouches containing coca have been found alongside the bodies,\" Socha said.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-f6cf4e884ddae875",
+      "statement": "The children may also have been given alcohol in the form of chicha , a fermented corn beverage, to calm them and reduce their awareness of what was happening.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-49cf1ff1910c72b2",
+      "statement": "Historical sources had already indicated that chicha was consumed during ceremonies and rituals and offered to the gods.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-1421da4dc99623b2",
+      "statement": "One of the most revealing cases was that of a young girl found on the Chuscha volcano.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-40c82f3e1bd55b52",
+      "statement": "In the final period of the girl's life, a decrease in cocaine concentration was observed.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-fecabb2de5b74958",
+      "statement": "Harmine is a compound found in several plant families, including passionflowers ( Passifloraceae ) and madder ( Rubiaceae ), as well as in Banisteriopsis caapi , a vine used today to prepare the ritual psychedelic brew known as ayahuasca .",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-5c7cf47dd2576088",
+      "statement": "However, its presence in the sample does not necessarily mean the child was given ayahuasca .",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-8c7cf4c49520bda4",
+      "statement": "The researchers do not rule out the possibility that the harmine came from another plant or was administered on its own, perhaps for its medicinal properties.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-605c9e3b091bd55b",
+      "statement": "We hypothesize that coca, alcohol, and other plant-based substances may have been used to improve the children's well-being, reduce fatigue, or alleviate the hardships of travelling to high altitudes.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-df8af54067d6147d",
+      "statement": "A study in West Pomerania has found that greater awareness of the benefits of conservation does not necessarily translate into greater acceptance of growing herds.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-5008d3c74a2fb3ef",
+      "statement": "More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-71d7279ac4f356b3"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-856bbd5b4a691b45",
+      "statement": "Researchers from Poland, Peru and Hungary set out to establish whether seismic activity was another important factor behind their movements.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-ee720b78745fda98",
+      "statement": "They also compared the findings with historical documents to determine whether the damage was likely to have been caused by earthquakes and whether it predated the abandonment of each site.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-cd25ad8813a1f13c",
+      "statement": "The findings, published in the Journal of Archaeological Science (DOI: 10.1016/j.jas.2026.106703), suggest that the fate of some settlements may have been shaped not by a single catastrophic earthquake but by the cumulative effects of repeated, less powerful tremors over decades or even centuries. “The observed structural damage and unusual architectural features suggest that local, shallow-focus earthquakes may have contributed to the abandonment of certain settlements.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-f7f55be09aa289cf",
+      "statement": "However, not all migrations were linked to seismic activity.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-8a14efc8c6a309c1",
+      "statement": "In the case of Malata, the abandonment was politically motivated, and no earthquake-related damage was identified prior to the site being deserted.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-e9787126a2866902",
+      "statement": "Founded during the Spanish colonial period, Laiqa Laiqa was abandoned less than two decades later.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-6e9f3bfa5d9949ea",
+      "statement": "Political and logistical considerations may have been the main reasons, although researchers cannot rule out a contribution from earthquakes.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-870f37aeda9c7d61",
+      "statement": "The damage suggests that buildings may have been affected by multiple earthquakes rather than one exceptionally powerful event.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-cc8c4868f8a56728",
+      "statement": "According to the researchers, the damage probably accumulated over approximately 250 years.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-0496026462bfa593",
+      "statement": "Researchers also found structural deformations there, including leaning walls and damage to the church.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-b45b1b818e85e343",
+      "statement": "If buildings were repeatedly damaged by weaker tremors, their current state might give the impression that they were struck by one massive cataclysm.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-1eee6e57d51ab57e",
+      "statement": "A study in West Pomerania has found that greater awareness of the benefits of conservation does not necessarily translate into greater acceptance of growing herds.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
+      ],
+      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
+      "review_decision": "pending"
+    },
+    {
+      "id": "claim-d7936a25a79bd36a",
+      "statement": "More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.",
+      "status": "unconfirmed",
+      "source_ids": [
+        "src-2fbea68ce00d53d4"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
@@ -1589,8 +1869,8 @@
       "review_decision": "pending"
     },
     {
-      "id": "claim-445b0b697b814c55",
-      "statement": "More on this topic Life Millet was eaten in Poland more than a century earlier than thought History & Culture Polish archaeologists uncover ‘lavish home of Roman legion commander’ Before adding a comment, please read the Terms and Conditions of the Science in Poland forum.",
+      "id": "claim-f9297e392dfe202b",
+      "statement": "A study in West Pomerania has found that greater awareness of the benefits of conservation does not necessarily translate into greater acceptance of growing herds.",
       "status": "unconfirmed",
       "source_ids": [
         "src-a398a0a890ee17f5"
@@ -1609,991 +1889,501 @@
       "review_decision": "pending"
     },
     {
-      "id": "claim-2efc65bf0325a4f8",
-      "statement": "Life Millet was eaten in Poland more than a century earlier than thought Ewelina Krajczyńska-Wujec 18.11.2026 update: 18.11.2026 3 minutes read Przeczytaj ten tekst w języku polskim Adobe Stock Evidence of millet consumption in what is now Poland dates back to around 1590 BCE, more than a century earlier than previously thought.",
+      "id": "claim-25648e5d85a484e7",
+      "statement": "In 1972, Dutch animal behaviour specialist Hans Kruuk noted that simply spending time with hyenas revealed how different they were from what was expected.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-9cbb201ad402d363"
+        "src-a76cbc13db48406b"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-1cfe7da9bc5acb23",
-      "statement": "The researchers analysed remains from 192 individuals found at various archaeological sites, combining isotope measurements with archaeological, anthropological and genetic data.",
+      "id": "claim-ce248bb2673bb226",
+      "statement": "This was after spending five years observing spotted hyenas in the Serengeti and Ngorongoro Crater in Tanzania.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-9cbb201ad402d363"
+        "src-a76cbc13db48406b"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-f6400073840796f6",
-      "statement": "The results were published in Science Advances .",
+      "id": "claim-e21774111b9cb1d4",
+      "statement": "While the daughters remained with their kin, my observations were the first to reveal the challenging process by which the sons left to join other clans where they vied to become the one favoured to breed.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-9cbb201ad402d363"
+        "src-a76cbc13db48406b"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-f832a88a8df3aa69",
-      "statement": "Human remains from sites including Pielgrzymowice provided evidence that millet was introduced gradually, initially being consumed by only a small group of people.",
+      "id": "claim-c4cf66d8a92c3c82",
+      "statement": "The young male, Mhisi, was the first hyena I was able to observe for short periods of time before fitting radio collars, and he was the last survivor of the clan I’d been following.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-9cbb201ad402d363"
+        "src-a76cbc13db48406b"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-01a2ff0ac9a9a938",
-      "statement": "Its consumption was not restricted by gender, age or social status.",
+      "id": "claim-65af11ee8d75d15d",
+      "statement": "Rob Davies The collapse of Mhisi’s first clan towards the end was a harsh lesson concerning reduced chances of survival in clans that were too small.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-9cbb201ad402d363"
+        "src-a76cbc13db48406b"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-ee0d0d7d08f3410e",
-      "statement": "Until now, the appearance of millet in Europe has been linked to broad transformations occurring during the Bronze Age, such as the development of contacts between distant communities, the exchange of goods and ideas, and increased population mobility.",
+      "id": "claim-e98f40cc82b198ad",
+      "statement": "The scene was set a decade earlier by a large-scale culling of hyenas near Satara to reduce predation pressure on zebra and wildebeest.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-9cbb201ad402d363"
+        "src-a76cbc13db48406b"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-1340d3d94b0ad742",
-      "statement": "Its introduction offered Bronze Age communities a way to make use of previously less productive land, at a time when food demand was rising and climatic conditions were changing.",
+      "id": "claim-58e3364dba630c84",
+      "statement": "After one female died in a battle with a neighbouring clan, the others perished in lion encounters or hunting accidents.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-9cbb201ad402d363"
+        "src-a76cbc13db48406b"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-539977724ecf28d4",
-      "statement": "More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.",
+      "id": "claim-1919484a6e09781c",
+      "statement": "It has been responsible for around 2.3 billion cases and four million deaths since the year 2000 .",
       "status": "unconfirmed",
       "source_ids": [
-        "src-9cbb201ad402d363"
+        "src-528c6e15ec4bfd24"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-20fa8b784ae84f0c",
-      "statement": "History & Culture Polish archaeologists uncover ‘lavish home of Roman legion commander’ Ewelina Krajczyńska-Wujec 22.10.2026 update: 22.10.2026 3 minutes read Przeczytaj ten tekst w języku polskim Roman floors discovered in Novae.",
+      "id": "claim-21cbdedbd922c589",
+      "statement": "In other words, it may have been a driver of human evolution.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-528c6e15ec4bfd24"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-948cda34e39c9acd",
-      "statement": "Preliminary findings suggest it was the praetorium – the residence of the legate who commanded the entire legion.",
+      "id": "claim-754116583a4a1bc6",
+      "statement": "They suggest that malaria was a significant health risk tens of thousands of years before farming lifestyles emerged.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-528c6e15ec4bfd24"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-924fafd4d2b14fa7",
-      "statement": "Novae in northern Bulgaria was an important Roman and Byzantine military centre and the base of the First Italian Legion ( legio I Italica ), founded in the 1st century CE.",
+      "id": "claim-feed0159cbe67ffd",
+      "statement": "More importantly, we found that malaria may have been shaping human populations by creating high-risk zones where human survival might have been difficult.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-528c6e15ec4bfd24"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-171f7469d4fcf55a",
-      "statement": "A joint Polish-Bulgarian team has been excavating the site since 1960.",
+      "id": "claim-7fe755ed00c3a849",
+      "statement": "But the role of infectious diseases has been often overlooked.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-528c6e15ec4bfd24"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-4cb2e1d1112ac5b5",
-      "statement": "Inside, archaeologists found the remains of a large bathhouse, painted plaster, an intricate floor made of colourful bricks, unusual sculptures and inscribed altars.",
+      "id": "claim-2b8f73ce70fcf82c",
+      "statement": "We first reconstructed a set of maps of where malaria could have been a big problem for humans over the past 74,000 years.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-528c6e15ec4bfd24"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-3794495ab03091ba",
-      "statement": "We discovered 3,000 m2, but the building originally was 4.5 thousand m2.",
+      "id": "claim-52b6eacb82bd66b3",
+      "statement": "Ancient human populations avoided, or were unable to survive in, areas with possible high malaria transmission risk for most of their prehistoric past.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-528c6e15ec4bfd24"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-6dcfbdf8c6e51402",
-      "statement": "It was probably the praetorium , i.e. the residence of the legion's legate, the general who commanded the entire legion, Caesar's eye and ear, making sure the legion did not rebel,\" says Professor Piotr Dyczek, director of the Antiquity of Southeastern Europe Research Centre at the University of Warsaw.",
+      "id": "claim-26e5f5a1171818f3",
+      "statement": "Its evolutionary history was previously studied by another research group focusing on genetic analysis, tracing its ancient origin and spread across African populations.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-528c6e15ec4bfd24"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-586419c36f242288",
-      "statement": "There were communal baths for the entire legion.",
+      "id": "claim-96a48bde5a5c92e2",
+      "statement": "New textbooks were launched that intend to teach children in grades 1 through 6 (typically between 6 and 11, but in reality often older than the expected age for their grade) about: how democratic institutions are organised and how they function what it means to be a citizen and how citizens can participate in civic life the rights of all citizens and their responsibilities towards others and their communities.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-3583ef5e694d11db",
-      "statement": "Although this will have to be confirmed, everything points to a residence, especially since the furnishings were luxurious.",
+      "id": "claim-5cfc3501b218b476",
+      "statement": "We found that a simple, textbook-based approach can significantly improve civic knowledge across a broad range of students.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-d2fb713073008c53",
-      "statement": "We found fragments of bronze furniture, various figurines and precious ceramics.\" Archaeologists know the layouts of many Roman legionary camps, including those in Bulgaria, but modern cities have been built over large parts of many of them, making full excavations impossible.",
+      "id": "claim-00da1b579d688852",
+      "statement": "These were Grand Bassa (along the central coast), Montserrado (which is home to the capital, Monrovia) and Nimba (in the north-east).",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-acdff3ab48a142bb",
-      "statement": "In fact, none of them have been discovered in their entirety; they are always reconstructed from fragments.",
+      "id": "claim-630ea5d1df9e2634",
+      "statement": "The remaining schools were scheduled to receive the programme later.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-f270a3cd6e2baa39",
-      "statement": "If our assumptions are confirmed, we will have the first fully discovered structure of this type,\" Dyczek says.",
+      "id": "claim-b944771e266c4791",
+      "statement": "Instead, the programme was designed around something much simpler: getting textbooks to students and helping teachers use them consistently.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-b6e994d68a36d61f",
-      "statement": "We discovered one very large house, which was most likely the leader's house.",
+      "id": "claim-be86282028a0effb",
+      "statement": "Brazil is about to find out Our study found this actually happened.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-a950a979d7665341",
-      "statement": "On top of all this, we found a very rare Avar earring.",
+      "id": "claim-b2363f24ca8d3f93",
+      "statement": "In schools receiving the programme, 96% of students received a textbook, and 94% reported regularly taking it home.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-407ecb044f19dc2b",
-      "statement": "Two inscribed altars were also discovered, one of them almost intact with its full inscription.",
+      "id": "claim-14e3133493d86318",
+      "statement": "The learning curve After one school year, the difference in knowledge between the students who received the civics programme and those who did not was clear.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-c779172e025dadc2",
-      "statement": "Archaeologists also found the head of the god Mithra, a fragment of a marble head from an official imperial portrait and an unusual architectural element shaped like a pine cone, rarely found on the Lower Danube.",
+      "id": "claim-93ecbdbddeb429af",
+      "statement": "The improvement was roughly equivalent to moving a student from the middle of the pack to 15 percentile points higher.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-d41127fcf99b4755",
-      "statement": "They have been documenting ancient architectural elements, pottery fragments and roof tiles exposed by the low water.",
+      "id": "claim-e7638ca9a6ba99da",
+      "statement": "The gains were not limited to children who were already doing well in school.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-b5c51bd224976fff",
-      "statement": "The findings could help solve one of Novae's major mysteries: where its ancient port was located.",
+      "id": "claim-9bc8b13cce309f2c",
+      "statement": "For example, studies in Kenya and Sierra Leone found that providing textbooks led to little or no improvement in average student learning.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-01b1ea15289de468",
-      "statement": "More on this topic History & Culture Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert Life Millet was eaten in Poland more than a century earlier than thought Before adding a comment, please read the Terms and Conditions of the Science in Poland forum.",
+      "id": "claim-f21755ba0f09cec5",
+      "statement": "In the Kenyan case, books were too difficult for many students and also in English, which was most students’ third language.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-37d04b1e97b13e44",
-      "statement": "More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.",
+      "id": "claim-329d208c580c937b",
+      "statement": "The books were at a level and in a language they could understand.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-263b3e8a88da82f3"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-b15b7dbdedb327da",
-      "statement": "This was part of a larger project on giraffe skulls that started in 2022 with colleagues from institutions in Africa and Europe, including the Giraffe Conservation Foundation and the University of Cape Town.",
+      "id": "claim-74f55198c185aa46",
+      "statement": "This was not too surprising: previous research suggests that changing behaviour is difficult without opportunities to put civic knowledge into practice.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-9fd546209db20bc5",
-      "statement": "Read more: We studied more than 500 giraffe skulls from all over Africa – and confirmed there are 4 distinct species We looked at all four giraffe species and found a surprisingly wide variety of unusual features on their teeth and skulls, from injuries to infections and possible defects in their development.",
+      "id": "claim-78ba56a8f1999e19",
+      "statement": "The relatively simple, scalable approach was able to give children a stronger foundation of civic knowledge.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-32d484e34bb02ad1",
-      "statement": "What we found Considering that we managed to collect the largest ever sample of giraffe skulls, we are confident that our observations realistically mirror the conditions seen in wild giraffes.",
+      "id": "claim-fcb024d5b441b964",
+      "statement": "Children learned substantially more about citizenship and democracy through an approach that was designed to work within the realities of the country’s schools.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-e366aee1edafd88f",
-      "statement": "The most significant finding was the frequency of what appears to be periodontitis , a disease affecting the tissues around the teeth.",
+      "id": "claim-c940ae6ccc958bcf",
+      "statement": "Long-term research has found that civic knowledge acquired during childhood and adolescence is associated with greater civic participation and engagement later in life.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-e55a624798d9c547",
-      "statement": "Signs of this condition were found in 40% of the studied skulls.",
+      "id": "claim-90de32b779f0e321",
+      "statement": "Researcher Kate Marple-Cantrell co-authored the research on which this article was based.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-ba7e6df5f7b4f1e0"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-2971728dee398b57",
-      "statement": "The study also found unusual patterns of tooth wear.",
+      "id": "claim-9cb5143dabd31656",
+      "statement": "I was particularly interested in how much confidence people drew from one another.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-f40370a372fa9aa9",
-      "statement": "In some giraffes, a single tooth was much more worn than its neighbours, or only one part of a tooth showed extreme wear.",
+      "id": "claim-7161e24c2d9142d3",
+      "statement": "As a journalist, I was hearing from people whose views might otherwise never have made the news.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-bb5a2c262cef45d1",
-      "statement": "We found bone changes and broken ossicones (the horn-like structures on a giraffe’s head) that may have resulted from such encounters and caused severe pain.",
+      "id": "claim-a8fa797f442382ba",
+      "statement": "There have been occasions when I’ve waited until I’ve left a country before reporting critically on its government.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-cfbbba911c281419",
-      "statement": "Asymmetrical ossicones were observed in 7% of the specimens, with one ossicone typically shorter or positioned differently.",
+      "id": "claim-8233fcd3fcd75be4",
+      "statement": "According to the researchers, advocating for the decriminalisation of abortion was where that cooperation reached its limits.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-ad2f3f39a01ccc74",
-      "statement": "Broken ossicones were more common in males (13%), supporting the idea that “necking” plays an important role.",
+      "id": "claim-eb4f3f49e8aa9a14",
+      "statement": "Drawing on protest data from 1997 to 2023, the CMI researchers found that demonstrations concerning women’s rights in Nigeria focused largely on gender-based violence and sexual assault, with economic and land rights receiving less attention.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-18ce30b9f17a2b8a",
-      "statement": "Fractures were found in 13.3% of male skulls and 3.1% of females.",
+      "id": "claim-c522b715e1cc49e3",
+      "statement": "It found that while the gender gap in protest participation was relatively small, it was much wider in other areas of public life.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-95a0948066c2deb2",
-      "statement": "Female giraffe are less likely to engage in such behaviour, so fractures in their skulls may have been caused by accidents, defence behaviour or getting caught in forage or other obstacles.",
+      "id": "claim-d2ab29b959b2351a",
+      "statement": "As a woman reporting in different parts of Africa, I’ve often found that other women tell me things once the camera is switched off that they’re not prepared to say publicly.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-8938d9ea16bc5bc1",
-      "statement": "The abnormal growth was so extensive that it had altered part of the skull shape and one ossicone.",
+      "id": "claim-de074c31b7a2b3b1",
+      "statement": "When the Muslim Brotherhood was in power in Egypt, I went to interview an elderly woman who opposed the movement.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-446fb92ead0fd49c"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-72bf186ccb8d5847",
-      "statement": "Thilivhali Rasimphi, David Tinarwo et Tshimangadzo Sophie Mulaudzi sont des chercheurs spécialisés dans les technologies du biogaz, l'économie circulaire et le développement économique rural.",
+      "id": "claim-5b14940ba70fe108",
+      "statement": "Her neighbours were supporters and had been intimidating her.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-c017e9ca40f9809a",
-      "statement": "Les petits exploitants agricoles des zones rurales du Limpopo qui ne sont pas raccordés au réseau électrique national pourraient transformer le fumier de leurs animaux, leurs déchets alimentaires ainsi que les feuilles et tiges de leurs cultures en biogaz (énergie propre).",
+      "id": "claim-0ad4b243d4d76d06",
+      "statement": "It was quite a contrast to what I’d experienced in Tahrir Square.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-88152d3fca3c5178",
-      "statement": "Le digestat , une matière solide ou liquide riche en nutriments, est issu de ce processus après la production du gaz.",
+      "id": "claim-9ca60daf6a62dbb8",
+      "statement": "For the woman I interviewed, however, it was her neighbours who made her afraid to speak.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
+        "src-b27e881d788e9682"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-799e1e777c92238a",
-      "statement": "En quoi un biofertilisant serait-il bénéfique pour les agriculteurs ?",
+      "id": "claim-9f8fe2e3020b1bd2",
+      "statement": "It reflects the very plight of the document she championed: an epochal investigation whose warnings have been completely unheeded, its recommendations buried, and the Congo itself left to suffer in the dark corners of the international conscience.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
+        "src-0508281cfac5fc43"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-a568e41532d6a258",
-      "statement": "Le chômage élargi (qui prend en compte les personnes ayant cessé de chercher un emploi) est y également supérieur à la moyenne nationale.",
+      "id": "claim-6633995d4161f509",
+      "statement": "Arendt noted that granting the slain the ‘right to be remembered’ was a self-evident acknowledgement that we share a common humanity.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
+        "src-0508281cfac5fc43"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-c812be01159ea447",
-      "statement": "La province est en grande partie rurale, et les petites exploitations agricoles et d’élevage jouent un rôle important pour les revenus des ménages et la sécurité alimentaire.",
+      "id": "claim-88a423e9cb83ad70",
+      "statement": "Its most explosive finding concluded that the targeted mass killings of Hutu refugees and Congolese civilians by Rwandan forces and their allies, if proven before a competent court, ‘could be characterized as crimes of genocide.’ The response to this truth-telling was telling.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
+        "src-0508281cfac5fc43"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-60b1e8aed30b45b5",
-      "statement": "La matière organique contenue dans le digestat est bénéfique pour les sols, car elle aide à retenir l’humidité.",
+      "id": "claim-b7b83ee893ad050e",
+      "statement": "Whistleblowers were forced to leak the draft text to Le Monde just weeks before its release, terrified that immense political pressure would force the UN to dilute Pillay’s uncompromising language.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
+        "src-0508281cfac5fc43"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-e40b60dd55159630",
-      "statement": "Le digestat est-il utile au-delà de l’agriculture ?",
+      "id": "claim-0f0793d36a98f1d5",
+      "statement": "Eastern Congo has been a site of violent conflict including the perpetration of war crimes for several decades, as demonstrated by the UN Congo Mapping exercise published in 2010.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
+        "src-0508281cfac5fc43"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"
     },
     {
-      "id": "claim-5f3bcc51e750d3c1",
-      "statement": "Mais de grandes quantités sont souvent abandonnées autour des habitations, des enclos à bétail, des parcs d’engraissement, des marchés et des zones de transformation alimentaire.",
+      "id": "claim-44273ea78daed4f4",
+      "statement": "Joncia has been seriously ill… Where our children are or whether they are alive, we do not know… Our grief cannot be expressed in words…’ The philosopher Hannah Arendt spoke of the ‘right to be remembered.’ Surely that is the last of our rights, the one we ought to defend when all the others – such as the right to life – have failed.",
       "status": "unconfirmed",
       "source_ids": [
-        "src-a2b5f146915f6763"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-3f37ef7163eac5cf",
-      "statement": "Dans de nombreuses communautés, les déchets alimentaires et le fumier animal sont abandonnés dans des dépotoirs sauvages.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-a2b5f146915f6763"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-00210307fd6e7e10",
-      "statement": "Read more: Pourquoi l’électrification est l’un des sujets phares de la COP31 Nous avons constaté que les petites entreprises et les coopératives pouvaient également se lancer dans la production de biofertilisants.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-a2b5f146915f6763"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-e5943d4f5e7c3496",
-      "statement": "Les jeunes que nous avons interrogés se sont montrés intéressés par la production et la commercialisation de compost et d’engrais organiques à base de digestat.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-a2b5f146915f6763"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-9ae8a59d8481d4d2",
-      "statement": "Ce n’est pas parce qu’il est naturel qu’il est automatiquement sans danger.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-a2b5f146915f6763"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-f364d01ab5018689",
-      "statement": "Le principe est simple : analyser le produit, le traiter si nécessaire et l’utiliser correctement.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-a2b5f146915f6763"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-1343fb9d5377e3a4",
-      "statement": "A deficiency noted in both countries was the lack of collaboration between agencies.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-cc6f960ae531a775",
-      "statement": "In June 2026, 22 countries were on the grey list .",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-7a44c67499c7f986",
-      "statement": "Of these, six were in Africa: Angola, Cameroon, Côte d'Ivoire, Democratic Republic of Congo, Kenya and South Sudan.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-147b96abf26aeac2",
-      "statement": "Read more: South Africa has been grey listed for not stopping money laundering and terrorism funding.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-fc667ecf28abeca7",
-      "statement": "For instance, large cash deposits that don’t match a customer’s known income, or money moved rapidly through several accounts to disguise where it came from might be reported.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-688223c1fa0878d0",
-      "statement": "It rated Kenya non-compliant on national cooperation and coordination, and found that the country had not shown that investigators could obtain all the relevant information held by the Financial Reporting Centre.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-75eb9ffb0f27f19a",
-      "statement": "What this showed was that creating a coordination structure does not in itself create cooperation.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-d28850b1d1515046",
-      "statement": "The bottleneck may occur after intelligence has been produced.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-a0550eb2dcc8697d",
-      "statement": "Kenya, which was added to the list in February 2024, is still under watch.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-965bccbaf31572f0"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-3accac5a3a2910dc",
-      "statement": "During his reign, a secret death squad was regularly used to kill his opponents, a bogus HIV cure was created and forced upon patients, and up to 1,000 people were taken to secret detention sites in a literal witch hunt, among other abuses.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-16ea02c00b98de1c",
-      "statement": "Elections were held every five years, but irregularities, society-wide fear and intimidation, and a divided opposition prevented any serious challenge to his power for two decades.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-ec5c5afc82466e95",
-      "statement": "He was initially supposed to serve a three-year transitional term as part of the coalition agreement, but broke with it in 2019 by deciding to serve the full five-year term.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-f6b0b13f440853b5",
-      "statement": "The Reforms That Never Came Since Barrow took power, civic space in The Gambia has undoubtedly opened in ways that would have been unimaginable under Jammeh.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-c9b9f34bb7202784",
-      "statement": "Further, a series of parliamentary and local elections, as well as the 2021 presidential election, have been free and fair .",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-619173f9f9b71f0b",
-      "statement": "Nevertheless, concrete reforms to the state apparatus have been minimal.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-5901010dc70e7c1f",
-      "statement": "While Barrow accepted the recommendations of the Truth, Reconciliation and Reparations Commission (TRRC), which investigated abuses under Jammeh, their implementation has been slow .",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-5d6c7cedd50f3670",
-      "statement": "The Public Order Act, which also has its origins in colonialism, remains in place and has been used to stifle dissent .",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-cbe1d7364a43d288",
-      "statement": "Grotesque Governance Failures Barrow’s campaign for a third term has been shrouded in several policy failures reaching a boiling point, several of which have national implications demonstrating the inability of the government to address longstanding challenges that have plagued The Gambia for decades.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-fba37ccdf76b689d",
-      "statement": "While service gradually improved through the completion of repairs and the arrival of a new ferry in 2026 , the economic impact was significant and raised questions about why the Barrow government had not addressed an aging fleet when the issues with it had been known for years.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-864129f20cdb6124",
-      "statement": "Its presence was not renewed due to its cost , leaving The Gambia more dependent on imports through regional arrangements.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-f9b67f20911854e5",
-      "statement": "The shortfall became clear in April, when the National Water and Electricity Company (NAWEC) announced load shedding .",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-db285cda9e1e3318",
-      "statement": "In June, NAWEC announced supply deficits exceeded 50 percent of demand , and in July and August outages of over eight hours were routine.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-f29518351713fc7d",
-      "statement": "A boiling point was reached in early September as outages stretched up to 48 hours in some areas .",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-9cf227868a2c720c",
-      "statement": "The unrest continued for days and only ceased when the police announced a ban on unauthorised demonstrations .",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-c8e1f143497cf530",
-      "statement": "The protests marked a significant turning point, as this was the first time since Barrow took office in 2017 that protests over quality-of-life issues morphed, at a national scale, into a concrete political demand in the form of his resignation.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-62a371ead7d3154a",
-      "statement": "The anger built on earlier frustrations with how the government had handled crises, including the 2022 importation of contaminated cough syrups , which killed at least 70 children.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-266f3567543ac2b8",
-      "statement": "Barrow kept the health minister in office , claimed the situation was under co ntrol as children were still dying and praised his ministry’s response.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-cec2621771c55893",
-      "statement": "The only time the opposition largely united around one candidate was in the 2016 election that brought Barrow to power, demonstrating the power of such an alliance under this voting system.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-11d03250c27f99f2",
-      "statement": "The UDP has consistently won the most votes of any opposition party, but has never won more than about 36 percent of the vote, well short of what was needed to win.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-3a0f0a525d5d44ed",
-      "statement": "Darboe has run for president in every election since 1996 except 2016 , when he was imprisoned.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-21c75677d8b8302c",
-      "statement": "His inability to run was seen as a critical factor in the opposition coalescing and removing Jammeh.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-cbec5e825ee4cfb4",
-      "statement": "Such clashes have been rare in recent campaigns, and the Independent Electoral Commission (IEC) noted that the incident violated the peace pact signed by the candidates, demonstrating heightened tensions and the potential risk of post-election clashes.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-eacdaa599f63c3d4"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-4ed467642b9b3c44",
-      "statement": "Subsequently, since multiparty politics was introduced in 1992, several months before and immediately after a general election have been the most violent periods in Kenya’s post-independence era.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-9428d9d709bc43a5",
-      "statement": "In the 2007 elections, in which Mwai Kibaki emerged as the winner against his greatest presidential challenger, Raila Odinga, the violence that followed had 1,100 people killed, displaced 300,000, and left the country deeply divided on tribal lines, according to the United Nations Human Rights Office.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-ecd43c1d8c4cd78d",
-      "statement": "Although peace was restored in early 2008 through the efforts of Kofi Annan, the late Secretary-General of the United Nations, whose mediation process established the National Cohesion and Integration Commission, whose agenda is to promote national identity, mitigate politics of tribal competition, and eliminate discrimination based on ethnic, racial and religious backgrounds, perceived students’ voices of being ‘tribeless’ appear to have been muffled or completely lost through allegiance to tribal solidarity.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-4503dae5241aab1d",
-      "statement": "In a study conducted with Julian Allnoch, a researcher on development issues in eastern Africa at the University of Nairobi, the two researchers noted that while interviews show students largely reject ethnic voting, survey results reveal ethnicity remains decisive, especially when students have a co-ethnic in the race. “Students reported feeling pressured to vote along ethnic lines, even as they emphasised democratic norms and economic performance as key evaluative criteria,” the two researchers said.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-6160dc6d3a2db35d",
-      "statement": "Ruto had campaigned as the champion of ‘hustlers’, a socio-economic category of informal-sector workers on low, piecemeal incomes who were oppressed and economically marginalised by political elites that have dominated Kenyan politics since independence.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-120b104623044ab9",
-      "statement": "Despite the perception that the hustler rallying point won the presidential vote, the survey shows that students’ voting was strongly influenced by ethnic agenda.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-e23bd3ef3fae1b81",
-      "statement": "According to the study, in 2022, most Kalenjin students voted for Ruto, who is a Kalenjin, while Luo students voted for Raila, their tribesman. “Students’ preferred candidate by ethnicity, and this suggests ethnic voting occurred in 2022,” noted Kuppens But while many Kikuyu university students voted for Ruto in 2022, a follow-up in-depth interview by Kuppens and Allnoch in 2024 showed Ruto’s popularity among Kikuyu students had dipped significantly after Rigathi Gachagua was impeached that year, while support for the president did not drop among Kalenjin students, his own ethnic group.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-c359e931903dfee3",
-      "statement": "According to Kuppens and Allnoch’s survey, only one student among those who took part in follow-up in-depth interviews in 2024 believed that Ruto’s victory in the 2022 general election was evidence of Kenya’s transition from ethnic to class-based voting.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-f83725ad6e95ddca",
-      "statement": "According to Kuppens study, university students, like other Kenyan voting publics, are ready to support co-ethnics in the race, a process in which a presidential candidate has a running mate from another tribe.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-7041de343f859bcb",
-      "statement": "Even then, students continue to downplay their decision on ethnic voting and put the blame on other Kenyans, but according to Kuppens and Allnoch, Kenyan university students are usually drawn to ethnic voting because of the primal fear of exclusion should their tribe lack national political representation.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-96feb041a9a4bb82",
-      "statement": "The emerging argument is that most Kenyan university students are not intrinsically ‘tribeless’ in their voting behaviour and, according to Kuppens, there are reasons to believe that they are increasingly drawn to ethnic voting than when Uhuru Kenyatta was voted for his second presidential term in 2017.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
-      ],
-      "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
-      "review_decision": "pending"
-    },
-    {
-      "id": "claim-ab386e3a55f2cec0",
-      "statement": "Drawing a parallel from a survey conducted in 2022 at the University of Nairobi by Narrelle Gilchrist, a PhD candidate at Princeton University and two other academics, Amanda Edgwell, an assistant professor of political science at the University of Alabama and Sebastian Elischer, an associate professor of political science at the University of Florida, Kuppens and Allnoch suggested that deteriorating economic conditions were reinforcing tribal identities and hence ethnic voting in Kenya.",
-      "status": "unconfirmed",
-      "source_ids": [
-        "src-35b60ffba6a6860a"
+        "src-0508281cfac5fc43"
       ],
       "notes": "Phrase extraite automatiquement du texte source. À vérifier dans le document original et à recouper avec des sources indépendantes. Extraction non équivalente à une preuve.",
       "review_decision": "pending"

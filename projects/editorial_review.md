@@ -1,13 +1,13 @@
 # File de revue éditoriale — Observateur Actif
 
-Affirmations en attente : **246**
+Affirmations en attente : **225**
 
 > Ce document est une aide à la revue, pas une validation des faits.
 > Ne jamais approuver une affirmation sur la seule base de son extraction.
 
-## 1. claim-c3e0a5be2a1e5393
+## 1. claim-38e188580134e252
 
-**Affirmation candidate :** JOIN TODAY JOIN TODAY Skip to content SHARE: Share to Facebook Share to X Share via Email Copy permalink to clipboard https://archaeology.org/news/2026/12/02/possible-ocher-processing-site-found-in-azerbaijan/ Copied to clipboard AGHDARA, AZERBAIJAN—According to Azernews , a Neolithic camp discovered in western Azerbaijan may have been a center for ocher processing and trade.
+**Affirmation candidate :** The tomb was one of many near Callatis, a trading center settled by Greek colonists.
 
 **Statut actuel :** unconfirmed
 
@@ -15,7 +15,7 @@ Affirmations en attente : **246**
 
 **Sources à consulter :**
 
-- [News - Possible Ocher Processing Site Found in Azerbaijan - Archaeology Magazine](https://archaeology.org/news/2026/12/02/possible-ocher-processing-site-found-in-azerbaijan/) — Archaeology Magazine (consultée le 2026-12-03T16:24:38.476033+00:00; source favorable déclarée : non / à évaluer)
+- [News - Elaborate Greek Tomb Investigated in Romania - Archaeology Magazine](https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.027743+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -32,9 +32,9 @@ _À compléter manuellement._
 
 ---
 
-## 2. claim-1d974243fa29bb4a
+## 2. claim-3607bd6940af4981
 
-**Affirmation candidate :** Ocher pieces, stone tools, pottery, and bones have been uncovered at the Janyatag site, which is situated on the sunny slope of a hill between the Gülyatag River and the Janyatag River.
+**Affirmation candidate :** Two sarcophagi, which contained the remains of a child between the ages of eight and 11 and a youth between 16 and 18, were discovered in the chamber.
 
 **Statut actuel :** unconfirmed
 
@@ -42,7 +42,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [News - Possible Ocher Processing Site Found in Azerbaijan - Archaeology Magazine](https://archaeology.org/news/2026/12/02/possible-ocher-processing-site-found-in-azerbaijan/) — Archaeology Magazine (consultée le 2026-12-03T16:24:38.476033+00:00; source favorable déclarée : non / à évaluer)
+- [News - Elaborate Greek Tomb Investigated in Romania - Archaeology Magazine](https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.027743+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -59,9 +59,9 @@ _À compléter manuellement._
 
 ---
 
-## 3. claim-5ab5055f883b4a54
+## 3. claim-6e37acf30a74c8b9
 
-**Affirmation candidate :** Researchers from the Azerbaijan National Academy of Sciences suggest ocher was mined from nearby sources, and carried to the Janyatag camp, where it was processed into smaller pieces for distribution to settlements in the plains.
+**Affirmation candidate :** Although robbed in antiquity, the tomb had been repaired, and new offerings were deposited, perhaps by surviving relatives.
 
 **Statut actuel :** unconfirmed
 
@@ -69,7 +69,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [News - Possible Ocher Processing Site Found in Azerbaijan - Archaeology Magazine](https://archaeology.org/news/2026/12/02/possible-ocher-processing-site-found-in-azerbaijan/) — Archaeology Magazine (consultée le 2026-12-03T16:24:38.476033+00:00; source favorable déclarée : non / à évaluer)
+- [News - Elaborate Greek Tomb Investigated in Romania - Archaeology Magazine](https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.027743+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -86,9 +86,9 @@ _À compléter manuellement._
 
 ---
 
-## 4. claim-d4c16e5b1fdd4497
+## 4. claim-24c59dc8c249c0a9
 
-**Affirmation candidate :** JOIN TODAY JOIN TODAY Skip to content SHARE: Share to Facebook Share to X Share via Email Copy permalink to clipboard https://archaeology.org/news/2026/12/02/roman-era-statue-unearthed-in-southwestern-turkey/ Copied to clipboard Marble statue of a woman ANTALYA, TURKEY— Yeni Şafak reports that an 1,800-year-old marble statue has been unearthed in southwestern Turkey at the site of the ancient city of Perge.
+**Affirmation candidate :** Four ceremonial hearths were found outside the tomb entrance. Ştefan said that mourners may have burned grapevine wood, in honor of Dionysus, the Greek god of wine who was also associated with death and rebirth.
 
 **Statut actuel :** unconfirmed
 
@@ -96,7 +96,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [News - Roman-Era Statue Unearthed in Southwestern Turkey - Archaeology Magazine](https://archaeology.org/news/2026/12/02/roman-era-statue-unearthed-in-southwestern-turkey/) — Archaeology Magazine (consultée le 2026-12-03T16:24:38.661134+00:00; source favorable déclarée : non / à évaluer)
+- [News - Elaborate Greek Tomb Investigated in Romania - Archaeology Magazine](https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.027743+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -113,9 +113,9 @@ _À compléter manuellement._
 
 ---
 
-## 5. claim-e5ebc4a57de9f967
+## 5. claim-10bfa5c716ae679d
 
-**Affirmation candidate :** Culture and Tourism Minister Mehmet Nuri Ersoy said that the statue was discovered under about 10 feet of earth in the exercise courtyard of the city’s Northern Baths.
+**Affirmation candidate :** CAMBRIDGE, ENGLAND— Phys.org reports that a team of researchers led by Agnese Benzonelli of the University of Cambridge has analyzed gold figurines discovered in three ceramic vessels at the Muisca site of Divino Niño in the Andes Mountains of Colombia.
 
 **Statut actuel :** unconfirmed
 
@@ -123,7 +123,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [News - Roman-Era Statue Unearthed in Southwestern Turkey - Archaeology Magazine](https://archaeology.org/news/2026/12/02/roman-era-statue-unearthed-in-southwestern-turkey/) — Archaeology Magazine (consultée le 2026-12-03T16:24:38.661134+00:00; source favorable déclarée : non / à évaluer)
+- [News - Gold Objects Made by Colombia’s Muisca People Analyzed - Archaeology Magazine](https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.301998+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -140,9 +140,9 @@ _À compléter manuellement._
 
 ---
 
-## 6. claim-e8d4ea32b162413d
+## 6. claim-3cce1910758bed58
 
-**Affirmation candidate :** JOIN TODAY JOIN TODAY Skip to content SHARE: Share to Facebook Share to X Share via Email Copy permalink to clipboard https://archaeology.org/news/2026/12/02/family-returns-ancient-coffin-lid-to-egypt/ Copied to clipboard Egyptian coffin lid LONDON, ENGLAND— Ahram Online reports that a coffin lid estimated to be 2,350 years old has been handed over to the Egyptian Embassy in London.
+**Affirmation candidate :** Emeralds, small gold ingots, and a seashell were also recovered near the vessels.
 
 **Statut actuel :** unconfirmed
 
@@ -150,7 +150,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [News - Family Returns Ancient Coffin Lid to Egypt - Archaeology Magazine](https://archaeology.org/news/2026/12/02/family-returns-ancient-coffin-lid-to-egypt/) — Archaeology Magazine (consultée le 2026-12-03T16:24:38.851878+00:00; source favorable déclarée : non / à évaluer)
+- [News - Gold Objects Made by Colombia’s Muisca People Analyzed - Archaeology Magazine](https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.301998+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -167,9 +167,9 @@ _À compléter manuellement._
 
 ---
 
-## 7. claim-2a6f9a442d170d39
+## 7. claim-f6cd82294dc46f46
 
-**Affirmation candidate :** The object is thought to have been brought to England by a British officer and war correspondent who traveled in Africa.
+**Affirmation candidate :** Variations in the shapes of the figurines’ eyes, ears, and mouths were recorded.
 
 **Statut actuel :** unconfirmed
 
@@ -177,7 +177,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [News - Family Returns Ancient Coffin Lid to Egypt - Archaeology Magazine](https://archaeology.org/news/2026/12/02/family-returns-ancient-coffin-lid-to-egypt/) — Archaeology Magazine (consultée le 2026-12-03T16:24:38.851878+00:00; source favorable déclarée : non / à évaluer)
+- [News - Gold Objects Made by Colombia’s Muisca People Analyzed - Archaeology Magazine](https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.301998+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -194,9 +194,9 @@ _À compléter manuellement._
 
 ---
 
-## 8. claim-72c95e09d61223d5
+## 8. claim-63309b24f550b20d
 
-**Affirmation candidate :** It was then purchased at auction by a British woman in 2014.
+**Affirmation candidate :** The researchers noted that one figure had unevenly positioned eyes, and the coils on another were not uniform, suggesting that the objects had been crafted by several artisans with different skill levels.
 
 **Statut actuel :** unconfirmed
 
@@ -204,7 +204,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [News - Family Returns Ancient Coffin Lid to Egypt - Archaeology Magazine](https://archaeology.org/news/2026/12/02/family-returns-ancient-coffin-lid-to-egypt/) — Archaeology Magazine (consultée le 2026-12-03T16:24:38.851878+00:00; source favorable déclarée : non / à évaluer)
+- [News - Gold Objects Made by Colombia’s Muisca People Analyzed - Archaeology Magazine](https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.301998+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -221,7 +221,520 @@ _À compléter manuellement._
 
 ---
 
-## 9. claim-c9c26791fd586771
+## 9. claim-254fcbb6656fab57
+
+**Affirmation candidate :** Benzonelli thinks that the artifacts in each vessel were crafted by several individuals.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [News - Gold Objects Made by Colombia’s Muisca People Analyzed - Archaeology Magazine](https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.301998+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 10. claim-ad2e52f7c6b21218
+
+**Affirmation candidate :** It is not clear if the objects were all deposited in each vessel at the same time, however. “What defines a bundle is not the uniformity of its parts but the intentional act of bringing them together,” the researchers noted. “The many hands identified through our analysis were therefore not incidental to the offerings: they were part of their significance.” Read the original scholarly article about this research in the journal Archaeological and Anthropological Sciences .
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [News - Gold Objects Made by Colombia’s Muisca People Analyzed - Archaeology Magazine](https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.301998+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 11. claim-4361ab1c6d8ddbfd
+
+**Affirmation candidate :** JOIN TODAY JOIN TODAY Skip to content SHARE: Share to Facebook Share to X Share via Email Copy permalink to clipboard https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/ Copied to clipboard Bone tool BERLIN, GERMANY— The Guardian reports that more than 8,000 artifacts excavated in Greece by a Nazi archaeologist were handed over to the Greek ambassador in Berlin.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [News - Germany Repatriates Paleolithic Artifacts to Greece - Archaeology Magazine](https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.527750+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 12. claim-371f8eed15d24cd8
+
+**Affirmation candidate :** Lina Mendoni, Greece’s Minister of Culture, said that the cave was repeatedly occupied between 42,000 and 24,000 years ago. “The protection of our cultural heritage and the claim of the goods that were removed from the country during the German occupation, as well as any monument that has been trafficked illegally, are a political priority of the ministry of culture,” she explained.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [News - Germany Repatriates Paleolithic Artifacts to Greece - Archaeology Magazine](https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.527750+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 13. claim-3e8116aa1d245c2c
+
+**Affirmation candidate :** Long thought to have been lost, the objects were recently found during an inventory at the Saxony-Anhalt State Museum of Prehistory, and will be reunited with other artifacts discovered in Seidi Cave that now reside in the collection at the Archaeological Museum of Thebes.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [News - Germany Repatriates Paleolithic Artifacts to Greece - Archaeology Magazine](https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/) — Archaeology Magazine (consultée le 2026-12-10T04:57:54.527750+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 14. claim-53e62f8b44d8c32d
+
+**Affirmation candidate :** A Thousand Notable Things , by the English writer Thomas Lupton , was first published in 1579.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 15. claim-8c8d43309bc4bf99
+
+**Affirmation candidate :** But how-to books like A Thousand Notable Things suggest that our ancestors’ preoccupations were not entirely different.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 16. claim-fa435845140c9511
+
+**Affirmation candidate :** In a revealing preface , he argued that imbibing many passages of “strangeness and variety” was preferable to being “fed too long with one food” by reading entire books.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 17. claim-5f97c6982a7b103e
+
+**Affirmation candidate :** A Thousand Notable Things enjoyed no fewer than 33 editions, remaining in print from the time Sir Francis Drake circumnavigated the globe in the late 16th century until at least 1827, the year the first known photograph was taken.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 18. claim-f8be17fba222caa6
+
+**Affirmation candidate :** Originating in Italy and published throughout the 16th, 17th and 18th centuries, the most popular of these works were continually translated and reprinted across Europe.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 19. claim-d5bc5541afbeac27
+
+**Affirmation candidate :** Need to know: The philosopher’s stone For centuries, alchemists sought the elusive philosopher’s stone , a mythical substance that was alleged to transform base metals such as lead into precious ones like silver and gold.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 20. claim-2ed203dd031cd760
+
+**Affirmation candidate :** Of course, there was no guarantee that everything Lupton suggested would work: whether sleeping on your right side during pregnancy really meant the baby would be male, or that dreaming of eagles flying overhead was necessarily a sign of imminent good fortune.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 21. claim-178cd6772ed85e0a
+
+**Affirmation candidate :** If some passages sound absurd or downright dangerous to modern ears (henbane and mercury are highly poisonous), consider that much of Lupton’s material was cutting-edge in its day.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 22. claim-4c037bf9b447e2c3
+
+**Affirmation candidate :** His most-cited source was Antoine Mizauld , a Parisian astronomer, physician and adviser to the French queen Marguerite de Valois .
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 23. claim-14f8e715abfaa74d
+
+**Affirmation candidate :** Personal copies We know that contemporary readers found Lupton’s eclectic material engaging because of their annotations in personal copies, precious few of which remain today.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 24. claim-db077c1109da77de
+
+**Affirmation candidate :** We might speculate that its owner was managing symptoms of dietary issues or gout.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 25. claim-1bbf320fa1376897
+
+**Affirmation candidate :** A page from a 1776 edition of A Thousand Notable Things Internet Archive Others were more selective.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 26. claim-4794543c8a36f202
+
+**Affirmation candidate :** One copy in London’s Wellcome Collection is marked only occasionally, with an annotation next to an anecdote about a German farmer who died with terrible pain in his side.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 27. claim-6ba91b207fc95f58
+
+**Affirmation candidate :** In the story, a surgeon cuts the man open to find large pieces of wood and four steel knives—afflictions that were blamed on the devil.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs](https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.905444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 28. claim-c9c26791fd586771
 
 **Affirmation candidate :** The next morning, authorities found the car halfway down a grassy slope at Newlands Corner, near Guildford, about 15 miles away.
 
@@ -231,7 +744,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -248,7 +761,7 @@ _À compléter manuellement._
 
 ---
 
-## 10. claim-942a026ff86e9914
+## 29. claim-942a026ff86e9914
 
 **Affirmation candidate :** The vehicle was “well off the main road,” with its headlights still on and its hood thrown into the bushes, a police report noted.
 
@@ -258,7 +771,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -275,7 +788,7 @@ _À compléter manuellement._
 
 ---
 
-## 11. claim-aef51a2f68810bf9
+## 30. claim-aef51a2f68810bf9
 
 **Affirmation candidate :** What they didn’t find was the driver—and no one would for another ten days.
 
@@ -285,7 +798,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -302,7 +815,7 @@ _À compléter manuellement._
 
 ---
 
-## 12. claim-3b0f85d3cbe796ff
+## 31. claim-3b0f85d3cbe796ff
 
 **Affirmation candidate :** A newspaper article about Christie's disappearance Hulton Archive / Getty Images On December 12, two men reported their suspicion that Christie was staying at the Swan Hydropathic Hotel in Harrogate, North Yorkshire, more than 200 miles north of Guildford.
 
@@ -312,7 +825,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -329,7 +842,7 @@ _À compléter manuellement._
 
 ---
 
-## 13. claim-23af14d7edc4ab08
+## 32. claim-23af14d7edc4ab08
 
 **Affirmation candidate :** She was checked in as Teresa Neele, borrowing the last name of the woman with whom her then-husband, Archibald (better known as Archie), was having an affair.
 
@@ -339,7 +852,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -356,7 +869,7 @@ _À compléter manuellement._
 
 ---
 
-## 14. claim-baee4054b283c80b
+## 33. claim-baee4054b283c80b
 
 **Affirmation candidate :** Brought to Harrogate on December 14 to identify his wife, Archie confirmed that Teresa and Christie were one and the same, bringing the official disappearance to a close and launching a vicious round of fresh scrutiny.
 
@@ -366,7 +879,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -383,7 +896,7 @@ _À compléter manuellement._
 
 ---
 
-## 15. claim-cc577271fbaedd35
+## 34. claim-cc577271fbaedd35
 
 **Affirmation candidate :** Others have pointed out that the resulting media attention turned Christie, who was already a best-selling author, into a true celebrity.
 
@@ -393,7 +906,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -410,7 +923,7 @@ _À compléter manuellement._
 
 ---
 
-## 16. claim-4e903a629c6db348
+## 35. claim-4e903a629c6db348
 
 **Affirmation candidate :** She has a particular skill at confounding your expectations and assumptions.” The “great rupture of 1926” Known today as the best-selling fiction author of all time, Christie wrote 66 detective novels and 14 short story collections, including titles like And Then There Were None , Murder on the Orient Express and Death on the Nile .
 
@@ -420,7 +933,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -437,7 +950,7 @@ _À compléter manuellement._
 
 ---
 
-## 17. claim-ff992b26ad63a144
+## 36. claim-ff992b26ad63a144
 
 **Affirmation candidate :** She was the creator of the beloved characters Hercule Poirot and Miss Marple, and her work has been adapted hundreds of times for film, television and theater.
 
@@ -447,7 +960,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -464,7 +977,7 @@ _À compléter manuellement._
 
 ---
 
-## 18. claim-8165d521163c03ea
+## 37. claim-8165d521163c03ea
 
 **Affirmation candidate :** June 1926 marked the publication of her sixth novel, The Murder of Roger Ackroyd , which was so popular that a second printing was ordered just a few weeks after the initial release.
 
@@ -474,7 +987,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -491,7 +1004,7 @@ _À compléter manuellement._
 
 ---
 
-## 19. claim-25d2b0d30a230a48
+## 38. claim-25d2b0d30a230a48
 
 **Affirmation candidate :** Christie’s mother, Clara Miller , died that April.
 
@@ -501,7 +1014,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -518,7 +1031,7 @@ _À compléter manuellement._
 
 ---
 
-## 20. claim-4fb28620deb15b71
+## 39. claim-4fb28620deb15b71
 
 **Affirmation candidate :** Toward the end of the year, Archie announced that he’d been having an affair with a woman named Nancy Neele and asked for a divorce.
 
@@ -528,7 +1041,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -545,7 +1058,7 @@ _À compléter manuellement._
 
 ---
 
-## 21. claim-a0070553f50de11e
+## 40. claim-a0070553f50de11e
 
 **Affirmation candidate :** The car struck something, and I was flung against the steering wheel and injured my chest and my head.
 
@@ -555,7 +1068,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -572,7 +1085,7 @@ _À compléter manuellement._
 
 ---
 
-## 22. claim-3d984d3896d395b1
+## 41. claim-3d984d3896d395b1
 
 **Affirmation candidate :** I was dazed by the blow and lost my memory.” A photo of Christie and her daughter, Rosalind The Sketch via Newspapers.com Christie’s actions following the crash and her true state of mind over the following days are contested.
 
@@ -582,7 +1095,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -599,7 +1112,7 @@ _À compléter manuellement._
 
 ---
 
-## 23. claim-fdd12b82adf0edff
+## 42. claim-fdd12b82adf0edff
 
 **Affirmation candidate :** What’s clear, however, is that public scrutiny—both during and after Christie’s disappearance—was relentless. “Through the dark years of 1927 and 1928, she became the person she would not otherwise have been,” author Laura Thompson writes in Agatha Christie: An English Mystery . “She became a writer.
 
@@ -609,7 +1122,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -626,7 +1139,7 @@ _À compléter manuellement._
 
 ---
 
-## 24. claim-627b484ff5301407
+## 43. claim-627b484ff5301407
 
 **Affirmation candidate :** Her dreams became her work, and her work became everything. … It was the way to survive the great rupture of 1926: either that or go under.” Two steps forward, one step back Thanks to a combination of gender stereotypes, market incentives and the timeless human appetite for a good scandal, Christie’s private pain became a matter of public obsession. “As late as February 1928, Agatha’s disappearance was still in the news, her behavior having become a byword for duplicitous conduct,” writes Thompson, who is also the author of a recently published account of the disappearance.
 
@@ -636,7 +1149,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -653,7 +1166,7 @@ _À compléter manuellement._
 
 ---
 
-## 25. claim-068c34531bc8cf68
+## 44. claim-068c34531bc8cf68
 
 **Affirmation candidate :** It’s about getting the story.” For British journalists, Christie’s disappearance was impossible to resist, conjuring up headlines like “‘Mystery Novelist Disappears in Own Mystery,’ that sort of thing,” Bingham explains. “Christie was not really a household name at that point in time, but the story is so good that you don’t need that level of fame to make the story.” Historian Lucy Worsley , author of Agatha Christie: An Elusive Woman , says that reader appetite for salacious stories drove newspaper coverage of what was essentially a personal tragedy.
 
@@ -663,7 +1176,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -680,7 +1193,7 @@ _À compléter manuellement._
 
 ---
 
-## 26. claim-f44a9b1755267ec1
+## 45. claim-f44a9b1755267ec1
 
 **Affirmation candidate :** But she also believes that Christie faced additional scrutiny as a woman in the public eye. “There were quite a lot of reasons in 1926 why it might have seemed appropriate to put her back in her box,” Worsley says. “She’d been very successful.
 
@@ -690,7 +1203,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -707,7 +1220,7 @@ _À compléter manuellement._
 
 ---
 
-## 27. claim-d33c321bced755bc
+## 46. claim-d33c321bced755bc
 
 **Affirmation candidate :** Times were changing in the 1920s, but things don’t change that fast.” Moss, the author of a cultural history of hotels in Britain, also highlights the role of the Hydropathic Hotel—now the Old Swan Hotel —in Christie’s construction of a new identity as Mrs.
 
@@ -717,7 +1230,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -734,7 +1247,7 @@ _À compléter manuellement._
 
 ---
 
-## 28. claim-79fcdb735cc6997b
+## 47. claim-79fcdb735cc6997b
 
 **Affirmation candidate :** Teresa Neele. “She was no longer the well-behaved wife and mother,” Moss says. “Her story fits in with my overall analysis of hotels in that period, as spaces in which guests could test out different versions of themselves, a different version of what it meant to be a woman in the modern period.” Loss of memory The Christie family’s official explanation for the novelist’s disappearance was loss of memory—a version of events that took root almost immediately.
 
@@ -744,7 +1257,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -761,7 +1274,7 @@ _À compléter manuellement._
 
 ---
 
-## 29. claim-bd34cbf64ffe8404
+## 48. claim-bd34cbf64ffe8404
 
 **Affirmation candidate :** Police had called Archie on December 14 to tell him they suspected his wife was staying at the Hydropathic Hotel.
 
@@ -771,7 +1284,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -788,7 +1301,7 @@ _À compléter manuellement._
 
 ---
 
-## 30. claim-4c99e21ef5f00f5d
+## 49. claim-4c99e21ef5f00f5d
 
 **Affirmation candidate :** He arrived in North Yorkshire that evening and “took up a position in the lounge” where he could look for her unobserved, according to the London Times .
 
@@ -798,7 +1311,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -815,7 +1328,7 @@ _À compléter manuellement._
 
 ---
 
-## 31. claim-8a21bd05637564c8
+## 50. claim-8a21bd05637564c8
 
 **Affirmation candidate :** A newspaper article about Christie's reappearance at the Hydropathic Hotel Daily Herald via Newspapers.com After the couple came face to face, the hotel’s manager reported that Christie “only seemed to regard [Archie] as an acquaintance whose identity she could not quite fix.” Archie, for his part, confirmed his wife’s identity to a reporter.
 
@@ -825,7 +1338,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -842,7 +1355,7 @@ _À compléter manuellement._
 
 ---
 
-## 32. claim-9881dda175c94389
+## 51. claim-9881dda175c94389
 
 **Affirmation candidate :** As news spread that the missing novelist was alive, if not quite well, public opinion soured.
 
@@ -852,7 +1365,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -869,7 +1382,7 @@ _À compléter manuellement._
 
 ---
 
-## 33. claim-792511cde1777a3d
+## 52. claim-792511cde1777a3d
 
 **Affirmation candidate :** Experts cast doubt on her loss-of-memory claim; a member of Parliament called the disappearance a “ cruel hoax ” and demanded an account of what the search had cost the government. (The reported number was modest: just £12 and 10 shillings, or roughly $910 today).
 
@@ -879,7 +1392,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -896,7 +1409,7 @@ _À compléter manuellement._
 
 ---
 
-## 34. claim-d3899e73955f16e6
+## 53. claim-d3899e73955f16e6
 
 **Affirmation candidate :** Her reported symptoms are similar to dissociative amnesia , also known as psychogenic amnesia, which is clinically defined as the “inability to recall important autobiographical information, typically of a traumatic or stressful nature, that is inconsistent with ordinary forgetting.” Agatha Christie's mysterious disappearance: What really happened?
 
@@ -906,7 +1419,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -923,7 +1436,7 @@ _À compléter manuellement._
 
 ---
 
-## 35. claim-d9d57617b1d2ac64
+## 54. claim-d9d57617b1d2ac64
 
 **Affirmation candidate :** Watch on “Unlike at the time, when [Christie] was being judged by her peers and people that she knew, we now know that the scientific evidence supports the existence of a phenomenon like this,” says Michael Anderson , a memory researcher at the University of Cambridge in England. “It occurs, and to highly credible people with a range of backgrounds.
 
@@ -933,7 +1446,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -950,7 +1463,7 @@ _À compléter manuellement._
 
 ---
 
-## 36. claim-eb02b33db924c2a9
+## 55. claim-eb02b33db924c2a9
 
 **Affirmation candidate :** I think this recommends that we look back with some sympathy to her and think that this could have been a real thing.” Anderson supervised doctoral research by Laura Marsh , a psychologist who studied people experiencing dissociative amnesia.
 
@@ -960,7 +1473,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -977,7 +1490,7 @@ _À compléter manuellement._
 
 ---
 
-## 37. claim-7610c788dfd4a5cb
+## 56. claim-7610c788dfd4a5cb
 
 **Affirmation candidate :** Subjects were shown reminders from the time period they had forgotten—the “amnesic window ”—as well as time periods they remembered and stimuli they had never encountered before.
 
@@ -987,7 +1500,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.226161+00:00; source favorable déclarée : non / à évaluer)
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1004,7 +1517,34 @@ _À compléter manuellement._
 
 ---
 
-## 38. claim-0781125bbebe9561
+## 57. claim-96978fa7896b118e
+
+**Affirmation candidate :** But I do.” You Might Also Like How Agatha Christie's Love of Archaeology Influenced 'Death on the Nile' February 10, 2022 Twelve Writers Bring Back Agatha Christie's Miss Marple September 19, 2022 The Life of Agatha Christie, the World’s Best-Selling Novelist, Goes Under the Microscope at the British Library September 10, 2026 Agatha Christie's 'The Mousetrap' Is Coming to Broadway November 29, 2022 What Was the Inspiration for 'Murder on the Orient Express'?
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?](https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:54.963832+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 58. claim-0781125bbebe9561
 
 **Affirmation candidate :** The missive was from the Hamburg Regional Court and stated that Ernst was under investigation for “aiding and abetting murder” in Riga , Latvia, in 1941.
 
@@ -1014,7 +1554,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1031,7 +1571,7 @@ _À compléter manuellement._
 
 ---
 
-## 39. claim-12a245b0afc8c212
+## 59. claim-12a245b0afc8c212
 
 **Affirmation candidate :** Ernst’s wife, Lieselotte; his son, Peter; and Peter’s wife, Ingrid, were all home when the note was delivered.
 
@@ -1041,7 +1581,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1058,7 +1598,7 @@ _À compléter manuellement._
 
 ---
 
-## 40. claim-7fe49f53b0e5dadd
+## 60. claim-7fe49f53b0e5dadd
 
 **Affirmation candidate :** When Ernst returned home for lunch, Peter confronted him, but the older man was undaunted.
 
@@ -1068,7 +1608,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1085,7 +1625,7 @@ _À compléter manuellement._
 
 ---
 
-## 41. claim-c82a7b9fdf2c1974
+## 61. claim-c82a7b9fdf2c1974
 
 **Affirmation candidate :** Ernst and Lieselotte Hemicker with their son, Peter, at center Courtesy of Lorenz Hemicker Ernst was interrogated for a fifth time in March 1969, but it wasn’t until 1971 that the Hemickers received notice that the preliminary investigation had been completed and a hearing date set.
 
@@ -1095,7 +1635,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1112,7 +1652,7 @@ _À compléter manuellement._
 
 ---
 
-## 42. claim-cb7c1794d70f4c09
+## 62. claim-cb7c1794d70f4c09
 
 **Affirmation candidate :** Because of his failing health, Ernst was declared unfit to travel, so his lawyer and Peter attended on his behalf.
 
@@ -1122,7 +1662,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1139,7 +1679,7 @@ _À compléter manuellement._
 
 ---
 
-## 43. claim-c4835ee38ad0a579
+## 63. claim-c4835ee38ad0a579
 
 **Affirmation candidate :** The prosecutor had just declared that he was considering charging Ernst “for his involvement in the murder of at least 25,000 Jews from the Riga Ghetto” on November 30 and December 8, 1941.
 
@@ -1149,7 +1689,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1166,7 +1706,7 @@ _À compléter manuellement._
 
 ---
 
-## 44. claim-24041511e2f5f8db
+## 64. claim-24041511e2f5f8db
 
 **Affirmation candidate :** It was the second-largest single-location mass shooting of the Holocaust, and it took place shortly before the Nazis switched to using gas chambers as their primary method of murdering Jews.
 
@@ -1176,7 +1716,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1193,7 +1733,7 @@ _À compléter manuellement._
 
 ---
 
-## 45. claim-798cb21578b87bb8
+## 65. claim-798cb21578b87bb8
 
 **Affirmation candidate :** Need to know: The Holocaust by bullets Of the six million Jews murdered during the Holocaust, as many as two million were killed by the Nazis and their co-conspirators in mass shootings conducted across German-occupied Soviet territory.
 
@@ -1203,7 +1743,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1220,7 +1760,7 @@ _À compléter manuellement._
 
 ---
 
-## 46. claim-3cb6b71a750e5d64
+## 66. claim-3cb6b71a750e5d64
 
 **Affirmation candidate :** An additional 2.7 million Jews were murdered at the five Nazi killing centers : Chelmno, Belzec, Sobibor, Treblinka and Auschwitz-Birkenau.
 
@@ -1230,7 +1770,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1247,7 +1787,7 @@ _À compléter manuellement._
 
 ---
 
-## 47. claim-75e830369cd50e2a
+## 67. claim-75e830369cd50e2a
 
 **Affirmation candidate :** Lorenz, who was born in West Germany in 1978, grew up knowing that his grandfather’s wartime actions were his father’s “inner demon.” When Lorenz was 5, his father told him that Ernst had “served with distinction”—but he said the words with a sarcastic undertone.
 
@@ -1257,7 +1797,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1274,7 +1814,7 @@ _À compléter manuellement._
 
 ---
 
-## 48. claim-cffa18458726b30f
+## 68. claim-cffa18458726b30f
 
 **Affirmation candidate :** Then Peter told his son that Ernst had been an SS officer who’d engineered the pits where Jews were killed near Riga. “My impression is that [my father] had a kind of fear that he would be blamed, that he’s a child of a perpetrator … and this was something he carried with him like a millstone through the rest of his life,” Lorenz said in a recent interview with the “ Bodacious Tenacity ” podcast.
 
@@ -1284,7 +1824,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1301,7 +1841,7 @@ _À compléter manuellement._
 
 ---
 
-## 49. claim-3f3c7ea336fee551
+## 69. claim-3f3c7ea336fee551
 
 **Affirmation candidate :** At the time, Ernst was a civil engineer in Germany and a low-ranking officer in the SS , which he’d voluntarily joined in 1933.
 
@@ -1311,7 +1851,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1328,7 +1868,7 @@ _À compléter manuellement._
 
 ---
 
-## 50. claim-d2e9618caac7769b
+## 70. claim-d2e9618caac7769b
 
 **Affirmation candidate :** Iļja Ļenskis , director of the Riga-based Jews in Latvia Museum , says that the Soviets had tried to recruit local Jews as supporters but were largely unsuccessful. “Nazi propaganda,” however, suggested “that the Soviet regime was mostly Jewish-based and Jewish-supported,” Ļenskis explains.
 
@@ -1338,7 +1878,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1355,7 +1895,7 @@ _À compléter manuellement._
 
 ---
 
-## 51. claim-f7d4bc74ae36c3b5
+## 71. claim-f7d4bc74ae36c3b5
 
 **Affirmation candidate :** A 1942 photo of the Riga Ghetto Bundesarchiv, Bild / Otto Donath via Wikimedia Commons under CC BY-SA 3.0 Germany portrayed itself as the “defender of ‘Western’ culture against the ‘ Judeo-Bolshevik threat ,’” according to the United States Holocaust Memorial Museum .
 
@@ -1365,7 +1905,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1382,7 +1922,7 @@ _À compléter manuellement._
 
 ---
 
-## 52. claim-ccb8a89f058d3441
+## 72. claim-ccb8a89f058d3441
 
 **Affirmation candidate :** In her 1970s memoir, I Survived Rumbuli , Holocaust survivor Frida Michelson described German soldiers marching into Varaklani , a town about 100 miles southeast of Riga. “They found no opposition,” she wrote . “On the contrary, many local Latvians were leading them around and showing them where Jews lived.” Within days of the Germans’ arrival in Riga, Einsatzgruppen (Nazi mobile killing units) and the Arājs Kommando , a Latvian collaborationist unit rapidly assembled by former police officer Viktors Arājs , murdered several thousand Jews.
 
@@ -1392,7 +1932,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1409,7 +1949,7 @@ _À compléter manuellement._
 
 ---
 
-## 53. claim-b87c9a5e32eb827f
+## 73. claim-b87c9a5e32eb827f
 
 **Affirmation candidate :** Those who tried to escape through the windows were shot.
 
@@ -1419,7 +1959,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1436,7 +1976,7 @@ _À compléter manuellement._
 
 ---
 
-## 54. claim-379556723f9df73c
+## 74. claim-379556723f9df73c
 
 **Affirmation candidate :** Over the following weeks, Latvian Jews were stripped of their rights and property.
 
@@ -1446,7 +1986,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1463,7 +2003,7 @@ _À compléter manuellement._
 
 ---
 
-## 55. claim-78fbd5696ec16ed2
+## 75. claim-78fbd5696ec16ed2
 
 **Affirmation candidate :** Jews were forced to lie facedown in earthen pits, atop the previous group of victims, before being shot in the back of the head.
 
@@ -1473,7 +2013,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1490,7 +2030,7 @@ _À compléter manuellement._
 
 ---
 
-## 56. claim-b6ebfc21063673ab
+## 76. claim-b6ebfc21063673ab
 
 **Affirmation candidate :** Those who survived this initial onslaught found themselves buried alive, suffocating to death under the weight of the bodies above them.
 
@@ -1500,7 +2040,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1517,7 +2057,7 @@ _À compléter manuellement._
 
 ---
 
-## 57. claim-de1c88c4e84c8c17
+## 77. claim-de1c88c4e84c8c17
 
 **Affirmation candidate :** Although Ernst denied any involvement in the Babi Yar Massacre, Lorenz writes that “I cannot imagine that he was completely unaware of what the terrorist organization he belonged to was doing around him.” A photo taken during the 1941 Babi Yar Massacre in Kyiv, Ukraine Public domain via Wikimedia Commons The Rumbula Massacre In late October 1941, SS head Himmler ordered the mass murder of Riga’s Jews to make room in the ghetto for Jews deported from Germany, Austria and Czechoslovakia.
 
@@ -1527,7 +2067,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1544,7 +2084,7 @@ _À compléter manuellement._
 
 ---
 
-## 58. claim-571a64a89448e668
+## 78. claim-571a64a89448e668
 
 **Affirmation candidate :** Because he was dissatisfied with how slowly the killing was going, he replaced the man in charge, Hans-Adolf Prützmann , with Jeckeln in early November.
 
@@ -1554,7 +2094,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1571,7 +2111,7 @@ _À compléter manuellement._
 
 ---
 
-## 59. claim-bf242c49e86ce016
+## 79. claim-bf242c49e86ce016
 
 **Affirmation candidate :** In mid-November, Ernst was tasked with laying the groundwork for the massacre.
 
@@ -1581,7 +2121,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1598,7 +2138,7 @@ _À compléter manuellement._
 
 ---
 
-## 60. claim-16ac986e9f392a95
+## 80. claim-16ac986e9f392a95
 
 **Affirmation candidate :** He “was instructed by one of the other SS officers to plan half a dozen pits” for the executions of up to 28,000 Jews, “precisely where the trees offered the best cover,” Lorenz writes in his book.
 
@@ -1608,7 +2148,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1625,7 +2165,7 @@ _À compléter manuellement._
 
 ---
 
-## 61. claim-9297e232a8f53e98
+## 81. claim-9297e232a8f53e98
 
 **Affirmation candidate :** According to Lorenz, Ernst calculated that 5,000 to 6,000 people could fit into a pit measuring 33 feet wide, 33 feet long, and 8 to 10 feet deep.
 
@@ -1635,7 +2175,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1652,7 +2192,7 @@ _À compléter manuellement._
 
 ---
 
-## 62. claim-f3e33a1b198f76ab
+## 82. claim-f3e33a1b198f76ab
 
 **Affirmation candidate :** When the work was nearly finished, Ernst forced the POWs to build ramps leading into the pits.
 
@@ -1662,7 +2202,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1679,7 +2219,7 @@ _À compléter manuellement._
 
 ---
 
-## 63. claim-50778e5182e3786a
+## 83. claim-50778e5182e3786a
 
 **Affirmation candidate :** But Fulbrook says his true aim was getting people into the pits faster, making Rumbula a critical “stage in increasing the efficiency of mass shooting[s].” Holocaust survivor Margers Vestermanis walks through a forest in Riga after being interviewed for the documentary series "Rumbula's Echo." "Rumbula's Echo" / Sid Lubitsch On November 27 and 28, inhabitants of the Riga Ghetto received notice that they would be resettled and their makeshift prison liquidated.
 
@@ -1689,7 +2229,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1706,7 +2246,7 @@ _À compléter manuellement._
 
 ---
 
-## 64. claim-7981a1345055b4a4
+## 84. claim-7981a1345055b4a4
 
 **Affirmation candidate :** At dawn on November 29, all the “able-bodied men” were ordered to stand outside for hours before being herded into an area known as the “small ghetto,” Michelson recalled. “Men were running to say their last goodbyes … and to try to smuggle younger boys back into the houses.
 
@@ -1716,7 +2256,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1733,7 +2273,7 @@ _À compléter manuellement._
 
 ---
 
-## 65. claim-1f5f77f11380b581
+## 85. claim-1f5f77f11380b581
 
 **Affirmation candidate :** Everybody thought that it was the men who would be liquidated.” The next morning, Latvian policemen ordered around 15,000 of the ghetto’s inhabitants to stand outside in columns five abreast.
 
@@ -1743,7 +2283,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1760,7 +2300,7 @@ _À compléter manuellement._
 
 ---
 
-## 66. claim-52797800a6eaf2c4
+## 86. claim-52797800a6eaf2c4
 
 **Affirmation candidate :** From there, they were forced to march about six miles to Rumbula. “Some people knew it was the end, though [the Nazis] told them they were being relocated, and some people didn’t know, didn’t realize exactly what was going to happen,” says Mitchell Lieber , producer-director of the documentary film series “ Rumbula’s Echo .” Three generations of Lieber’s family died at Rumbula.
 
@@ -1770,7 +2310,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1787,7 +2327,7 @@ _À compléter manuellement._
 
 ---
 
-## 67. claim-a9ec56d6ec084196
+## 87. claim-a9ec56d6ec084196
 
 **Affirmation candidate :** Many remained apathetic.” Although Ernst didn’t personally pull the trigger, “if a shooter missed someone or accidentally skipped someone, it was [his] job to intervene.” Rumbula's Echo Excerpts: Survivors Remember the Mass Murders at Rumbula Watch on Surviving the massacre On December 7, the individuals left in the ghetto learned that they would be moved that evening.
 
@@ -1797,7 +2337,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.310287+00:00; source favorable déclarée : non / à évaluer)
+- [How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II](https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/) — Smithsonian Magazine — History (consultée le 2026-12-10T04:57:55.116899+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1814,9 +2354,9 @@ _À compléter manuellement._
 
 ---
 
-## 68. claim-10481ad1e5c33596
+## 88. claim-856e5601e6e2fe65
 
-**Affirmation candidate :** Buy Now Sleuth-Hound: The Case of the Real Sherlock Holmes by Lindsey Fitzharris Who was the real-life inspiration for Sherlock Holmes, the iconic detective created by Scottish writer Arthur Conan Doyle ?
+**Affirmation candidate :** Andrews Summary: Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators.
 
 **Statut actuel :** unconfirmed
 
@@ -1824,7 +2364,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1841,9 +2381,9 @@ _À compléter manuellement._
 
 ---
 
-## 69. claim-08b141a5960164b7
+## 89. claim-fbb84ea7e7d4800b
 
-**Affirmation candidate :** When the patient contradicted this assessment, Bell had his clothes stripped off, exposing a telltale brand on his chest: “D” for deserter. “For Bell, every patient was a text to be studied,” Fitzharris writes. “Symptoms could divulge secrets, gestures could disclose clues and the most minute detail could help him decipher a medical riddle.” Sleuth-Hound showcases Fitzharris’ characteristic wit and her gift for detailing the macabre without veering into unsavory territory.
+**Affirmation candidate :** These primates live under extraordinary conditions, but scientists have discovered that the circumstances surrounding their deaths may be even more remarkable.
 
 **Statut actuel :** unconfirmed
 
@@ -1851,7 +2391,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1868,9 +2408,9 @@ _À compléter manuellement._
 
 ---
 
-## 70. claim-2627fabbc0f7df0e
+## 90. claim-59dd3f2b069aa3ad
 
-**Affirmation candidate :** Exhaustively researched and beautifully told, How Bright the Path Grows demonstrates that Black women were just as responsible for the march’s success as their male peers.
+**Affirmation candidate :** Researchers believed that larger primates, including many of our ancestors, were simply too heavy for even the enormous eagles of prehistoric times to carry away.
 
 **Statut actuel :** unconfirmed
 
@@ -1878,7 +2418,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1895,9 +2435,9 @@ _À compléter manuellement._
 
 ---
 
-## 71. claim-5af44f287103a373
+## 91. claim-8dc67b8bfecb1d92
 
-**Affirmation candidate :** Yet they were sidelined both at the time and in the decades since.
+**Affirmation candidate :** During their investigation, researchers discovered the skulls and skeletal remains of adult male baboons bearing distinctive evidence of eagle attacks.
 
 **Statut actuel :** unconfirmed
 
@@ -1905,7 +2445,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1922,9 +2462,9 @@ _À compléter manuellement._
 
 ---
 
-## 72. claim-f135dfd62998237d
+## 92. claim-ef03ce382a39831a
 
-**Affirmation candidate :** Chatelain suggests that this lineup sent a clear message to Anna Arnold Hedgeman , the only woman on the march’s administrative committee: “Women were fit to entertain, but not to lead.” Hedgeman balked at the arrangement, telling her male colleagues that “it is incredible that no woman should appear as a speaker at the historic March on Washington.” Ultimately, the few women who appeared onstage at the event, including Josephine Baker , Gloria Richardson and Lena Horne , barely had a chance to speak.
+**Affirmation candidate :** Even more surprising was the size of the victims.
 
 **Statut actuel :** unconfirmed
 
@@ -1932,7 +2472,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1949,9 +2489,9 @@ _À compléter manuellement._
 
 ---
 
-## 73. claim-d6e40519cca82119
+## 93. claim-8fb8092ef543948f
 
-**Affirmation candidate :** The first was New Yorker correspondent Janet Flanner , a “representative of American self-invention, American wit and American love for democracy, who discovered that she did her best work outside of America,” Mark Braude , a historian at Stanford University, writes in the book’s introduction.
+**Affirmation candidate :** Baboon Skulls Reveal an Unexpected Predator Lead author Professor Catherine Hobaiter, from the School of Psychology and Neuroscience at the University of St Andrews, said: "This was such an extraordinary expedition, any primatologist's dream!
 
 **Statut actuel :** unconfirmed
 
@@ -1959,7 +2499,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -1976,9 +2516,9 @@ _À compléter manuellement._
 
 ---
 
-## 74. claim-ba323cf44597e909
+## 94. claim-fed50f5156c2b17a
 
-**Affirmation candidate :** The second was Eugen Weidmann , a “German confidence man and killer, a man so misshapen that when the Nazis occupied Paris , they tried to destroy all record of his crimes to avoid being tainted by association.” His death by guillotine in 1939 marked France’s last public execution—an event that Flanner chronicled for the New Yorker .
+**Affirmation candidate :** Some of the baboons there are so remote they rarely, if ever, see people, and so after a couple of days they ended up following us around -- we were probably the most interesting thing they'd seen for a while!" She added: "We saw the eagles while we were searching for the baboons, but we never imagined that they might be a threat to them.
 
 **Statut actuel :** unconfirmed
 
@@ -1986,7 +2526,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2003,9 +2543,9 @@ _À compléter manuellement._
 
 ---
 
-## 75. claim-f3df81898a16c877
+## 95. claim-701e33ed920c8f4d
 
-**Affirmation candidate :** In a three - part profile of the Nazi leader, she cannily described Hitler as a “natural and masterly advertiser, a phenomenal propagandist within his limits, the greatest mob orator in German annals and one of the most inventive organizers in European history.” Flannery was one of the first American journalists to take Hitler’s rise to power seriously, yet she is little remembered by the general public today.
+**Affirmation candidate :** Then we found the first skull with a puncture mark, and then another, and another." The discovery initially seemed so improbable that even members of the research team were skeptical.
 
 **Statut actuel :** unconfirmed
 
@@ -2013,7 +2553,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2030,9 +2570,9 @@ _À compléter manuellement._
 
 ---
 
-## 76. claim-359c7600e8db47ec
+## 96. claim-f4ff102b4cf276cd
 
-**Affirmation candidate :** It’s their stories I want to tell here, giving you a flavor, if I can, of what it was like to learn them from within palace walls.” Worsley writes with candor, describing the Field of Cloth of Gold , a 1520 peace summit between England and France, as “completely useless” and admitting that “personally, I’m not such a fan” of Victoria’s husband, Prince Albert .
+**Affirmation candidate :** However, as the physical evidence accumulated, the researchers became increasingly convinced that eagles were responsible for the deaths of these unusually large prey animals.
 
 **Statut actuel :** unconfirmed
 
@@ -2040,7 +2580,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2057,9 +2597,9 @@ _À compléter manuellement._
 
 ---
 
-## 77. claim-70adee12f11ea83a
+## 97. claim-5f9f80ca5b40fad7
 
-**Affirmation candidate :** Instead, the New Yorker staff writer explains in They Stole a City , she found that “November 10, 1898, is a centuries-long day that isn’t over yet.” To examine this legacy, Collins traced the stories of four Wilmington families—relatives of both white perpetrators and Black survivors—across 125 years. “In collaboration with these living descendants, I have sought to create a more complete account of 1898 than that which can be understood solely from the archive,” the author writes.
+**Affirmation candidate :** The evidence was convincing." Baboons Recognize the Danger From Verreaux's Eagles The skeletal evidence was not the only indication that eagles posed a genuine threat.
 
 **Statut actuel :** unconfirmed
 
@@ -2067,7 +2607,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2084,9 +2624,9 @@ _À compléter manuellement._
 
 ---
 
-## 78. claim-719eebabfe5d6629
+## 98. claim-c1d9295e86d8c0d9
 
-**Affirmation candidate :** Timely, necessary and unflinchingly direct, They Stole a City argues that “white supremacy was not a regression or a blip,” Collins told NPR earlier this year. “It’s a through line of American history, and the one that has persisted for a very long time into the present day.
+**Affirmation candidate :** Professor Hobaiter explained: "One of the most exciting observations was seeing the baboons respond when a pair of Verreaux's eagles swept overhead -- primates are very specific about only responding to eagles that are a genuine threat.
 
 **Statut actuel :** unconfirmed
 
@@ -2094,7 +2634,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2111,9 +2651,9 @@ _À compléter manuellement._
 
 ---
 
-## 79. claim-84d55d9bd69bc9ff
+## 99. claim-67150c83163ded98
 
-**Affirmation candidate :** Although Margaret’s husband, an Apache medicine man named Silas John Edwards , was found guilty of his wife’s murder, the evidence that led to this conviction was slim, limited largely to the fact that his initials were inscribed on several of the rocks used to bludgeon her to death.
+**Affirmation candidate :** Out of the Frying Pan: Coyotes, Bobcats Move Into Human-Inhabited Areas to Avoid Apex Predators -- Only to Be Killed by People May 18, 2023 Â Conservationists have argued that the presence of wolves and other apex predators, so named because they have no known predators aside from people, can help keep smaller predator species in check. ...
 
 **Statut actuel :** unconfirmed
 
@@ -2121,7 +2661,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2138,9 +2678,9 @@ _À compléter manuellement._
 
 ---
 
-## 80. claim-fcee61c52b48f75e
+## 100. claim-98767b51a03e1911
 
-**Affirmation candidate :** After spending 17 years behind bars, Silas John found an unlikely ally in lawyer Erle Stanley Gardner , author of the Perry Mason detective novels.
+**Affirmation candidate :** 7, 2022 Â The fear predators inspire can itself reduce prey population growth rates, according to a new study.
 
 **Statut actuel :** unconfirmed
 
@@ -2148,7 +2688,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2165,9 +2705,9 @@ _À compléter manuellement._
 
 ---
 
-## 81. claim-44515c573390088a
+## 101. claim-a5bb1ee60e8cd5c0
 
-**Affirmation candidate :** Thanks in large part to these efforts, Silas John was paroled; he returned home and resumed his leadership of the Holy Ground religious movement, which enabled Apache people to “free themselves from the restraints of reservation existence and determine the content of their own lives,” according to The Case of the Autographed Corpse .
+**Affirmation candidate :** Scientists May Finally Know Why FOSSILS & RUINS Scientists Finally Crack the Secret Code of a 400-Year-Old Shipwreck Lock Ancient Skulls Challenge Decades of Thinking About Human Evolution These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years
 
 **Statut actuel :** unconfirmed
 
@@ -2175,7 +2715,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.308823+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2192,9 +2732,9 @@ _À compléter manuellement._
 
 ---
 
-## 82. claim-be49893fed3c53b5
+## 102. claim-cfe145508cf5a7a9
 
-**Affirmation candidate :** Buy Now Neptune’s Fortune: The Billion-Dollar Shipwreck and the Ghosts of the Spanish Empire by Julian Sancton A Spanish ship called the San José sank in 1708 with a cargo of roughly 7 million to 12 million pesos; it would later be referred to as “the world’s richest shipwreck .” Tasked with transporting treasure from the Americas to Spain, the San José “was the last of the great galleons , the last representative of this trans-Atlantic system, a major vector of globalization, of the transformation of the Western Hemisphere,” journalist Julian Sancton told Smithsonian earlier this year.
+**Affirmation candidate :** The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.
 
 **Statut actuel :** unconfirmed
 
@@ -2202,7 +2742,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2219,9 +2759,9 @@ _À compléter manuellement._
 
 ---
 
-## 83. claim-4365b57657ad26e4
+## 103. claim-1028adac5e75571b
 
-**Affirmation candidate :** Dooley, whose contributions were essential to the search, “was not so preoccupied by mundane questions of borders and sovereignty,” Sancton writes.
+**Affirmation candidate :** Such environments were previously considered too demanding for earlier human species, with rainforest adaptation largely regarded as an achievement of modern humans.
 
 **Statut actuel :** unconfirmed
 
@@ -2229,7 +2769,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2246,9 +2786,9 @@ _À compléter manuellement._
 
 ---
 
-## 84. claim-2415ab191b9b9a9d
+## 104. claim-53b9e9804a9468d8
 
-**Affirmation candidate :** But the foreign powers that laid claim to the wreck—including Colombia , Spain , Peru and several Indigenous Bolivian communities—very much were. “Everything that followed the discovery would be a fight,” Sancton adds, and Dooley soon found himself pushed out of the narrative surrounding the historic find.
+**Affirmation candidate :** The results establish that Homo erectus occupied southern China well after scientists had believed the species disappeared from the region.
 
 **Statut actuel :** unconfirmed
 
@@ -2256,7 +2796,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [The Ten Best History Books of 2026](https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/) — Smithsonian Magazine — History (consultée le 2026-12-03T16:24:39.476043+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2273,9 +2813,9 @@ _À compléter manuellement._
 
 ---
 
-## 85. claim-bd109b72a9fabfb0
+## 105. claim-5f99cc15ada8cda5
 
-**Affirmation candidate :** A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist.
+**Affirmation candidate :** This is a fascinating discovery because it confirms the presence of Homo erectus in a location we were not expecting, and at a time we hadn't considered," said geochronologist and co-lead author Professor Kira Westaway of Macquarie University, Sydney, Australia.
 
 **Statut actuel :** unconfirmed
 
@@ -2283,7 +2823,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2300,9 +2840,9 @@ _À compléter manuellement._
 
 ---
 
-## 86. claim-5cee7c1327157e51
+## 106. claim-919277f146e19e1c
 
-**Affirmation candidate :** Galileo May Have Been Years Ahead of His Time Until now, historical evidence has placed the emergence of four-lens telescopes between approximately 1643 and 1645.
+**Affirmation candidate :** By examining the chemical composition of both human and animal teeth, researchers were able to reconstruct the environment that existed hundreds of thousands of years ago.
 
 **Statut actuel :** unconfirmed
 
@@ -2310,7 +2850,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2327,9 +2867,9 @@ _À compléter manuellement._
 
 ---
 
-## 87. claim-6674d0a07e03272f
+## 107. claim-1489e0d3622d27b2
 
-**Affirmation candidate :** However, Moreno Madrid's research, published in the journal Annals of Science , suggests that experiments with this optical design may have begun considerably earlier and that Galileo himself may have been responsible.
+**Affirmation candidate :** In this case, the animal teeth and the Homo erectus teeth are telling the same story - these individuals were part of a rainforest ecosystem." Ancient Humans Traveled Surprisingly Long Distances The chemistry of the human teeth also provided an unexpected glimpse into how these prehistoric populations moved through their surroundings.
 
 **Statut actuel :** unconfirmed
 
@@ -2337,7 +2877,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2354,9 +2894,9 @@ _À compléter manuellement._
 
 ---
 
-## 88. claim-12288f38efc6f7d9
+## 108. claim-3f382f59f7182b04
 
-**Affirmation candidate :** If, as the text claims, the telescope analyzed was indeed manufactured by Galileo, then the earliest known experimentation with four-lens telescopes would have to be pushed back to 1630 at the latest and credited to him.
+**Affirmation candidate :** The findings suggest that some of the individuals discovered in the Chinese caves may have moved across extensive areas of forested karst terrain during childhood, rather than spending their early lives within a small geographic area.
 
 **Statut actuel :** unconfirmed
 
@@ -2364,7 +2904,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2381,9 +2921,9 @@ _À compléter manuellement._
 
 ---
 
-## 89. claim-79587ce0dfbbadcc
+## 109. claim-4912858f0e7f5df8
 
-**Affirmation candidate :** The instrument was given to him for analysis by Antonio Sebastián de Toledo Molina y Salazar, the viceroy of New Spain and Marquis of Mancera, who wanted to assess the friar's scientific abilities.
+**Affirmation candidate :** This suggests these humans were far more mobile than previously recognized, moving across surprisingly large distances through a complex rainforest landscape." Rethinking the Extinction of Homo erectus The expansion of tropical rainforests across Southeast Asia has previously been associated with the disappearance of certain ancient human groups other than Homo sapiens .
 
 **Statut actuel :** unconfirmed
 
@@ -2391,7 +2931,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2408,9 +2948,9 @@ _À compléter manuellement._
 
 ---
 
-## 90. claim-a2fec22446e82145
+## 110. claim-bdbc536043e9c09a
 
-**Affirmation candidate :** Its convex lenses were separated by a distance equal to twice their focal lengths.
+**Affirmation candidate :** However, the discoveries in southern China suggest that the relationship between changing forest environments and human extinction was considerably more complicated.
 
 **Statut actuel :** unconfirmed
 
@@ -2418,7 +2958,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2435,9 +2975,9 @@ _À compléter manuellement._
 
 ---
 
-## 91. claim-048308d482955a2a
+## 111. claim-3e8733359a9d59fd
 
-**Affirmation candidate :** Only eight telescopes known to have been manufactured during the first half of the seventeenth century survive today, and none can be attributed to Galileo with absolute certainty (two telescopes residing in the Museum of Florence have been credited to him, but the attribution isn't universally accepted).
+**Affirmation candidate :** Successfully inhabiting these environments was long considered an important distinction between modern humans and our earlier relatives.
 
 **Statut actuel :** unconfirmed
 
@@ -2445,7 +2985,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2462,9 +3002,9 @@ _À compléter manuellement._
 
 ---
 
-## 92. claim-a6a59984b95c151d
+## 112. claim-d880a62bf023e59b
 
-**Affirmation candidate :** According to historical accounts, Galileo gave King Philip IV and his wife three telescopes, one large and two smaller instruments.
+**Affirmation candidate :** While there has been growing recognition that our own species, Homo sapiens , adapted to rainforests around the world between 100,000 and 13,000 years ago, this is the first clear, direct evidence we have for another hominin living within these habitats," said Professor Patrick Roberts of the Max Planck Institute of Geoanthropology, Germany.
 
 **Statut actuel :** unconfirmed
 
@@ -2472,7 +3012,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2489,9 +3029,9 @@ _À compléter manuellement._
 
 ---
 
-## 93. claim-b7b49eae4c7ccefa
+## 113. claim-6089760545c16662
 
-**Affirmation candidate :** These gifts were intended to win favor with the Spanish royal court and strengthen Galileo's chances of receiving a substantial financial reward offered for solving the so-called 'problem of longitude'.
+**Affirmation candidate :** Southern China May Have Been a Refuge for Ancient Humans Taken together, the fossil discoveries, multiple dating methods, and chemical evidence preserved in the teeth point to southern China as a potentially important refuge for some of the later populations of Homo erectus .
 
 **Statut actuel :** unconfirmed
 
@@ -2499,7 +3039,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2516,9 +3056,9 @@ _À compléter manuellement._
 
 ---
 
-## 94. claim-da72c2db2b7cfc78
+## 114. claim-569a449359df9a70
 
-**Affirmation candidate :** Determining longitude accurately at sea was one of the greatest navigational challenges of the era.
+**Affirmation candidate :** Although these humans are often associated with open landscapes, at least some populations were capable of inhabiting dense tropical forests and traveling across extensive territories beyond the limestone hills where their remains were discovered.
 
 **Statut actuel :** unconfirmed
 
@@ -2526,7 +3066,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2543,9 +3083,9 @@ _À compléter manuellement._
 
 ---
 
-## 95. claim-0090a15fc1715023
+## 115. claim-8b58189d4aeb226d
 
-**Affirmation candidate :** A reliable solution would have been enormously valuable to maritime powers such as Spain, whose fleets traveled vast distances across the world's oceans.
+**Affirmation candidate :** Scientists Found Homo Erectus 200,000 Years Earlier Than Expected Oct.
 
 **Statut actuel :** unconfirmed
 
@@ -2553,7 +3093,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -2570,520 +3110,7 @@ _À compléter manuellement._
 
 ---
 
-## 96. claim-7c862c9156803732
-
-**Affirmation candidate :** Moreno Madrid proposes that if the telescope examined by Muñoz was indeed one of Galileo's creations, the Spanish royal family may have subsequently presented it to the Marquis of Mancera in recognition of his political and diplomatic achievements on behalf of the court in Madrid.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 97. claim-41fe58c2e4c87ec7
-
-**Affirmation candidate :** However, no additional references to the instrument have been identified in correspondence between the Marquis and the Spanish court.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 98. claim-4bc334e2266bae5b
-
-**Affirmation candidate :** Moreno Madrid said: "I believe that the unambiguous attribution of the telescope in the manuscript, together with the documentary evidence that three telescopes made by Galileo - whose optical configuration remain unspecified - may have been accessible to Mancera through his connections at the Spanish court, at the very least invites consideration of this possibility." A Discovery That Could Rewrite Telescope History Moreno Madrid also highlighted Muñoz's credibility as a scholar with expertise in mathematics and astronomy.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 99. claim-4e31cb7f1f20b81a
-
-**Affirmation candidate :** Was Galileo experimenting with four-lens terrestrial telescopes by 1630?
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 100. claim-9c9406c5585d593f
-
-**Affirmation candidate :** 10, 2026 Â A breakthrough in telescope imaging could reveal countless alien worlds that have been hiding in plain sight.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 101. claim-99991cfd68a69fa4
-
-**Affirmation candidate :** Lost 1,200-Year-Old Manuscript Contains the First English Poem May 17, 2026 Â A long-lost manuscript discovered in Rome has revealed one of the oldest surviving versions of the very first known poem written in English.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 102. claim-61f49e4ea31f8bb4
-
-**Affirmation candidate :** Now, researchers in Australia think they may have found evidence of this behaviour being described in ...
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Galileo may have built a remarkable telescope that history forgot | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129061051.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.628850+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 103. claim-924742e10c4d6082
-
-**Affirmation candidate :** New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 104. claim-2390759b0769e50f
-
-**Affirmation candidate :** Their findings were published in the journal Evolutionary Anthropology .
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 105. claim-ac101e620c6e2c07
-
-**Affirmation candidate :** In some instances, the tools were shaped in ways that left these unusual features intact at their center, allowing them to remain visible and accessible to touch.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 106. claim-ee2c47e1915aa7a0
-
-**Affirmation candidate :** Archaeologists also found much older flint tools at Revadim, Jaljulia, and Qesem Cave that prehistoric humans had retrieved after their surfaces had already been altered by age.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 107. claim-1d805085928ee7d0
-
-**Affirmation candidate :** The researchers propose that these signs of age may have been part of what made the objects valuable to their collectors.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 108. claim-bbe8be0eef18f613
-
-**Affirmation candidate :** Objects taken from these places may have helped them maintain a personal connection with the places that would henceforth provide their livelihood." Under this hypothesis, objects gathered from important hunting locations may have helped early humans preserve memories of places that were increasingly essential to their survival.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 109. claim-a5f5bb7e6058b022
-
-**Affirmation candidate :** The archaeological discoveries do not establish that every unusual pebble, fossil, or ancient tool was deliberately kept as a souvenir.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 110. claim-44dd59820b9702c4
-
-**Affirmation candidate :** However, the archaeological record points to a remarkably long history of humans collecting and retaining objects that may have been associated with personal memories, extending from roughly half a million years ago to the present day.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 111. claim-864285eadcf96f64
-
-**Affirmation candidate :** Given the persistence of this behavior, the researchers argue that collecting meaningful objects may have been more than a simple pastime.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 112. claim-14bea1d81fc5b403
-
-**Affirmation candidate :** Ram concludes: "When early humans brought a colorful stone or an old tool they had found in the landscape back to their cave, that object may have helped them remember a significant event or encounter for the rest of their lives.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 113. claim-328557623eb7192d
-
-**Affirmation candidate :** 9, 2026 Â Britainâs towering Devilâs Arrows were built from 25-tonne stones hauled at least 18 kilometers from Brimham Rocks around 4,000 years ago.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 114. claim-a3bd89202b5a68d8
-
-**Affirmation candidate :** 31, 2026 Â Archaeologists in central China have uncovered evidence that early humans were far more inventive than long assumed.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 115. claim-d9e08b4b1555d3ea
+## 116. claim-720f193d411cbe12
 
 **Affirmation candidate :** Who Were the Mystery Humans Behind Indonesiaâs Million-Year-Old Tools?
 
@@ -3093,7 +3120,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3110,9 +3137,9 @@ _À compléter manuellement._
 
 ---
 
-## 116. claim-c0687fd486cc7757
+## 117. claim-b8515d6bc25da5e1
 
-**Affirmation candidate :** Famous Sterkfontein Caves Deposit 1 Million Years Older Than Previously Thought June 27, 2022 Â Fossils found at the Sterkfontein Caves in South Africa reveal nearly four million years of hominin and environmental evolution.
+**Affirmation candidate :** 9, 2022 Â The partially fossilized remains of a giant extinct crocodilian that could have been ritualistically beheaded explain how modern crocodilian species may have evolved.
 
 **Statut actuel :** unconfirmed
 
@@ -3120,7 +3147,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3137,9 +3164,9 @@ _À compléter manuellement._
 
 ---
 
-## 117. claim-8482e60bf493916e
+## 118. claim-c058862491458da1
 
-**Affirmation candidate :** Scientists May Finally Know Why FOSSILS & RUINS These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years This 345-Million-Year-Old Fossil Had Scientists Fooled for Decades Who Was Buried in Westminster Abbey's Roman Coffin?
+**Affirmation candidate :** Scientists May Finally Know Why FOSSILS & RUINS Scientists Finally Crack the Secret Code of a 400-Year-Old Shipwreck Lock Ancient Skulls Challenge Decades of Thinking About Human Evolution These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years
 
 **Statut actuel :** unconfirmed
 
@@ -3147,7 +3174,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Early humans collected strange stones 500,000 years ago. Scientists may know why | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261128014244.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.761506+00:00; source favorable déclarée : non / à évaluer)
+- [An extinct human species survived where scientists thought it couldnât | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201200721.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.606328+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3164,9 +3191,9 @@ _À compléter manuellement._
 
 ---
 
-## 118. claim-692b8131f723ba2d
+## 119. claim-6c6834484e38d2af
 
-**Affirmation candidate :** Credit: Â© AMNH A small fossil discovered in Scotland and regarded for nearly three decades as one of the earliest known reptiles has turned out to be a very different kind of prehistoric animal.
+**Affirmation candidate :** Science News from research organizations Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ Date: December 5, 2026 Source: University of TÃ¼bingen Summary: Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave.
 
 **Statut actuel :** unconfirmed
 
@@ -3174,7 +3201,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3191,9 +3218,9 @@ _À compléter manuellement._
 
 ---
 
-## 119. claim-6d466931b6aabfac
+## 120. claim-f52bb392d52ce9d5
 
-**Affirmation candidate :** The study was led by scientists at the American Museum of Natural History and the University of Oxford, working in collaboration with the European Synchrotron Radiation Facility.
+**Affirmation candidate :** Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Two bird figurines carved from ivory found at the site of Hohle Fels Cave, approximately 40,000 years old.
 
 **Statut actuel :** unconfirmed
 
@@ -3201,7 +3228,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3218,9 +3245,9 @@ _À compléter manuellement._
 
 ---
 
-## 120. claim-c0e8fca660184d9b
+## 121. claim-e5c4aa3321ca4221
 
-**Affirmation candidate :** The 345-million-year-old fossil, discovered in 1984, belongs to a species called Westlothiana lizziae .
+**Affirmation candidate :** They are the smallest figurines discovered to date from this period, highlighting the exceptional artistic abilities of some of Europe's earliest modern humans.
 
 **Statut actuel :** unconfirmed
 
@@ -3228,7 +3255,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3245,9 +3272,9 @@ _À compléter manuellement._
 
 ---
 
-## 121. claim-6b341122d41134c3
+## 122. claim-ef5eae4f84ff927d
 
-**Affirmation candidate :** Lizzie has been an icon for the early evolution of amniotes for decades," said Xavier Jenkins, a postdoctoral fellow in the Museum's Division of Paleontology and co-lead author of the study.
+**Affirmation candidate :** In 2025, archaeologists from the University of Tübingen in Germany discovered both sculptures within the same archaeological layer, approximately 1.5 meters apart.
 
 **Statut actuel :** unconfirmed
 
@@ -3255,7 +3282,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3272,9 +3299,9 @@ _À compléter manuellement._
 
 ---
 
-## 122. claim-183856e167ba46f1
+## 123. claim-86ebaf2ab7f85c8f
 
-**Affirmation candidate :** But when we were finally able to see inside the fossil, we found an animal that looked very different from what we expected." Advanced X-Ray Scans Reveal Lizzie's True Identity Using powerful X-ray imaging technology at the European Synchrotron Radiation Facility in Grenoble, France, the scientists peered beneath the surface of the rock and reconstructed previously inaccessible parts of the animal's anatomy.
+**Affirmation candidate :** The figurines demonstrate that the earliest artists were skilled ivory-carvers, who could depict delicate motifs in miniature form.
 
 **Statut actuel :** unconfirmed
 
@@ -3282,7 +3309,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3299,9 +3326,9 @@ _À compléter manuellement._
 
 ---
 
-## 123. claim-04eccbe3faecfe20
+## 124. claim-70d029a4a53961af
 
-**Affirmation candidate :** What they discovered was strikingly different from the anatomy expected in an early reptile.
+**Affirmation candidate :** Extraordinary Detail in Miniature Ice Age Art Each of the newly discovered birds measures approximately 2 x 1 x 0.5 cm, making them considerably smaller than most other figurines from the same period, which typically measure between 3 and 9 cm.
 
 **Statut actuel :** unconfirmed
 
@@ -3309,7 +3336,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3326,9 +3353,9 @@ _À compléter manuellement._
 
 ---
 
-## 124. claim-b8273b8bd824ec26
+## 125. claim-1d77fa94159e42bc
 
-**Affirmation candidate :** Instead of living primarily on land, Westlothiana appears to have been an aquatic or amphibious animal.
+**Affirmation candidate :** The newly discovered birds, however, appear to capture specific behaviors.
 
 **Statut actuel :** unconfirmed
 
@@ -3336,7 +3363,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3353,9 +3380,9 @@ _À compléter manuellement._
 
 ---
 
-## 125. claim-93896a07a7c53264
+## 126. claim-83b2788063329136
 
-**Affirmation candidate :** The surprisingly primitive features of the skull show us that Lizzie was not only not a reptile but belonged to a much more ancient lineage.
+**Affirmation candidate :** Their small size suggests they may have been carried as personal talismans or used to express the identity of their creators or owners.
 
 **Statut actuel :** unconfirmed
 
@@ -3363,7 +3390,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3380,9 +3407,9 @@ _À compléter manuellement._
 
 ---
 
-## 126. claim-0913c50f76ae7e13
+## 127. claim-f42775915bbc2261
 
-**Affirmation candidate :** Researchers now believe that characteristics such as claws and the arrangement of five digits on each hand and foot, a pattern familiar in reptiles and mammals, had already emerged in earlier animals that were still closely associated with water.
+**Affirmation candidate :** Explore More from ScienceDaily RELATED STORIES 40,000-Year-Old Signs Show Humans Were Recording Information Long Before Writing Feb.
 
 **Statut actuel :** unconfirmed
 
@@ -3390,7 +3417,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3407,9 +3434,9 @@ _À compléter manuellement._
 
 ---
 
-## 127. claim-584f8837b0214e14
+## 128. claim-a1f2e3e452d2a44b
 
-**Affirmation candidate :** It shows that, although we think of amphibians as being more 'primitive' than reptiles today, some of the traits of reptiles were already there in the ancestor of both amphibians and reptiles." Ancient Footprints May Tell a Different Story The findings could also have important implications for the interpretation of prehistoric fossil tracks.
+**Affirmation candidate :** 25, 2026 Â More than 40,000 years ago, Ice Age humans were carving repeated patterns of dots, lines, and crosses into tools and small ivory figurines.
 
 **Statut actuel :** unconfirmed
 
@@ -3417,7 +3444,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3434,9 +3461,9 @@ _À compléter manuellement._
 
 ---
 
-## 128. claim-714082cd7a22d139
+## 129. claim-926c2974b918c140
 
-**Affirmation candidate :** Recently discovered trackways have been used as evidence that amniotes first appeared during the Devonian Period, more than 359 million years ago.
+**Affirmation candidate :** First Ever 3D Reconstruction of 52,000-Year-Old Woolly Mammoth Chromosomes Thanks to Serendipitously Freeze-Dried Skin July 11, 2024 Â An international research team has assembled the genome and 3D chromosomal structures of a 52,000-year-old woolly mammoth -- the first time such a feat has been achieved for any ancient DNA sample. ...
 
 **Statut actuel :** unconfirmed
 
@@ -3444,7 +3471,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3461,9 +3488,9 @@ _À compléter manuellement._
 
 ---
 
-## 129. claim-937984952f413f14
+## 130. claim-8714615bbdc414d8
 
-**Affirmation candidate :** Some trackways previously attributed to early amniotes may instead have been left by more ancient, amphibious creatures belonging to the evolutionary lineage of tetrapods.
+**Affirmation candidate :** 17, 2022 Â A new study uses carbon isotope science to show that marked tusks in a seized ivory shipment were more than 30 years old and likely had found their way from a guarded government stockpile into the ...
 
 **Statut actuel :** unconfirmed
 
@@ -3471,7 +3498,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3488,9 +3515,9 @@ _À compléter manuellement._
 
 ---
 
-## 130. claim-fbedecf943192097
+## 131. claim-e2550b0e4091cf7a
 
-**Affirmation candidate :** The broader lesson is that terrestrial-looking traits, such as a reptile-like foot, a weight-bearing forelimb, and claw-like phalanges were not unique features of tetrapods, but rather accumulated piecemeal in their close relatives, in animals that were still living in and out of the water," Jenkins said.
+**Affirmation candidate :** Scientists May Finally Know Why FOSSILS & RUINS Scientists Finally Crack the Secret Code of a 400-Year-Old Shipwreck Lock Ancient Skulls Challenge Decades of Thinking About Human Evolution These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years
 
 **Statut actuel :** unconfirmed
 
@@ -3498,7 +3525,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Archaeologists discover 40,000-year-old masterpieces named âfind of the yearâ | ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) — ScienceDaily — Archaeology (consultée le 2026-12-10T04:57:55.881650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3515,9 +3542,9 @@ _À compléter manuellement._
 
 ---
 
-## 131. claim-04c5431e3e4f0f88
+## 132. claim-3d4afb6df965f2d5
 
-**Affirmation candidate :** The Worldâs âoldest Octopusâ Was Never an Octopus Apr.
+**Affirmation candidate :** Traces of cocaine, alcohol and other psychoactive substances have been found in the hair and fingernails of eight children sacrificed by the Incas.
 
 **Statut actuel :** unconfirmed
 
@@ -3525,7 +3552,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3542,9 +3569,9 @@ _À compléter manuellement._
 
 ---
 
-## 132. claim-a8514c7782ff6219
+## 133. claim-8168ef7b6d487d39
 
-**Affirmation candidate :** 7, 2026 Â A famous âoldest octopusâ fossil has been exposed as a case of mistaken identity.
+**Affirmation candidate :** According to Dagmara Socha, PhD, at the University of Warsaw, the substances may have been used to alleviate the physical hardships of travelling to high altitudes, or they may have served a ritual purpose.
 
 **Statut actuel :** unconfirmed
 
@@ -3552,7 +3579,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3569,9 +3596,9 @@ _À compléter manuellement._
 
 ---
 
-## 133. claim-5173c03d6d3cd561
+## 134. claim-76b9dc896c0810ec
 
-**Affirmation candidate :** Advanced imaging revealed hidden teeth showing it was actually related to a nautilus, not an octopus.
+**Affirmation candidate :** It was performed during times of drought, famine or social unrest, or in connection with significant events in the ruler's life.
 
 **Statut actuel :** unconfirmed
 
@@ -3579,7 +3606,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3596,9 +3623,9 @@ _À compléter manuellement._
 
 ---
 
-## 134. claim-8221822e9b22ac95
+## 135. claim-ce31e2fa20c28e9f
 
-**Affirmation candidate :** This Ancient Animal Was One of the First to Eat Plants on Land Feb.
+**Affirmation candidate :** Sacrifices on mountain peaks, volcanoes and other important sites and sanctuaries were intended to secure the favour of the gods.
 
 **Statut actuel :** unconfirmed
 
@@ -3606,7 +3633,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3623,9 +3650,9 @@ _À compléter manuellement._
 
 ---
 
-## 135. claim-498e159a177e20b4
+## 136. claim-8fa35da71e2fab92
 
-**Affirmation candidate :** 11, 2026 Â Hundreds of millions of years ago, the first animals to crawl onto land were strict meat-eaters, even as plants had already taken over the landscape.
+**Affirmation candidate :** An international team including Socha, from the Centre for Andean Studies at the University of Warsaw, examined the remains of eight children who died during capacocha rituals and were preserved as mummies in the cold.
 
 **Statut actuel :** unconfirmed
 
@@ -3633,7 +3660,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3650,9 +3677,9 @@ _À compléter manuellement._
 
 ---
 
-## 136. claim-ccd29b81dcb3bfbd
+## 137. claim-f0676def4dc76801
 
-**Affirmation candidate :** Mystery of 'Very Odd' Elasmosaur Finally Solved: Fiercely Predatory Marine Reptile Is New Species May 23, 2025 Â A mysterious sea monster fossil discovered decades ago in British Columbia has finally revealed its true identity â and itâs unlike anything scientists have seen before.
+**Affirmation candidate :** Their remains were discovered between the 1920s and 1990s at archaeological sites in Peru, Argentina and Chile.
 
 **Statut actuel :** unconfirmed
 
@@ -3660,7 +3687,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3677,9 +3704,9 @@ _À compléter manuellement._
 
 ---
 
-## 137. claim-fe970f83957b5ad5
+## 138. claim-83a9809d4812378e
 
-**Affirmation candidate :** Scientists May Finally Know Why FOSSILS & RUINS These Bizarre Prehistoric Mammals May Have Been Misunderstood for 150 Years This 345-Million-Year-Old Fossil Had Scientists Fooled for Decades Who Was Buried in Westminster Abbey's Roman Coffin?
+**Affirmation candidate :** The children were estimated to have been between six and 14 years old when they died.
 
 **Statut actuel :** unconfirmed
 
@@ -3687,7 +3714,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [This 345-million-year-old fossil had scientists fooled for decades | ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261125045307.htm) — ScienceDaily — Archaeology (consultée le 2026-12-03T16:24:39.849854+00:00; source favorable déclarée : non / à évaluer)
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3704,7 +3731,736 @@ _À compléter manuellement._
 
 ---
 
-## 138. claim-337d1c77d27e8b1f
+## 139. claim-d17f93b823ebfc83
+
+**Affirmation candidate :** Some were probably killed by blows to the head, while others were buried alive.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 140. claim-f7e4fc7bdea2077b
+
+**Affirmation candidate :** Their findings were published in the journal Antiquity .
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 141. claim-64f20206b0537807
+
+**Affirmation candidate :** The finding is not surprising, as chewing coca was common in Andean culture, both in everyday life and during religious ceremonies.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 142. claim-a14f238ab76da6b4
+
+**Affirmation candidate :** Rolled-up portions of leaves have been discovered in the mouths of some mummies, and pouches containing coca have been found alongside the bodies," Socha said.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 143. claim-f6cf4e884ddae875
+
+**Affirmation candidate :** The children may also have been given alcohol in the form of chicha , a fermented corn beverage, to calm them and reduce their awareness of what was happening.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 144. claim-49cf1ff1910c72b2
+
+**Affirmation candidate :** Historical sources had already indicated that chicha was consumed during ceremonies and rituals and offered to the gods.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 145. claim-1421da4dc99623b2
+
+**Affirmation candidate :** One of the most revealing cases was that of a young girl found on the Chuscha volcano.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 146. claim-40c82f3e1bd55b52
+
+**Affirmation candidate :** In the final period of the girl's life, a decrease in cocaine concentration was observed.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 147. claim-fecabb2de5b74958
+
+**Affirmation candidate :** Harmine is a compound found in several plant families, including passionflowers ( Passifloraceae ) and madder ( Rubiaceae ), as well as in Banisteriopsis caapi , a vine used today to prepare the ritual psychedelic brew known as ayahuasca .
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 148. claim-5c7cf47dd2576088
+
+**Affirmation candidate :** However, its presence in the sample does not necessarily mean the child was given ayahuasca .
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 149. claim-8c7cf4c49520bda4
+
+**Affirmation candidate :** The researchers do not rule out the possibility that the harmine came from another plant or was administered on its own, perhaps for its medicinal properties.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 150. claim-605c9e3b091bd55b
+
+**Affirmation candidate :** We hypothesize that coca, alcohol, and other plant-based substances may have been used to improve the children's well-being, reduce fatigue, or alleviate the hardships of travelling to high altitudes.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 151. claim-df8af54067d6147d
+
+**Affirmation candidate :** A study in West Pomerania has found that greater awareness of the benefits of conservation does not necessarily translate into greater acceptance of growing herds.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 152. claim-5008d3c74a2fb3ef
+
+**Affirmation candidate :** More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Drugged before death? Inca children given cocaine and alcohol before sacrifice, Polish study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115825%2Cdrugged-death-inca-children-given-cocaine-and-alcohol-sacrifice-polish-study-finds) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:57.089742+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 153. claim-856bbd5b4a691b45
+
+**Affirmation candidate :** Researchers from Poland, Peru and Hungary set out to establish whether seismic activity was another important factor behind their movements.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 154. claim-ee720b78745fda98
+
+**Affirmation candidate :** They also compared the findings with historical documents to determine whether the damage was likely to have been caused by earthquakes and whether it predated the abandonment of each site.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 155. claim-cd25ad8813a1f13c
+
+**Affirmation candidate :** The findings, published in the Journal of Archaeological Science (DOI: 10.1016/j.jas.2026.106703), suggest that the fate of some settlements may have been shaped not by a single catastrophic earthquake but by the cumulative effects of repeated, less powerful tremors over decades or even centuries. “The observed structural damage and unusual architectural features suggest that local, shallow-focus earthquakes may have contributed to the abandonment of certain settlements.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 156. claim-f7f55be09aa289cf
+
+**Affirmation candidate :** However, not all migrations were linked to seismic activity.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 157. claim-8a14efc8c6a309c1
+
+**Affirmation candidate :** In the case of Malata, the abandonment was politically motivated, and no earthquake-related damage was identified prior to the site being deserted.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 158. claim-e9787126a2866902
+
+**Affirmation candidate :** Founded during the Spanish colonial period, Laiqa Laiqa was abandoned less than two decades later.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 159. claim-6e9f3bfa5d9949ea
+
+**Affirmation candidate :** Political and logistical considerations may have been the main reasons, although researchers cannot rule out a contribution from earthquakes.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 160. claim-870f37aeda9c7d61
+
+**Affirmation candidate :** The damage suggests that buildings may have been affected by multiple earthquakes rather than one exceptionally powerful event.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 161. claim-cc8c4868f8a56728
+
+**Affirmation candidate :** According to the researchers, the damage probably accumulated over approximately 250 years.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 162. claim-0496026462bfa593
+
+**Affirmation candidate :** Researchers also found structural deformations there, including leaning walls and damage to the church.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 163. claim-b45b1b818e85e343
+
+**Affirmation candidate :** If buildings were repeatedly damaged by weaker tremors, their current state might give the impression that they were struck by one massive cataclysm.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 164. claim-1eee6e57d51ab57e
+
+**Affirmation candidate :** A study in West Pomerania has found that greater awareness of the benefits of conservation does not necessarily translate into greater acceptance of growing herds.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 165. claim-d7936a25a79bd36a
+
+**Affirmation candidate :** More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.
+
+**Statut actuel :** unconfirmed
+
+**Décision :** pending
+
+**Sources à consulter :**
+
+- [Centuries of earthquakes may have driven ancient Andean communities from their homes, study finds | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115704%2Ccenturies-earthquakes-may-have-driven-ancient-andean-communities-their-homes-study) — Science in Poland — History and Culture (consultée le 2026-12-10T04:57:58.793444+00:00; source favorable déclarée : non / à évaluer)
+
+**Contrôles du réviseur :**
+
+- [ ] Ouvrir la source originale et lire le contexte complet.
+- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
+- [ ] Chercher une source indépendante, primaire si possible.
+- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
+- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
+- [ ] Décider : approuver, rejeter ou laisser en attente.
+
+**Notes du réviseur :**
+
+_À compléter manuellement._
+
+---
+
+## 166. claim-337d1c77d27e8b1f
 
 **Affirmation candidate :** Masojć Polish archaeologists have discovered nearly 100 stone handaxes, along with evidence of how they were made, in a remote and little-explored valley in Botswana's Kalahari Desert.
 
@@ -3714,7 +4470,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3731,7 +4487,7 @@ _À compléter manuellement._
 
 ---
 
-## 139. claim-1d9f0a927a9c3848
+## 167. claim-1d9f0a927a9c3848
 
 **Affirmation candidate :** In essence, one could say that the University of Wrocław has been granted access to the entire Kalahari Desert for its research into the earliest chapters of human history," he adds.
 
@@ -3741,7 +4497,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3758,7 +4514,7 @@ _À compléter manuellement._
 
 ---
 
-## 140. claim-373183c6a91d8c3c
+## 168. claim-373183c6a91d8c3c
 
 **Affirmation candidate :** Masojć This year, the team discovered around 40 handaxes at a single site, together with fragments of stone left behind during their manufacture and the working of larger blocks of raw material.
 
@@ -3768,7 +4524,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3785,7 +4541,7 @@ _À compléter manuellement._
 
 ---
 
-## 141. claim-0c5892bfcd3bc5e3
+## 169. claim-0c5892bfcd3bc5e3
 
 **Affirmation candidate :** We plan to analyse how they differ from handaxes found in regions north of the Kalahari, and from Acheulean material from South Africa.
 
@@ -3795,7 +4551,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3812,7 +4568,7 @@ _À compléter manuellement._
 
 ---
 
-## 142. claim-a88f4edd901f434a
+## 170. claim-a88f4edd901f434a
 
 **Affirmation candidate :** Masojć The team has also found an unusual way of overcoming the difficulties posed by the terrain.
 
@@ -3822,7 +4578,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3839,7 +4595,7 @@ _À compléter manuellement._
 
 ---
 
-## 143. claim-e8155cd772197af3
+## 171. claim-e8155cd772197af3
 
 **Affirmation candidate :** Researchers discovered that the Okwa Valley contains calcretes – sediments cemented by calcium carbonate that are widely used in Botswana as a local material for road construction.
 
@@ -3849,7 +4605,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3866,7 +4622,7 @@ _À compléter manuellement._
 
 ---
 
-## 144. claim-99c9057072bdbb36
+## 172. claim-99c9057072bdbb36
 
 **Affirmation candidate :** We have discovered that the Okwa Valley contains calcretes – sediments cemented by calcium carbonate, which are commonly used in Botswana as a local material for road construction.
 
@@ -3876,7 +4632,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3893,7 +4649,7 @@ _À compléter manuellement._
 
 ---
 
-## 145. claim-20bdfefc8a4c7d82
+## 173. claim-20bdfefc8a4c7d82
 
 **Affirmation candidate :** The stone handaxes were found along the shoreline of this prehistoric body of water.
 
@@ -3903,7 +4659,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3920,9 +4676,9 @@ _À compléter manuellement._
 
 ---
 
-## 146. claim-445b0b697b814c55
+## 174. claim-f9297e392dfe202b
 
-**Affirmation candidate :** More on this topic Life Millet was eaten in Poland more than a century earlier than thought History & Culture Polish archaeologists uncover ‘lavish home of Roman legion commander’ Before adding a comment, please read the Terms and Conditions of the Science in Poland forum.
+**Affirmation candidate :** A study in West Pomerania has found that greater awareness of the benefits of conservation does not necessarily translate into greater acceptance of growing herds.
 
 **Statut actuel :** unconfirmed
 
@@ -3930,7 +4686,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3947,7 +4703,7 @@ _À compléter manuellement._
 
 ---
 
-## 147. claim-d9267f7630c92f48
+## 175. claim-d9267f7630c92f48
 
 **Affirmation candidate :** More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.
 
@@ -3957,7 +4713,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:42.214641+00:00; source favorable déclarée : non / à évaluer)
+- [Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115771%2Cpolish-archaeologists-uncover-nearly-100-ancient-handaxes-remote-kalahari-desert) — Science in Poland — History and Culture (consultée le 2026-12-10T04:58:00.052988+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -3974,9 +4730,9 @@ _À compléter manuellement._
 
 ---
 
-## 148. claim-2efc65bf0325a4f8
+## 176. claim-25648e5d85a484e7
 
-**Affirmation candidate :** Life Millet was eaten in Poland more than a century earlier than thought Ewelina Krajczyńska-Wujec 18.11.2026 update: 18.11.2026 3 minutes read Przeczytaj ten tekst w języku polskim Adobe Stock Evidence of millet consumption in what is now Poland dates back to around 1590 BCE, more than a century earlier than previously thought.
+**Affirmation candidate :** In 1972, Dutch animal behaviour specialist Hans Kruuk noted that simply spending time with hyenas revealed how different they were from what was expected.
 
 **Statut actuel :** unconfirmed
 
@@ -3984,7 +4740,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Millet was eaten in Poland more than a century earlier than thought | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:43.631062+00:00; source favorable déclarée : non / à évaluer)
+- [Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book](https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798) — The Conversation Africa (consultée le 2026-12-10T04:58:00.222650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4001,9 +4757,9 @@ _À compléter manuellement._
 
 ---
 
-## 149. claim-1cfe7da9bc5acb23
+## 177. claim-ce248bb2673bb226
 
-**Affirmation candidate :** The researchers analysed remains from 192 individuals found at various archaeological sites, combining isotope measurements with archaeological, anthropological and genetic data.
+**Affirmation candidate :** This was after spending five years observing spotted hyenas in the Serengeti and Ngorongoro Crater in Tanzania.
 
 **Statut actuel :** unconfirmed
 
@@ -4011,7 +4767,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Millet was eaten in Poland more than a century earlier than thought | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:43.631062+00:00; source favorable déclarée : non / à évaluer)
+- [Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book](https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798) — The Conversation Africa (consultée le 2026-12-10T04:58:00.222650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4028,9 +4784,9 @@ _À compléter manuellement._
 
 ---
 
-## 150. claim-f6400073840796f6
+## 178. claim-e21774111b9cb1d4
 
-**Affirmation candidate :** The results were published in Science Advances .
+**Affirmation candidate :** While the daughters remained with their kin, my observations were the first to reveal the challenging process by which the sons left to join other clans where they vied to become the one favoured to breed.
 
 **Statut actuel :** unconfirmed
 
@@ -4038,7 +4794,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Millet was eaten in Poland more than a century earlier than thought | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:43.631062+00:00; source favorable déclarée : non / à évaluer)
+- [Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book](https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798) — The Conversation Africa (consultée le 2026-12-10T04:58:00.222650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4055,9 +4811,9 @@ _À compléter manuellement._
 
 ---
 
-## 151. claim-f832a88a8df3aa69
+## 179. claim-c4cf66d8a92c3c82
 
-**Affirmation candidate :** Human remains from sites including Pielgrzymowice provided evidence that millet was introduced gradually, initially being consumed by only a small group of people.
+**Affirmation candidate :** The young male, Mhisi, was the first hyena I was able to observe for short periods of time before fitting radio collars, and he was the last survivor of the clan I’d been following.
 
 **Statut actuel :** unconfirmed
 
@@ -4065,7 +4821,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Millet was eaten in Poland more than a century earlier than thought | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:43.631062+00:00; source favorable déclarée : non / à évaluer)
+- [Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book](https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798) — The Conversation Africa (consultée le 2026-12-10T04:58:00.222650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4082,9 +4838,9 @@ _À compléter manuellement._
 
 ---
 
-## 152. claim-01a2ff0ac9a9a938
+## 180. claim-65af11ee8d75d15d
 
-**Affirmation candidate :** Its consumption was not restricted by gender, age or social status.
+**Affirmation candidate :** Rob Davies The collapse of Mhisi’s first clan towards the end was a harsh lesson concerning reduced chances of survival in clans that were too small.
 
 **Statut actuel :** unconfirmed
 
@@ -4092,7 +4848,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Millet was eaten in Poland more than a century earlier than thought | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:43.631062+00:00; source favorable déclarée : non / à évaluer)
+- [Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book](https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798) — The Conversation Africa (consultée le 2026-12-10T04:58:00.222650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4109,9 +4865,9 @@ _À compléter manuellement._
 
 ---
 
-## 153. claim-ee0d0d7d08f3410e
+## 181. claim-e98f40cc82b198ad
 
-**Affirmation candidate :** Until now, the appearance of millet in Europe has been linked to broad transformations occurring during the Bronze Age, such as the development of contacts between distant communities, the exchange of goods and ideas, and increased population mobility.
+**Affirmation candidate :** The scene was set a decade earlier by a large-scale culling of hyenas near Satara to reduce predation pressure on zebra and wildebeest.
 
 **Statut actuel :** unconfirmed
 
@@ -4119,7 +4875,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Millet was eaten in Poland more than a century earlier than thought | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:43.631062+00:00; source favorable déclarée : non / à évaluer)
+- [Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book](https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798) — The Conversation Africa (consultée le 2026-12-10T04:58:00.222650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4136,9 +4892,9 @@ _À compléter manuellement._
 
 ---
 
-## 154. claim-1340d3d94b0ad742
+## 182. claim-58e3364dba630c84
 
-**Affirmation candidate :** Its introduction offered Bronze Age communities a way to make use of previously less productive land, at a time when food demand was rising and climatic conditions were changing.
+**Affirmation candidate :** After one female died in a battle with a neighbouring clan, the others perished in lion encounters or hunting accidents.
 
 **Statut actuel :** unconfirmed
 
@@ -4146,7 +4902,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Millet was eaten in Poland more than a century earlier than thought | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:43.631062+00:00; source favorable déclarée : non / à évaluer)
+- [Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book](https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798) — The Conversation Africa (consultée le 2026-12-10T04:58:00.222650+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4163,9 +4919,9 @@ _À compléter manuellement._
 
 ---
 
-## 155. claim-539977724ecf28d4
+## 183. claim-1919484a6e09781c
 
-**Affirmation candidate :** More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.
+**Affirmation candidate :** It has been responsible for around 2.3 billion cases and four million deaths since the year 2000 .
 
 **Statut actuel :** unconfirmed
 
@@ -4173,7 +4929,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Millet was eaten in Poland more than a century earlier than thought | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115251%2Cmillet-was-eaten-poland-more-century-earlier-thought.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:43.631062+00:00; source favorable déclarée : non / à évaluer)
+- [Malaria changed us more profoundly than we thought: the impact of malaria on early human populations](https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656) — The Conversation Africa (consultée le 2026-12-10T04:58:00.539409+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4190,9 +4946,9 @@ _À compléter manuellement._
 
 ---
 
-## 156. claim-20fa8b784ae84f0c
+## 184. claim-21cbdedbd922c589
 
-**Affirmation candidate :** History & Culture Polish archaeologists uncover ‘lavish home of Roman legion commander’ Ewelina Krajczyńska-Wujec 22.10.2026 update: 22.10.2026 3 minutes read Przeczytaj ten tekst w języku polskim Roman floors discovered in Novae.
+**Affirmation candidate :** In other words, it may have been a driver of human evolution.
 
 **Statut actuel :** unconfirmed
 
@@ -4200,7 +4956,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Malaria changed us more profoundly than we thought: the impact of malaria on early human populations](https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656) — The Conversation Africa (consultée le 2026-12-10T04:58:00.539409+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4217,9 +4973,9 @@ _À compléter manuellement._
 
 ---
 
-## 157. claim-948cda34e39c9acd
+## 185. claim-754116583a4a1bc6
 
-**Affirmation candidate :** Preliminary findings suggest it was the praetorium – the residence of the legate who commanded the entire legion.
+**Affirmation candidate :** They suggest that malaria was a significant health risk tens of thousands of years before farming lifestyles emerged.
 
 **Statut actuel :** unconfirmed
 
@@ -4227,7 +4983,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Malaria changed us more profoundly than we thought: the impact of malaria on early human populations](https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656) — The Conversation Africa (consultée le 2026-12-10T04:58:00.539409+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4244,9 +5000,9 @@ _À compléter manuellement._
 
 ---
 
-## 158. claim-924fafd4d2b14fa7
+## 186. claim-feed0159cbe67ffd
 
-**Affirmation candidate :** Novae in northern Bulgaria was an important Roman and Byzantine military centre and the base of the First Italian Legion ( legio I Italica ), founded in the 1st century CE.
+**Affirmation candidate :** More importantly, we found that malaria may have been shaping human populations by creating high-risk zones where human survival might have been difficult.
 
 **Statut actuel :** unconfirmed
 
@@ -4254,7 +5010,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Malaria changed us more profoundly than we thought: the impact of malaria on early human populations](https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656) — The Conversation Africa (consultée le 2026-12-10T04:58:00.539409+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4271,9 +5027,9 @@ _À compléter manuellement._
 
 ---
 
-## 159. claim-171f7469d4fcf55a
+## 187. claim-7fe755ed00c3a849
 
-**Affirmation candidate :** A joint Polish-Bulgarian team has been excavating the site since 1960.
+**Affirmation candidate :** But the role of infectious diseases has been often overlooked.
 
 **Statut actuel :** unconfirmed
 
@@ -4281,7 +5037,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Malaria changed us more profoundly than we thought: the impact of malaria on early human populations](https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656) — The Conversation Africa (consultée le 2026-12-10T04:58:00.539409+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4298,9 +5054,9 @@ _À compléter manuellement._
 
 ---
 
-## 160. claim-4cb2e1d1112ac5b5
+## 188. claim-2b8f73ce70fcf82c
 
-**Affirmation candidate :** Inside, archaeologists found the remains of a large bathhouse, painted plaster, an intricate floor made of colourful bricks, unusual sculptures and inscribed altars.
+**Affirmation candidate :** We first reconstructed a set of maps of where malaria could have been a big problem for humans over the past 74,000 years.
 
 **Statut actuel :** unconfirmed
 
@@ -4308,7 +5064,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Malaria changed us more profoundly than we thought: the impact of malaria on early human populations](https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656) — The Conversation Africa (consultée le 2026-12-10T04:58:00.539409+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4325,9 +5081,9 @@ _À compléter manuellement._
 
 ---
 
-## 161. claim-3794495ab03091ba
+## 189. claim-52b6eacb82bd66b3
 
-**Affirmation candidate :** We discovered 3,000 m2, but the building originally was 4.5 thousand m2.
+**Affirmation candidate :** Ancient human populations avoided, or were unable to survive in, areas with possible high malaria transmission risk for most of their prehistoric past.
 
 **Statut actuel :** unconfirmed
 
@@ -4335,7 +5091,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Malaria changed us more profoundly than we thought: the impact of malaria on early human populations](https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656) — The Conversation Africa (consultée le 2026-12-10T04:58:00.539409+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4352,9 +5108,9 @@ _À compléter manuellement._
 
 ---
 
-## 162. claim-6dcfbdf8c6e51402
+## 190. claim-26e5f5a1171818f3
 
-**Affirmation candidate :** It was probably the praetorium , i.e. the residence of the legion's legate, the general who commanded the entire legion, Caesar's eye and ear, making sure the legion did not rebel," says Professor Piotr Dyczek, director of the Antiquity of Southeastern Europe Research Centre at the University of Warsaw.
+**Affirmation candidate :** Its evolutionary history was previously studied by another research group focusing on genetic analysis, tracing its ancient origin and spread across African populations.
 
 **Statut actuel :** unconfirmed
 
@@ -4362,7 +5118,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Malaria changed us more profoundly than we thought: the impact of malaria on early human populations](https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656) — The Conversation Africa (consultée le 2026-12-10T04:58:00.539409+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4379,9 +5135,9 @@ _À compléter manuellement._
 
 ---
 
-## 163. claim-586419c36f242288
+## 191. claim-96a48bde5a5c92e2
 
-**Affirmation candidate :** There were communal baths for the entire legion.
+**Affirmation candidate :** New textbooks were launched that intend to teach children in grades 1 through 6 (typically between 6 and 11, but in reality often older than the expected age for their grade) about: how democratic institutions are organised and how they function what it means to be a citizen and how citizens can participate in civic life the rights of all citizens and their responsibilities towards others and their communities.
 
 **Statut actuel :** unconfirmed
 
@@ -4389,7 +5145,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4406,9 +5162,9 @@ _À compléter manuellement._
 
 ---
 
-## 164. claim-3583ef5e694d11db
+## 192. claim-5cfc3501b218b476
 
-**Affirmation candidate :** Although this will have to be confirmed, everything points to a residence, especially since the furnishings were luxurious.
+**Affirmation candidate :** We found that a simple, textbook-based approach can significantly improve civic knowledge across a broad range of students.
 
 **Statut actuel :** unconfirmed
 
@@ -4416,7 +5172,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4433,9 +5189,9 @@ _À compléter manuellement._
 
 ---
 
-## 165. claim-d2fb713073008c53
+## 193. claim-00da1b579d688852
 
-**Affirmation candidate :** We found fragments of bronze furniture, various figurines and precious ceramics." Archaeologists know the layouts of many Roman legionary camps, including those in Bulgaria, but modern cities have been built over large parts of many of them, making full excavations impossible.
+**Affirmation candidate :** These were Grand Bassa (along the central coast), Montserrado (which is home to the capital, Monrovia) and Nimba (in the north-east).
 
 **Statut actuel :** unconfirmed
 
@@ -4443,7 +5199,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4460,9 +5216,9 @@ _À compléter manuellement._
 
 ---
 
-## 166. claim-acdff3ab48a142bb
+## 194. claim-630ea5d1df9e2634
 
-**Affirmation candidate :** In fact, none of them have been discovered in their entirety; they are always reconstructed from fragments.
+**Affirmation candidate :** The remaining schools were scheduled to receive the programme later.
 
 **Statut actuel :** unconfirmed
 
@@ -4470,7 +5226,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4487,9 +5243,9 @@ _À compléter manuellement._
 
 ---
 
-## 167. claim-f270a3cd6e2baa39
+## 195. claim-b944771e266c4791
 
-**Affirmation candidate :** If our assumptions are confirmed, we will have the first fully discovered structure of this type," Dyczek says.
+**Affirmation candidate :** Instead, the programme was designed around something much simpler: getting textbooks to students and helping teachers use them consistently.
 
 **Statut actuel :** unconfirmed
 
@@ -4497,7 +5253,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4514,9 +5270,9 @@ _À compléter manuellement._
 
 ---
 
-## 168. claim-b6e994d68a36d61f
+## 196. claim-be86282028a0effb
 
-**Affirmation candidate :** We discovered one very large house, which was most likely the leader's house.
+**Affirmation candidate :** Brazil is about to find out Our study found this actually happened.
 
 **Statut actuel :** unconfirmed
 
@@ -4524,7 +5280,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4541,9 +5297,9 @@ _À compléter manuellement._
 
 ---
 
-## 169. claim-a950a979d7665341
+## 197. claim-b2363f24ca8d3f93
 
-**Affirmation candidate :** On top of all this, we found a very rare Avar earring.
+**Affirmation candidate :** In schools receiving the programme, 96% of students received a textbook, and 94% reported regularly taking it home.
 
 **Statut actuel :** unconfirmed
 
@@ -4551,7 +5307,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4568,9 +5324,9 @@ _À compléter manuellement._
 
 ---
 
-## 170. claim-407ecb044f19dc2b
+## 198. claim-14e3133493d86318
 
-**Affirmation candidate :** Two inscribed altars were also discovered, one of them almost intact with its full inscription.
+**Affirmation candidate :** The learning curve After one school year, the difference in knowledge between the students who received the civics programme and those who did not was clear.
 
 **Statut actuel :** unconfirmed
 
@@ -4578,7 +5334,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4595,9 +5351,9 @@ _À compléter manuellement._
 
 ---
 
-## 171. claim-c779172e025dadc2
+## 199. claim-93ecbdbddeb429af
 
-**Affirmation candidate :** Archaeologists also found the head of the god Mithra, a fragment of a marble head from an official imperial portrait and an unusual architectural element shaped like a pine cone, rarely found on the Lower Danube.
+**Affirmation candidate :** The improvement was roughly equivalent to moving a student from the middle of the pack to 15 percentile points higher.
 
 **Statut actuel :** unconfirmed
 
@@ -4605,7 +5361,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4622,9 +5378,9 @@ _À compléter manuellement._
 
 ---
 
-## 172. claim-d41127fcf99b4755
+## 200. claim-e7638ca9a6ba99da
 
-**Affirmation candidate :** They have been documenting ancient architectural elements, pottery fragments and roof tiles exposed by the low water.
+**Affirmation candidate :** The gains were not limited to children who were already doing well in school.
 
 **Statut actuel :** unconfirmed
 
@@ -4632,7 +5388,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4649,9 +5405,9 @@ _À compléter manuellement._
 
 ---
 
-## 173. claim-b5c51bd224976fff
+## 201. claim-9bc8b13cce309f2c
 
-**Affirmation candidate :** The findings could help solve one of Novae's major mysteries: where its ancient port was located.
+**Affirmation candidate :** For example, studies in Kenya and Sierra Leone found that providing textbooks led to little or no improvement in average student learning.
 
 **Statut actuel :** unconfirmed
 
@@ -4659,7 +5415,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4676,9 +5432,9 @@ _À compléter manuellement._
 
 ---
 
-## 174. claim-01b1ea15289de468
+## 202. claim-f21755ba0f09cec5
 
-**Affirmation candidate :** More on this topic History & Culture Polish archaeologists uncover nearly 100 ancient handaxes in remote Kalahari Desert Life Millet was eaten in Poland more than a century earlier than thought Before adding a comment, please read the Terms and Conditions of the Science in Poland forum.
+**Affirmation candidate :** In the Kenyan case, books were too difficult for many students and also in English, which was most students’ third language.
 
 **Statut actuel :** unconfirmed
 
@@ -4686,7 +5442,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4703,9 +5459,9 @@ _À compléter manuellement._
 
 ---
 
-## 175. claim-37d04b1e97b13e44
+## 203. claim-329d208c580c937b
 
-**Affirmation candidate :** More information about the principles of processing personal data and the User's rights can be found in Privacy Policy.
+**Affirmation candidate :** The books were at a level and in a language they could understand.
 
 **Statut actuel :** unconfirmed
 
@@ -4713,7 +5469,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Polish archaeologists uncover ‘lavish home of Roman legion commander’ | Science in Poland](https://scienceinpoland.pl/en/news/news%2C115061%2Cpolish-archaeologists-uncover-lavish-home-roman-legion-commander.html) — Science in Poland — History and Culture (consultée le 2026-12-03T16:24:44.622633+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4730,9 +5486,9 @@ _À compléter manuellement._
 
 ---
 
-## 176. claim-b15b7dbdedb327da
+## 204. claim-74f55198c185aa46
 
-**Affirmation candidate :** This was part of a larger project on giraffe skulls that started in 2022 with colleagues from institutions in Africa and Europe, including the Giraffe Conservation Foundation and the University of Cape Town.
+**Affirmation candidate :** This was not too surprising: previous research suggests that changing behaviour is difficult without opportunities to put civic knowledge into practice.
 
 **Statut actuel :** unconfirmed
 
@@ -4740,7 +5496,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4757,9 +5513,9 @@ _À compléter manuellement._
 
 ---
 
-## 177. claim-9fd546209db20bc5
+## 205. claim-78ba56a8f1999e19
 
-**Affirmation candidate :** Read more: We studied more than 500 giraffe skulls from all over Africa – and confirmed there are 4 distinct species We looked at all four giraffe species and found a surprisingly wide variety of unusual features on their teeth and skulls, from injuries to infections and possible defects in their development.
+**Affirmation candidate :** The relatively simple, scalable approach was able to give children a stronger foundation of civic knowledge.
 
 **Statut actuel :** unconfirmed
 
@@ -4767,7 +5523,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4784,9 +5540,9 @@ _À compléter manuellement._
 
 ---
 
-## 178. claim-32d484e34bb02ad1
+## 206. claim-fcb024d5b441b964
 
-**Affirmation candidate :** What we found Considering that we managed to collect the largest ever sample of giraffe skulls, we are confident that our observations realistically mirror the conditions seen in wild giraffes.
+**Affirmation candidate :** Children learned substantially more about citizenship and democracy through an approach that was designed to work within the realities of the country’s schools.
 
 **Statut actuel :** unconfirmed
 
@@ -4794,7 +5550,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4811,9 +5567,9 @@ _À compléter manuellement._
 
 ---
 
-## 179. claim-e366aee1edafd88f
+## 207. claim-c940ae6ccc958bcf
 
-**Affirmation candidate :** The most significant finding was the frequency of what appears to be periodontitis , a disease affecting the tissues around the teeth.
+**Affirmation candidate :** Long-term research has found that civic knowledge acquired during childhood and adolescence is associated with greater civic participation and engagement later in life.
 
 **Statut actuel :** unconfirmed
 
@@ -4821,7 +5577,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4838,9 +5594,9 @@ _À compléter manuellement._
 
 ---
 
-## 180. claim-e55a624798d9c547
+## 208. claim-90de32b779f0e321
 
-**Affirmation candidate :** Signs of this condition were found in 40% of the studied skulls.
+**Affirmation candidate :** Researcher Kate Marple-Cantrell co-authored the research on which this article was based.
 
 **Statut actuel :** unconfirmed
 
@@ -4848,7 +5604,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible](https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116) — The Conversation Africa (consultée le 2026-12-10T04:58:00.658689+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4865,9 +5621,9 @@ _À compléter manuellement._
 
 ---
 
-## 181. claim-2971728dee398b57
+## 209. claim-9cb5143dabd31656
 
-**Affirmation candidate :** The study also found unusual patterns of tooth wear.
+**Affirmation candidate :** I was particularly interested in how much confidence people drew from one another.
 
 **Statut actuel :** unconfirmed
 
@@ -4875,7 +5631,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4892,9 +5648,9 @@ _À compléter manuellement._
 
 ---
 
-## 182. claim-f40370a372fa9aa9
+## 210. claim-7161e24c2d9142d3
 
-**Affirmation candidate :** In some giraffes, a single tooth was much more worn than its neighbours, or only one part of a tooth showed extreme wear.
+**Affirmation candidate :** As a journalist, I was hearing from people whose views might otherwise never have made the news.
 
 **Statut actuel :** unconfirmed
 
@@ -4902,7 +5658,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4919,9 +5675,9 @@ _À compléter manuellement._
 
 ---
 
-## 183. claim-bb5a2c262cef45d1
+## 211. claim-a8fa797f442382ba
 
-**Affirmation candidate :** We found bone changes and broken ossicones (the horn-like structures on a giraffe’s head) that may have resulted from such encounters and caused severe pain.
+**Affirmation candidate :** There have been occasions when I’ve waited until I’ve left a country before reporting critically on its government.
 
 **Statut actuel :** unconfirmed
 
@@ -4929,7 +5685,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4946,9 +5702,9 @@ _À compléter manuellement._
 
 ---
 
-## 184. claim-cfbbba911c281419
+## 212. claim-8233fcd3fcd75be4
 
-**Affirmation candidate :** Asymmetrical ossicones were observed in 7% of the specimens, with one ossicone typically shorter or positioned differently.
+**Affirmation candidate :** According to the researchers, advocating for the decriminalisation of abortion was where that cooperation reached its limits.
 
 **Statut actuel :** unconfirmed
 
@@ -4956,7 +5712,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -4973,9 +5729,9 @@ _À compléter manuellement._
 
 ---
 
-## 185. claim-ad2f3f39a01ccc74
+## 213. claim-eb4f3f49e8aa9a14
 
-**Affirmation candidate :** Broken ossicones were more common in males (13%), supporting the idea that “necking” plays an important role.
+**Affirmation candidate :** Drawing on protest data from 1997 to 2023, the CMI researchers found that demonstrations concerning women’s rights in Nigeria focused largely on gender-based violence and sexual assault, with economic and land rights receiving less attention.
 
 **Statut actuel :** unconfirmed
 
@@ -4983,7 +5739,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5000,9 +5756,9 @@ _À compléter manuellement._
 
 ---
 
-## 186. claim-18ce30b9f17a2b8a
+## 214. claim-c522b715e1cc49e3
 
-**Affirmation candidate :** Fractures were found in 13.3% of male skulls and 3.1% of females.
+**Affirmation candidate :** It found that while the gender gap in protest participation was relatively small, it was much wider in other areas of public life.
 
 **Statut actuel :** unconfirmed
 
@@ -5010,7 +5766,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5027,9 +5783,9 @@ _À compléter manuellement._
 
 ---
 
-## 187. claim-95a0948066c2deb2
+## 215. claim-d2ab29b959b2351a
 
-**Affirmation candidate :** Female giraffe are less likely to engage in such behaviour, so fractures in their skulls may have been caused by accidents, defence behaviour or getting caught in forage or other obstacles.
+**Affirmation candidate :** As a woman reporting in different parts of Africa, I’ve often found that other women tell me things once the camera is switched off that they’re not prepared to say publicly.
 
 **Statut actuel :** unconfirmed
 
@@ -5037,7 +5793,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5054,9 +5810,9 @@ _À compléter manuellement._
 
 ---
 
-## 188. claim-8938d9ea16bc5bc1
+## 216. claim-de074c31b7a2b3b1
 
-**Affirmation candidate :** The abnormal growth was so extensive that it had altered part of the skull shape and one ossicone.
+**Affirmation candidate :** When the Muslim Brotherhood was in power in Egypt, I went to interview an elderly woman who opposed the movement.
 
 **Statut actuel :** unconfirmed
 
@@ -5064,7 +5820,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Giraffe skulls reveal a surprising number of clues about their health and social life](https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719) — The Conversation Africa (consultée le 2026-12-03T16:24:44.864083+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5081,9 +5837,9 @@ _À compléter manuellement._
 
 ---
 
-## 189. claim-72bf186ccb8d5847
+## 217. claim-5b14940ba70fe108
 
-**Affirmation candidate :** Thilivhali Rasimphi, David Tinarwo et Tshimangadzo Sophie Mulaudzi sont des chercheurs spécialisés dans les technologies du biogaz, l'économie circulaire et le développement économique rural.
+**Affirmation candidate :** Her neighbours were supporters and had been intimidating her.
 
 **Statut actuel :** unconfirmed
 
@@ -5091,7 +5847,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5108,9 +5864,9 @@ _À compléter manuellement._
 
 ---
 
-## 190. claim-c017e9ca40f9809a
+## 218. claim-0ad4b243d4d76d06
 
-**Affirmation candidate :** Les petits exploitants agricoles des zones rurales du Limpopo qui ne sont pas raccordés au réseau électrique national pourraient transformer le fumier de leurs animaux, leurs déchets alimentaires ainsi que les feuilles et tiges de leurs cultures en biogaz (énergie propre).
+**Affirmation candidate :** It was quite a contrast to what I’d experienced in Tahrir Square.
 
 **Statut actuel :** unconfirmed
 
@@ -5118,7 +5874,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5135,9 +5891,9 @@ _À compléter manuellement._
 
 ---
 
-## 191. claim-88152d3fca3c5178
+## 219. claim-9ca60daf6a62dbb8
 
-**Affirmation candidate :** Le digestat , une matière solide ou liquide riche en nutriments, est issu de ce processus après la production du gaz.
+**Affirmation candidate :** For the woman I interviewed, however, it was her neighbours who made her afraid to speak.
 
 **Statut actuel :** unconfirmed
 
@@ -5145,7 +5901,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
+- [Women's Freedom to Participate in Public Life in Africa - 16 Days of Activism | African Arguments](https://africanarguments.org/2026/12/womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism/?utm_source=rss&utm_medium=rss&utm_campaign=womens-freedom-to-participate-in-public-life-in-africa-16-days-of-activism) — African Arguments (consultée le 2026-12-10T04:58:00.914601+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5162,9 +5918,9 @@ _À compléter manuellement._
 
 ---
 
-## 192. claim-799e1e777c92238a
+## 220. claim-9f8fe2e3020b1bd2
 
-**Affirmation candidate :** En quoi un biofertilisant serait-il bénéfique pour les agriculteurs ?
+**Affirmation candidate :** It reflects the very plight of the document she championed: an epochal investigation whose warnings have been completely unheeded, its recommendations buried, and the Congo itself left to suffer in the dark corners of the international conscience.
 
 **Statut actuel :** unconfirmed
 
@@ -5172,7 +5928,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
+- [The Silent Laureate: Navi Pillay's Nobel and the Erasure of Eastern Congo | African Arguments](https://africanarguments.org/2026/12/the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo/?utm_source=rss&utm_medium=rss&utm_campaign=the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo) — African Arguments (consultée le 2026-12-10T04:58:01.136036+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5189,9 +5945,9 @@ _À compléter manuellement._
 
 ---
 
-## 193. claim-a568e41532d6a258
+## 221. claim-6633995d4161f509
 
-**Affirmation candidate :** Le chômage élargi (qui prend en compte les personnes ayant cessé de chercher un emploi) est y également supérieur à la moyenne nationale.
+**Affirmation candidate :** Arendt noted that granting the slain the ‘right to be remembered’ was a self-evident acknowledgement that we share a common humanity.
 
 **Statut actuel :** unconfirmed
 
@@ -5199,7 +5955,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
+- [The Silent Laureate: Navi Pillay's Nobel and the Erasure of Eastern Congo | African Arguments](https://africanarguments.org/2026/12/the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo/?utm_source=rss&utm_medium=rss&utm_campaign=the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo) — African Arguments (consultée le 2026-12-10T04:58:01.136036+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5216,9 +5972,9 @@ _À compléter manuellement._
 
 ---
 
-## 194. claim-c812be01159ea447
+## 222. claim-88a423e9cb83ad70
 
-**Affirmation candidate :** La province est en grande partie rurale, et les petites exploitations agricoles et d’élevage jouent un rôle important pour les revenus des ménages et la sécurité alimentaire.
+**Affirmation candidate :** Its most explosive finding concluded that the targeted mass killings of Hutu refugees and Congolese civilians by Rwandan forces and their allies, if proven before a competent court, ‘could be characterized as crimes of genocide.’ The response to this truth-telling was telling.
 
 **Statut actuel :** unconfirmed
 
@@ -5226,7 +5982,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
+- [The Silent Laureate: Navi Pillay's Nobel and the Erasure of Eastern Congo | African Arguments](https://africanarguments.org/2026/12/the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo/?utm_source=rss&utm_medium=rss&utm_campaign=the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo) — African Arguments (consultée le 2026-12-10T04:58:01.136036+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5243,9 +5999,9 @@ _À compléter manuellement._
 
 ---
 
-## 195. claim-60b1e8aed30b45b5
+## 223. claim-b7b83ee893ad050e
 
-**Affirmation candidate :** La matière organique contenue dans le digestat est bénéfique pour les sols, car elle aide à retenir l’humidité.
+**Affirmation candidate :** Whistleblowers were forced to leak the draft text to Le Monde just weeks before its release, terrified that immense political pressure would force the UN to dilute Pillay’s uncompromising language.
 
 **Statut actuel :** unconfirmed
 
@@ -5253,7 +6009,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
+- [The Silent Laureate: Navi Pillay's Nobel and the Erasure of Eastern Congo | African Arguments](https://africanarguments.org/2026/12/the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo/?utm_source=rss&utm_medium=rss&utm_campaign=the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo) — African Arguments (consultée le 2026-12-10T04:58:01.136036+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5270,9 +6026,9 @@ _À compléter manuellement._
 
 ---
 
-## 196. claim-e40b60dd55159630
+## 224. claim-0f0793d36a98f1d5
 
-**Affirmation candidate :** Le digestat est-il utile au-delà de l’agriculture ?
+**Affirmation candidate :** Eastern Congo has been a site of violent conflict including the perpetration of war crimes for several decades, as demonstrated by the UN Congo Mapping exercise published in 2010.
 
 **Statut actuel :** unconfirmed
 
@@ -5280,7 +6036,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
+- [The Silent Laureate: Navi Pillay's Nobel and the Erasure of Eastern Congo | African Arguments](https://africanarguments.org/2026/12/the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo/?utm_source=rss&utm_medium=rss&utm_campaign=the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo) — African Arguments (consultée le 2026-12-10T04:58:01.136036+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
@@ -5297,9 +6053,9 @@ _À compléter manuellement._
 
 ---
 
-## 197. claim-5f3bcc51e750d3c1
+## 225. claim-44273ea78daed4f4
 
-**Affirmation candidate :** Mais de grandes quantités sont souvent abandonnées autour des habitations, des enclos à bétail, des parcs d’engraissement, des marchés et des zones de transformation alimentaire.
+**Affirmation candidate :** Joncia has been seriously ill… Where our children are or whether they are alive, we do not know… Our grief cannot be expressed in words…’ The philosopher Hannah Arendt spoke of the ‘right to be remembered.’ Surely that is the last of our rights, the one we ought to defend when all the others – such as the right to life – have failed.
 
 **Statut actuel :** unconfirmed
 
@@ -5307,1330 +6063,7 @@ _À compléter manuellement._
 
 **Sources à consulter :**
 
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 198. claim-3f37ef7163eac5cf
-
-**Affirmation candidate :** Dans de nombreuses communautés, les déchets alimentaires et le fumier animal sont abandonnés dans des dépotoirs sauvages.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 199. claim-00210307fd6e7e10
-
-**Affirmation candidate :** Read more: Pourquoi l’électrification est l’un des sujets phares de la COP31 Nous avons constaté que les petites entreprises et les coopératives pouvaient également se lancer dans la production de biofertilisants.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 200. claim-e5943d4f5e7c3496
-
-**Affirmation candidate :** Les jeunes que nous avons interrogés se sont montrés intéressés par la production et la commercialisation de compost et d’engrais organiques à base de digestat.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 201. claim-9ae8a59d8481d4d2
-
-**Affirmation candidate :** Ce n’est pas parce qu’il est naturel qu’il est automatiquement sans danger.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 202. claim-f364d01ab5018689
-
-**Affirmation candidate :** Le principe est simple : analyser le produit, le traiter si nécessaire et l’utiliser correctement.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud](https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685) — The Conversation Africa (consultée le 2026-12-03T16:24:44.991647+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 203. claim-1343fb9d5377e3a4
-
-**Affirmation candidate :** A deficiency noted in both countries was the lack of collaboration between agencies.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 204. claim-cc6f960ae531a775
-
-**Affirmation candidate :** In June 2026, 22 countries were on the grey list .
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 205. claim-7a44c67499c7f986
-
-**Affirmation candidate :** Of these, six were in Africa: Angola, Cameroon, Côte d'Ivoire, Democratic Republic of Congo, Kenya and South Sudan.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 206. claim-147b96abf26aeac2
-
-**Affirmation candidate :** Read more: South Africa has been grey listed for not stopping money laundering and terrorism funding.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 207. claim-fc667ecf28abeca7
-
-**Affirmation candidate :** For instance, large cash deposits that don’t match a customer’s known income, or money moved rapidly through several accounts to disguise where it came from might be reported.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 208. claim-688223c1fa0878d0
-
-**Affirmation candidate :** It rated Kenya non-compliant on national cooperation and coordination, and found that the country had not shown that investigators could obtain all the relevant information held by the Financial Reporting Centre.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 209. claim-75eb9ffb0f27f19a
-
-**Affirmation candidate :** What this showed was that creating a coordination structure does not in itself create cooperation.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 210. claim-d28850b1d1515046
-
-**Affirmation candidate :** The bottleneck may occur after intelligence has been produced.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 211. claim-a0550eb2dcc8697d
-
-**Affirmation candidate :** Kenya, which was added to the list in February 2024, is still under watch.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Nigeria and Kenya have a money laundering problem – what reforms have missed](https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407) — The Conversation Africa (consultée le 2026-12-03T16:24:45.224707+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 212. claim-3accac5a3a2910dc
-
-**Affirmation candidate :** During his reign, a secret death squad was regularly used to kill his opponents, a bogus HIV cure was created and forced upon patients, and up to 1,000 people were taken to secret detention sites in a literal witch hunt, among other abuses.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 213. claim-16ea02c00b98de1c
-
-**Affirmation candidate :** Elections were held every five years, but irregularities, society-wide fear and intimidation, and a divided opposition prevented any serious challenge to his power for two decades.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 214. claim-ec5c5afc82466e95
-
-**Affirmation candidate :** He was initially supposed to serve a three-year transitional term as part of the coalition agreement, but broke with it in 2019 by deciding to serve the full five-year term.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 215. claim-f6b0b13f440853b5
-
-**Affirmation candidate :** The Reforms That Never Came Since Barrow took power, civic space in The Gambia has undoubtedly opened in ways that would have been unimaginable under Jammeh.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 216. claim-c9b9f34bb7202784
-
-**Affirmation candidate :** Further, a series of parliamentary and local elections, as well as the 2021 presidential election, have been free and fair .
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 217. claim-619173f9f9b71f0b
-
-**Affirmation candidate :** Nevertheless, concrete reforms to the state apparatus have been minimal.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 218. claim-5901010dc70e7c1f
-
-**Affirmation candidate :** While Barrow accepted the recommendations of the Truth, Reconciliation and Reparations Commission (TRRC), which investigated abuses under Jammeh, their implementation has been slow .
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 219. claim-5d6c7cedd50f3670
-
-**Affirmation candidate :** The Public Order Act, which also has its origins in colonialism, remains in place and has been used to stifle dissent .
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 220. claim-cbe1d7364a43d288
-
-**Affirmation candidate :** Grotesque Governance Failures Barrow’s campaign for a third term has been shrouded in several policy failures reaching a boiling point, several of which have national implications demonstrating the inability of the government to address longstanding challenges that have plagued The Gambia for decades.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 221. claim-fba37ccdf76b689d
-
-**Affirmation candidate :** While service gradually improved through the completion of repairs and the arrival of a new ferry in 2026 , the economic impact was significant and raised questions about why the Barrow government had not addressed an aging fleet when the issues with it had been known for years.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 222. claim-864129f20cdb6124
-
-**Affirmation candidate :** Its presence was not renewed due to its cost , leaving The Gambia more dependent on imports through regional arrangements.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 223. claim-f9b67f20911854e5
-
-**Affirmation candidate :** The shortfall became clear in April, when the National Water and Electricity Company (NAWEC) announced load shedding .
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 224. claim-db285cda9e1e3318
-
-**Affirmation candidate :** In June, NAWEC announced supply deficits exceeded 50 percent of demand , and in July and August outages of over eight hours were routine.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 225. claim-f29518351713fc7d
-
-**Affirmation candidate :** A boiling point was reached in early September as outages stretched up to 48 hours in some areas .
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 226. claim-9cf227868a2c720c
-
-**Affirmation candidate :** The unrest continued for days and only ceased when the police announced a ban on unauthorised demonstrations .
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 227. claim-c8e1f143497cf530
-
-**Affirmation candidate :** The protests marked a significant turning point, as this was the first time since Barrow took office in 2017 that protests over quality-of-life issues morphed, at a national scale, into a concrete political demand in the form of his resignation.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 228. claim-62a371ead7d3154a
-
-**Affirmation candidate :** The anger built on earlier frustrations with how the government had handled crises, including the 2022 importation of contaminated cough syrups , which killed at least 70 children.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 229. claim-266f3567543ac2b8
-
-**Affirmation candidate :** Barrow kept the health minister in office , claimed the situation was under co ntrol as children were still dying and praised his ministry’s response.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 230. claim-cec2621771c55893
-
-**Affirmation candidate :** The only time the opposition largely united around one candidate was in the 2016 election that brought Barrow to power, demonstrating the power of such an alliance under this voting system.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 231. claim-11d03250c27f99f2
-
-**Affirmation candidate :** The UDP has consistently won the most votes of any opposition party, but has never won more than about 36 percent of the vote, well short of what was needed to win.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 232. claim-3a0f0a525d5d44ed
-
-**Affirmation candidate :** Darboe has run for president in every election since 1996 except 2016 , when he was imprisoned.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 233. claim-21c75677d8b8302c
-
-**Affirmation candidate :** His inability to run was seen as a critical factor in the opposition coalescing and removing Jammeh.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 234. claim-cbec5e825ee4cfb4
-
-**Affirmation candidate :** Such clashes have been rare in recent campaigns, and the Independent Electoral Commission (IEC) noted that the incident violated the peace pact signed by the candidates, demonstrating heightened tensions and the potential risk of post-election clashes.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term | African Arguments](https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/?utm_source=rss&utm_medium=rss&utm_campaign=discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term) — African Arguments (consultée le 2026-12-03T16:24:45.463344+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 235. claim-4ed467642b9b3c44
-
-**Affirmation candidate :** Subsequently, since multiparty politics was introduced in 1992, several months before and immediately after a general election have been the most violent periods in Kenya’s post-independence era.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 236. claim-9428d9d709bc43a5
-
-**Affirmation candidate :** In the 2007 elections, in which Mwai Kibaki emerged as the winner against his greatest presidential challenger, Raila Odinga, the violence that followed had 1,100 people killed, displaced 300,000, and left the country deeply divided on tribal lines, according to the United Nations Human Rights Office.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 237. claim-ecd43c1d8c4cd78d
-
-**Affirmation candidate :** Although peace was restored in early 2008 through the efforts of Kofi Annan, the late Secretary-General of the United Nations, whose mediation process established the National Cohesion and Integration Commission, whose agenda is to promote national identity, mitigate politics of tribal competition, and eliminate discrimination based on ethnic, racial and religious backgrounds, perceived students’ voices of being ‘tribeless’ appear to have been muffled or completely lost through allegiance to tribal solidarity.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 238. claim-4503dae5241aab1d
-
-**Affirmation candidate :** In a study conducted with Julian Allnoch, a researcher on development issues in eastern Africa at the University of Nairobi, the two researchers noted that while interviews show students largely reject ethnic voting, survey results reveal ethnicity remains decisive, especially when students have a co-ethnic in the race. “Students reported feeling pressured to vote along ethnic lines, even as they emphasised democratic norms and economic performance as key evaluative criteria,” the two researchers said.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 239. claim-6160dc6d3a2db35d
-
-**Affirmation candidate :** Ruto had campaigned as the champion of ‘hustlers’, a socio-economic category of informal-sector workers on low, piecemeal incomes who were oppressed and economically marginalised by political elites that have dominated Kenyan politics since independence.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 240. claim-120b104623044ab9
-
-**Affirmation candidate :** Despite the perception that the hustler rallying point won the presidential vote, the survey shows that students’ voting was strongly influenced by ethnic agenda.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 241. claim-e23bd3ef3fae1b81
-
-**Affirmation candidate :** According to the study, in 2022, most Kalenjin students voted for Ruto, who is a Kalenjin, while Luo students voted for Raila, their tribesman. “Students’ preferred candidate by ethnicity, and this suggests ethnic voting occurred in 2022,” noted Kuppens But while many Kikuyu university students voted for Ruto in 2022, a follow-up in-depth interview by Kuppens and Allnoch in 2024 showed Ruto’s popularity among Kikuyu students had dipped significantly after Rigathi Gachagua was impeached that year, while support for the president did not drop among Kalenjin students, his own ethnic group.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 242. claim-c359e931903dfee3
-
-**Affirmation candidate :** According to Kuppens and Allnoch’s survey, only one student among those who took part in follow-up in-depth interviews in 2024 believed that Ruto’s victory in the 2022 general election was evidence of Kenya’s transition from ethnic to class-based voting.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 243. claim-f83725ad6e95ddca
-
-**Affirmation candidate :** According to Kuppens study, university students, like other Kenyan voting publics, are ready to support co-ethnics in the race, a process in which a presidential candidate has a running mate from another tribe.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 244. claim-7041de343f859bcb
-
-**Affirmation candidate :** Even then, students continue to downplay their decision on ethnic voting and put the blame on other Kenyans, but according to Kuppens and Allnoch, Kenyan university students are usually drawn to ethnic voting because of the primal fear of exclusion should their tribe lack national political representation.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 245. claim-96feb041a9a4bb82
-
-**Affirmation candidate :** The emerging argument is that most Kenyan university students are not intrinsically ‘tribeless’ in their voting behaviour and, according to Kuppens, there are reasons to believe that they are increasingly drawn to ethnic voting than when Uhuru Kenyatta was voted for his second presidential term in 2017.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
-
-**Contrôles du réviseur :**
-
-- [ ] Ouvrir la source originale et lire le contexte complet.
-- [ ] Vérifier date, lieu, personnes et chiffres mentionnés.
-- [ ] Chercher une source indépendante, primaire si possible.
-- [ ] Vérifier si les sources se citent mutuellement ou reprennent la même dépêche.
-- [ ] Distinguer fait, hypothèse, témoignage, tradition orale ou légende.
-- [ ] Décider : approuver, rejeter ou laisser en attente.
-
-**Notes du réviseur :**
-
-_À compléter manuellement._
-
----
-
-## 246. claim-ab386e3a55f2cec0
-
-**Affirmation candidate :** Drawing a parallel from a survey conducted in 2022 at the University of Nairobi by Narrelle Gilchrist, a PhD candidate at Princeton University and two other academics, Amanda Edgwell, an assistant professor of political science at the University of Alabama and Sebastian Elischer, an associate professor of political science at the University of Florida, Kuppens and Allnoch suggested that deteriorating economic conditions were reinforcing tribal identities and hence ethnic voting in Kenya.
-
-**Statut actuel :** unconfirmed
-
-**Décision :** pending
-
-**Sources à consulter :**
-
-- [Kenya: the 2027 elections and the 'Ethnic capture' | African Arguments](https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture) — African Arguments (consultée le 2026-12-03T16:24:45.708544+00:00; source favorable déclarée : non / à évaluer)
+- [The Silent Laureate: Navi Pillay's Nobel and the Erasure of Eastern Congo | African Arguments](https://africanarguments.org/2026/12/the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo/?utm_source=rss&utm_medium=rss&utm_campaign=the-silent-laureate-navi-pillays-nobel-and-the-erasure-of-eastern-congo) — African Arguments (consultée le 2026-12-10T04:58:01.136036+00:00; source favorable déclarée : non / à évaluer)
 
 **Contrôles du réviseur :**
 
